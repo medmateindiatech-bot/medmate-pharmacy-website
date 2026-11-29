@@ -27,8 +27,17 @@ export const APP_FAQS: [string, string][] = [
         ["I own a pharmacy. Can I join?", "Yes. Pharmacies can use the MedMate Partner console for billing and inventory today and go live on the app when it launches. See the page for pharmacies."],
       ];
 
+export const NEAR_ME_FAQS: [string, string][] = [
+  ["How do I find a pharmacy near me in Bengaluru?", "Type your pincode on this page to see your area and its localities. When MedMate launches, the app will show the licensed pharmacies near you that have your medicines, with each one’s price and delivery time."],
+  ["How do I find a medical store open now near me?", "Opening hours differ from shop to shop, and many large hospitals run a pharmacy round the clock. MedMate will show which nearby pharmacies are open now. For an emergency, call 112."],
+  ["How can I tell if a chemist is licensed?", "A licensed retail pharmacy displays its drug licence, has a registered pharmacist, and gives a bill with the batch number and expiry date. If in doubt, contact the Karnataka State Drugs Control Department."],
+  ["Will a pharmacy near me deliver?", "Many neighbourhood chemists deliver to regular customers. MedMate is launching soon to bring delivery from nearby licensed pharmacies to the whole of Bengaluru, with live tracking."],
+  ["Do pharmacies near me charge the same price?", "No. MRP is the most anyone can charge, and each pharmacy decides its own discount below it, so prices can differ between chemists a few streets apart."],
+];
+
 export const LANDING_PAGES = [
   { path: "/medicine-home-delivery", title: "Medicine home delivery in Bengaluru", faqs: HOME_DELIVERY_FAQS },
   { path: "/compare-medicine-prices", title: "Compare medicine prices across pharmacies", faqs: PRICE_FAQS },
   { path: "/medicine-delivery-app", title: "The MedMate medicine delivery app", faqs: APP_FAQS },
+  { path: "/pharmacy-near-me", title: "Pharmacy near me in Bengaluru", faqs: NEAR_ME_FAQS },
 ];

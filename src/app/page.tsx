@@ -130,7 +130,7 @@ export default async function Home() {
             </div>
             <p className="flex flex-wrap gap-x-4 gap-y-2 text-[15px] text-ink-2">
               <span className="font-semibold text-ink">Learn more:</span>
-              {([["Medicine home delivery", "/medicine-home-delivery"], ["Compare medicine prices", "/compare-medicine-prices"], ["The MedMate app", "/medicine-delivery-app"], ["Upload a prescription", "/upload-prescription"]] as const).map(([t, href]) => (
+              {([["Medicine home delivery", "/medicine-home-delivery"], ["Compare medicine prices", "/compare-medicine-prices"], ["The MedMate app", "/medicine-delivery-app"], ["Pharmacy near me", "/pharmacy-near-me"], ["Upload a prescription", "/upload-prescription"]] as const).map(([t, href]) => (
                 <Link key={href} href={href} className="font-semibold text-green-700 underline underline-offset-2 hover:text-forest">{t}</Link>
               ))}
             </p>

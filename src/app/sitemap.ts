@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/medicine-home-delivery", 0.9, "monthly"),
     page("/compare-medicine-prices", 0.9, "monthly"),
     page("/medicine-delivery-app", 0.9, "monthly"),
+    page("/pharmacy-near-me", 0.9, "monthly"),
     page("/pharmacy-partner", 0.9),
     page("/clinic-software", 0.8, "monthly"),
     page("/blog", 0.8, "weekly"),
