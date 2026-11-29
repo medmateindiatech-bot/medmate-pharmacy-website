@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/site";
 // and "medicine delivery Bangalore". It answers the question first, then links to every area page and the guides.
 export const metadata = {
   ...pageMeta({
-    title: ["Medicine home delivery in Bengaluru", "Medicine home delivery"],
+    title: ["Medicine home delivery from local chemists", "Medicine home delivery in Bengaluru"],
     description:
       "Medicine home delivery in Bengaluru from licensed pharmacies near you: compare prices, upload a prescription and track the rider. MedMate is launching soon.",
     path: "/medicine-home-delivery",

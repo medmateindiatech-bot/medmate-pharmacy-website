@@ -22,10 +22,10 @@ export async function generateMetadata({ params }: Props) {
   // Two listings can share a name (e.g. 1 bottle and a pack of 3); add the pack so their titles differ.
   const name = PRODUCTS.some((x) => x.id !== p.id && x.name === p.name) && p.sub ? `${p.name}, ${p.sub.toLowerCase()}` : p.name;
   const titles = d?.kind === "drug"
-    ? [`${name}: uses, side effects and price`, `${name}: uses and price`, `${name} price and uses`, name]
+    ? [`${name}: uses, side effects, safety and price`, `${name}: uses, side effects and price`, `${name}: uses and price`, `${name} price and uses`, name]
     : d
-      ? [`${name}: price, benefits and how to use`, `${name}: price and benefits`, `${name} price`, name]
-      : [`${name}: price and composition`, `${name} price`, name];
+      ? [`${name}: price, benefits, ingredients and how to use`, `${name}: price, benefits and how to use`, `${name}: price and benefits`, `${name} price`, name]
+      : [`${name}: price, composition and pack details`, `${name}: price and composition`, `${name} price`, name];
   // If even the shortest option is too long, the title is cut at 60 characters; for same-named listings put the
   // pack first so the cut titles still differ.
   if (name !== p.name) titles.push(`${p.sub}: ${p.name}`);

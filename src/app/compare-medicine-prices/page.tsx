@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/site";
 // AI prompt "how to compare medicine prices across pharmacies in Bengaluru" (Veritas, 29 Nov 2026).
 export const metadata = {
   ...pageMeta({
-    title: ["Compare medicine prices in Bengaluru", "Compare medicine prices"],
+    title: ["Compare medicine prices across pharmacies", "Compare medicine prices in Bengaluru"],
     description:
       "Compare what pharmacies near you charge for the same medicine. MRP is a ceiling, not the price: chemists in Bengaluru can sell below it. MedMate is launching soon.",
     path: "/compare-medicine-prices",
