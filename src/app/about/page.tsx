@@ -4,8 +4,8 @@ import { BELIEFS, FACTS, FOUNDER, JOURNEY, REGISTERED_OFFICE, STORY, STORY_QUOTE
 import { COMPANY, SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About MedMate: our story, founder and team",
-  description: "MedMate is a Bengaluru health-tech company building software, delivery and e-prescriptions for India’s neighbourhood pharmacies. Read founder Roni Paul’s story and meet the team.",
+  title: ["About MedMate: founder Roni Paul, story and team", "About MedMate: our story, founder and team"],
+  description: "MedMate is a Bengaluru health-tech company founded in 2026 by Roni Paul, building software, delivery and e-prescriptions for neighbourhood pharmacies.",
   path: "/about",
 });
 
