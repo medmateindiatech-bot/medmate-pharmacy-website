@@ -21,15 +21,16 @@ export const LAUNCH_LINE = "Launching soon in Bengaluru";
 export const COMPANY = "Medmate India Technology Private Limited";
 export const REGISTERED_OFFICE = "2nd Floor, Plot No 190/108/2, Haralur Main Road, opposite Narayana Olympiad School, HSR Extension, Lakedew Residency, Bengaluru, Karnataka 560102";
 /** Fill these in to show them in the footer and on /contact (E-Commerce Rules 2020, IT Rules 2021). Empty values are not shown. */
-export const CIN = "";
-export const SUPPORT = { email: "", phone: "" };
+export const CIN = "U86909KA2026PTC224040";
+export const GSTIN = "29AAVCM1995Q1Z2";
+export const SUPPORT = { email: "medmateindiatech@gmail.com", phone: "+91 80504 52929" };
 export const GRIEVANCE_OFFICER = { name: "", designation: "", email: "", phone: "" };
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
 
 export const DEFAULT_TITLE = "MedMate: Medicine delivery in Bengaluru, launching soon";
 export const DEFAULT_DESCRIPTION =
-  "MedMate is launching soon in Bengaluru (Bangalore): medicines from licensed neighbourhood pharmacies, with prices compared across nearby chemists, prescription upload, doctor consultations and live rider tracking. Join the waitlist.";
+  "MedMate, launching soon in Bengaluru: medicines from licensed pharmacies near you, prices compared across chemists, prescription upload and live tracking.";
 
 /**
  * Every "get the app" action goes through /download, so one page decides where people land
@@ -63,12 +64,52 @@ export const ld = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c
 /** Social share image (public/og.png, built by scripts/make-images.py). */
 export const OG_IMAGE = { url: "/og.png", width: 1200, height: 630, alt: "MedMate: medicines from pharmacies near you, launching soon in Bengaluru" };
 
-export function pageMeta({ title, description, path, type = "website" }: { title: string; description: string; path: string; type?: "website" | "article" }): Metadata {
+/** Google shows about 60 characters of a title and 155 of a description; longer ones get cut off mid-word. */
+export const TITLE_MAX = 60;
+export const DESCRIPTION_MAX = 155;
+const BRAND_SUFFIX = " | MedMate"; // added by the title template in layout.tsx
+
+/** Cuts text at a word boundary so it fits `max` characters. */
+function cutWords(text: string, max: number) {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max + 1).replace(/\s+\S*$/, "");
+  return cut.replace(/[\s,:;–—-]+$/, "");
+}
+
+/**
+ * Picks the first title that fits with " | MedMate" after it; if none does, the first that fits on its own
+ * (without the brand); else the last option cut at a word. Write options longest and best first.
+ */
+export function fitTitle(options: string | string[]): { full: string; meta: Metadata["title"] } {
+  const list = (Array.isArray(options) ? options : [options]).map((t) => t.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const withBrand = list.find((t) => t.length + BRAND_SUFFIX.length <= TITLE_MAX);
+  if (withBrand) return { full: withBrand + BRAND_SUFFIX, meta: withBrand };
+  const alone = list.find((t) => t.length <= TITLE_MAX) ?? cutWords(list[list.length - 1], TITLE_MAX);
+  return { full: alone, meta: { absolute: alone } };
+}
+
+/** Keeps whole sentences while they fit in 155 characters; otherwise cuts at a word and adds an ellipsis. */
+export function fitDescription(text: string, max = DESCRIPTION_MAX) {
+  const t = text.replace(/\s+/g, " ").trim();
+  if (t.length <= max) return t;
+  let out = "";
+  for (const s of t.match(/[^.!?]+[.!?]+(\s|$)/g) ?? []) {
+    if ((out + s).trim().length > max) break;
+    out += s;
+  }
+  out = out.trim();
+  return out.length >= 90 ? out : cutWords(t, max - 1) + "…";
+}
+
+/** Page metadata with its own canonical URL and social cards; titles and descriptions are fitted to Google's limits. */
+export function pageMeta({ title, description, path, type = "website" }: { title: string | string[]; description: string; path: string; type?: "website" | "article" }): Metadata {
+  const t = fitTitle(title);
+  const d = fitDescription(description);
   return {
-    title,
-    description,
+    title: t.meta,
+    description: d,
     alternates: { canonical: path },
-    openGraph: { type, siteName: "MedMate", locale: "en_IN", title, description, url: path, images: [OG_IMAGE] },
-    twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE.url] },
+    openGraph: { type, siteName: "MedMate", locale: "en_IN", title: t.full, description: d, url: path, images: [OG_IMAGE] },
+    twitter: { card: "summary_large_image", title: t.full, description: d, images: [OG_IMAGE.url] },
   };
 }

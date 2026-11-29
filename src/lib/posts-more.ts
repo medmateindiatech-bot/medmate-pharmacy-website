@@ -10,6 +10,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "how-to-read-a-prescription-od-bd-tds-meaning",
     title: "How to read a doctor’s prescription: OD, BD, TDS and other abbreviations explained",
+    seoTitle: "How to read a prescription: OD, BD, TDS explained",
     description: "What OD, BD, TDS, QID, HS, SOS, AC and PC mean on an Indian prescription, how to read 1-0-1, and the questions to ask before you leave the clinic.",
     answer: "OD means once a day, BD twice a day, TDS three times a day and QID four times a day. HS means at bedtime, SOS means only if needed, AC means before food and PC means after food. A line like 1-0-1 means one dose in the morning, none in the afternoon and one at night.",
     topic: "medicines",
@@ -50,6 +51,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "paracetamol-500-vs-650-difference",
     title: "Paracetamol 500 vs 650: what’s the difference, and which one should you take?",
+    seoTitle: "Paracetamol 500 vs 650: which should you take?",
     description: "Dolo 650, Crocin, Calpol, Doliprane: the difference between paracetamol 500 mg and 650 mg, safe daily limits for adults, and when to see a doctor instead.",
     answer: "Both contain the same medicine; a 650 mg tablet simply has 30% more paracetamol than a 500 mg tablet. Which one is right depends on your weight, health and your doctor’s advice. For most healthy adults the total must stay under 4,000 mg (4 g) in 24 hours, with at least 4 hours between doses, and lower for people with liver problems or who drink regularly.",
     topic: "medicines",
@@ -76,6 +78,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "child-fever-at-night-what-to-do",
     title: "Your child has a fever at night: what to do, and when to see a doctor",
+    seoTitle: "Child has a fever at night? What to do",
     description: "A calm, practical guide for parents: how to check a child’s temperature, keep them comfortable, use paracetamol safely, and the warning signs that need a doctor right away.",
     answer: "Check the temperature with a thermometer, keep your child cool and drinking fluids, and give a children’s fever medicine only at the dose for their weight. See a doctor urgently if your baby is under 3 months with a temperature of 38°C or more, or if your child is drowsy, struggling to breathe, has a rash that does not fade when pressed, has a fit, or is not drinking.",
     topic: "conditions",
@@ -109,6 +112,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "never-run-out-of-diabetes-medicines",
     title: "Living with diabetes: how to never run out of medicines, strips or insulin",
+    seoTitle: "Diabetes: never run out of medicines or strips",
     description: "A practical refill routine for diabetes: tracking tablets, test strips and insulin, storing insulin safely in Indian weather, and setting reminders for the whole family.",
     answer: "Count how many days your tablets, insulin and test strips will last, and reorder when about a week is left, not on the last day. Store unopened insulin in the fridge (2°C to 8°C), keep the pen or vial in use at room temperature as the label says, and set dose and refill reminders so nobody has to remember on their own.",
     topic: "conditions",
@@ -134,6 +138,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "blood-pressure-medicines-why-not-skip",
     title: "Blood pressure medicines: why skipping doses matters, even when you feel fine",
+    seoTitle: "Blood pressure medicines: why not to skip doses",
     description: "Why high blood pressure medicines work only when taken every day, what to do if you miss a dose, simple habits that help, and how to check your BP at home.",
     answer: "High blood pressure usually has no symptoms, so feeling fine does not mean it is under control. BP medicines work only when taken every day; stopping or skipping them can let pressure rise again, and some should never be stopped suddenly. If you miss a dose, follow the leaflet or ask your pharmacist, and never double up without advice.",
     topic: "conditions",
@@ -157,6 +162,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "monsoon-health-bengaluru-medicines-to-keep-at-home",
     title: "Monsoon in Bengaluru: medicines and supplies to keep at home",
+    seoTitle: "Monsoon in Bengaluru: medicines to keep at home",
     description: "A simple monsoon medicine kit for Bengaluru homes: fever, ORS, first aid and mosquito protection, plus the dengue warning signs every family should know.",
     answer: "Keep paracetamol, ORS, a digital thermometer, an antiseptic, bandages and mosquito repellent at home through the monsoon. If someone has a high fever with severe body pain, see a doctor and avoid ibuprofen and aspirin until dengue is ruled out; paracetamol is the usual choice for fever.",
     topic: "care",
@@ -191,6 +197,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "abha-health-id-how-to-create",
     title: "ABHA health ID: what it is, why it helps, and how to create one",
+    seoTitle: "ABHA health ID: what it is and how to create one",
     description: "A plain guide to the Ayushman Bharat Health Account (ABHA): what the 14-digit number does, how to create it with Aadhaar or a driving licence, and how consent-based sharing works.",
     answer: "ABHA (Ayushman Bharat Health Account) is a free, voluntary 14-digit health ID from the Government of India. It lets you keep prescriptions and reports from different hospitals and labs in one place and share them only when you give consent. You can create it online with your Aadhaar or driving licence in a few minutes.",
     topic: "customers",
@@ -215,6 +222,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "online-doctor-consultation-e-prescription-valid-india",
     title: "Online doctor consultation in India: is an e-prescription valid at a pharmacy?",
+    seoTitle: "Is an online e-prescription valid at a pharmacy?",
     description: "How teleconsultations work under India’s Telemedicine Practice Guidelines, what makes an e-prescription valid, and which medicines cannot be prescribed online.",
     answer: "Yes. Under India’s Telemedicine Practice Guidelines (2020), a registered doctor can consult you by video, audio or chat and issue an e-prescription that pharmacies can accept. It must carry the doctor’s name, registration number, the date and the medicines. Some medicines, such as narcotics and Schedule X drugs, cannot be prescribed in a teleconsultation.",
     topic: "medicines",
@@ -239,6 +247,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "late-night-medicine-bengaluru",
     title: "Need medicine late at night in Bengaluru? Here’s what you can do",
+    seoTitle: "Need medicine late at night in Bengaluru?",
     description: "Practical options when you need medicines at night in Bengaluru: 24-hour pharmacies, hospital pharmacies, delivery apps, and the signs that mean go to emergency, not the chemist.",
     answer: "At night in Bengaluru your options are a 24-hour pharmacy, the pharmacy inside a large hospital (many are open round the clock), or a delivery app that shows which nearby pharmacies are open. If symptoms are severe, such as chest pain, trouble breathing or a high fever in a small baby, go to emergency instead.",
     topic: "care",
@@ -265,6 +274,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "schedule-h-h1-x-drugs-pharmacist-guide",
     title: "Schedule H, H1 and X drugs: a quick guide for pharmacists and pharmacy staff",
+    seoTitle: "Schedule H, H1 and X drugs: a pharmacist's guide",
     description: "What Schedule H, H1 and X mean on a medicine pack, what each needs before you dispense, the H1 register, and how to handle these orders when selling online.",
     answer: "Schedule H medicines need a valid prescription and carry an Rx mark. Schedule H1 medicines, such as certain antibiotics, anti-TB and habit-forming drugs, also need an entry in a separate register with the prescriber, patient, medicine and quantity, kept for three years. Schedule X medicines are narcotic and psychotropic drugs with the strictest prescription, storage and record rules.",
     topic: "pharmacies",
@@ -293,6 +303,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "reduce-expiry-losses-pharmacy",
     title: "How to reduce expiry losses in your pharmacy: 7 habits that actually work",
+    seoTitle: "How to reduce expiry losses in your pharmacy",
     description: "Practical ways for chemists to cut expired and dead stock: FEFO, near-expiry alerts, smarter reorders, distributor returns and a monthly review.",
     answer: "Most expiry loss comes from buying too much of slow movers and not seeing near-expiry batches in time. Sell first-expiry-first-out (FEFO), get alerts three months before expiry, reorder from real sales instead of habit, return near-expiry stock to distributors within their policy window, and review dead stock every month.",
     topic: "pharmacies",
@@ -314,6 +325,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "gst-billing-for-pharmacies-guide",
     title: "GST billing for pharmacies: a simple guide for chemists",
+    seoTitle: "GST billing for pharmacies: a simple guide",
     description: "What a GST-ready pharmacy invoice needs, HSN codes, CGST/SGST versus IGST, input tax credit on purchases, and the returns to file, explained in plain words.",
     answer: "A GST-ready pharmacy invoice shows your GSTIN, an invoice number and date, each item’s HSN code, batch and expiry, quantity, price and the GST rate and amount. Sales within Karnataka are split into CGST and SGST; sales to another state use IGST. Claim input tax credit on your purchases and file your returns on time. Check current GST rates for each HSN code, as rates on medicines have been revised.",
     topic: "pharmacies",

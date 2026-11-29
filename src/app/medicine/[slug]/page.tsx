@@ -19,8 +19,12 @@ export async function generateMetadata({ params }: Props) {
   const p = productBySlug((await params).slug);
   if (!p) return {};
   const d = details(p.id);
-  const what = d?.kind === "drug" ? "uses, side effects and price" : d ? "price, benefits and how to use" : "price and composition";
-  const meta = pageMeta({ title: `${p.name}: ${what}`, description: summary(p), path: productHref(p) });
+  const titles = d?.kind === "drug"
+    ? [`${p.name}: uses, side effects and price`, `${p.name}: uses and price`, `${p.name} price and uses`, p.name]
+    : d
+      ? [`${p.name}: price, benefits and how to use`, `${p.name}: price and benefits`, `${p.name} price`, p.name]
+      : [`${p.name}: price and composition`, `${p.name} price`, p.name];
+  const meta = pageMeta({ title: titles, description: summary(p), path: productHref(p) });
   return isThin(p) ? { ...meta, robots: { index: false, follow: true } } : meta;
 }
 
@@ -34,6 +38,14 @@ const SAFETY: Record<string, [string, string]> = {
 };
 /** Date the MRPs were taken from the product listing (compliance review M1). */
 const MRP_DATE = "4 October 2026";
+/** When the medicine pages' text was last revised (shown on the page and as dateModified for search and AI engines). */
+const PAGE_UPDATED = { iso: "2026-11-29", label: "29 November 2026" };
+/** Official Indian sources a reader can use to check approval, pricing and safe use; linked from every medicine page. */
+const OFFICIAL_SOURCES: [string, string][] = [
+  ["CDSCO: approved drugs and safety alerts", "https://cdsco.gov.in/"],
+  ["NPPA: ceiling prices and the Drugs (Prices Control) Order", "https://nppa.gov.in/en"],
+  ["Pharmacovigilance Programme of India: report a side effect", "https://ipc.gov.in/PvPI/pv_home.html"],
+];
 const tone = (v: string) => (/UNSAFE/.test(v) ? "red" : /CAUTION|CONSULT/.test(v) ? "gold" : "mint") as "red" | "gold" | "mint";
 const cap = (s: string) => s.charAt(0) + s.slice(1).toLowerCase();
 
@@ -147,6 +159,13 @@ export default async function MedicinePage({ params }: Props) {
                 <Icon name="info" size={18} className="mt-px shrink-0" />
                 <p>This information is for reference only and does not replace advice from your doctor or pharmacist. Do not start, stop or change a medicine without medical advice. Details come from the product’s listing and may differ from the pack you receive; always read the label.</p>
               </section>
+              <section aria-labelledby="sources" className="not-prose mt-4 text-[14px] leading-6 text-ink-2">
+                <h2 id="sources" className="d-caption font-semibold text-ink">Check with official sources</h2>
+                <ul className="mt-1 flex flex-col gap-1">
+                  {OFFICIAL_SOURCES.map(([label, href]) => <li key={href}><a href={href} rel="noopener" className="text-green-700 underline underline-offset-2 hover:text-forest">{label}</a></li>)}
+                </ul>
+                <p className="mt-2 text-muted">Page updated <time dateTime={PAGE_UPDATED.iso}>{PAGE_UPDATED.label}</time> · MRP as listed on {MRP_DATE} · Published by MedMate, Bengaluru</p>
+              </section>
             </article>
           </div>
 
@@ -228,7 +247,19 @@ export default async function MedicinePage({ params }: Props) {
         </section>
       </Container>
 
-      {!thin && <JsonLd data={schema(p, d, url)} />}
+      {!thin && <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "@id": `${url}#page`,
+        url,
+        name: p.name,
+        inLanguage: "en-IN",
+        dateModified: PAGE_UPDATED.iso,
+        publisher: { "@id": `${SITE_URL}/#org` },
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        citation: OFFICIAL_SOURCES.map(([name, href]) => ({ "@type": "WebPage", name, url: href })),
+        mainEntity: schema(p, d, url),
+      }} />}
     </main>
   );
 }

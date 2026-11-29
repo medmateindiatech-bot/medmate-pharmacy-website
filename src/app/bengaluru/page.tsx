@@ -6,8 +6,8 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: "Medicine delivery in Bengaluru (Bangalore): areas, pincodes, launching soon",
-    description: `MedMate is launching soon across Bengaluru, from Koramangala and HSR Layout to Whitefield, Hebbal and Electronic City. Find your area among ${AREAS.length}, check your pincode and join the waitlist.`,
+    title: ["Medicine delivery in Bengaluru: areas and pincodes", "Medicine delivery in Bengaluru (Bangalore)"],
+    description: `MedMate is launching across Bengaluru, from Koramangala and HSR Layout to Whitefield. Check your pincode among ${AREAS.length} areas and join the waitlist.`,
     path: "/bengaluru",
   }),
   keywords: ["medicine delivery Bengaluru", "medicine delivery Bangalore", "pharmacy near me Bangalore", "online pharmacy Bengaluru", "Bengaluru pincodes", "Bangalore pincode list"],

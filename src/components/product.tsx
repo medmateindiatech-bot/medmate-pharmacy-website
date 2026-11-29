@@ -39,7 +39,7 @@ export function PackArt({ pack, scale = 1 }: { pack: Pack; scale?: number }) {
 }
 
 export function ProductArt({ p, scale = 1, className = "", eager }: { p: Product; scale?: number; className?: string; eager?: boolean }) {
-  if (p.img) return <img src={p.img} alt={`${p.name} pack`} loading={eager ? "eager" : "lazy"} className={`object-contain mix-blend-multiply ${className}`} />;
+  if (p.img) return <img src={p.img} alt={`${p.name} pack`} width={p.w} height={p.h} loading={eager ? "eager" : "lazy"} decoding="async" className={`object-contain mix-blend-multiply ${className}`} />;
   return <PackArt pack={p.pack ?? { label: p.name.split(" ")[0], color: "green" }} scale={scale} />;
 }
 

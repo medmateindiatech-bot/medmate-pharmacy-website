@@ -16,6 +16,8 @@ export type Block = { h?: string; p?: string[]; ul?: string[] };
 export type Post = {
   slug: string;
   title: string;
+  /** Shorter title for search results (50 characters or fewer) when `title` is too long to show in full. */
+  seoTitle?: string;
   description: string;
   /** Two or three sentences that answer the title's question directly (shown first; quoted by search and AI answers). */
   answer: string;
@@ -40,6 +42,7 @@ const BASE_POSTS: Post[] = [
   {
     slug: "sell-medicines-online-pharmacy-india",
     title: "How a neighbourhood pharmacy can sell medicines online in India",
+    seoTitle: "How a pharmacy can sell medicines online in India",
     description: "A practical guide for chemists: the ways to take orders online, what the rules expect, and how the MedMate Partner console gets your shop ready for online orders and 10-minute delivery.",
     answer: "A neighbourhood pharmacy can sell online without building an app: join a hyperlocal network that shows your stock and prices to people nearby and sends a rider to your counter. You keep selling under your own retail drug licence, your pharmacist still checks every prescription, and you keep your customers.",
     topic: "pharmacies",
@@ -76,6 +79,7 @@ const BASE_POSTS: Post[] = [
   {
     slug: "documents-to-list-pharmacy-online",
     title: "Documents you need to list your pharmacy online: a checklist",
+    seoTitle: "Documents to list your pharmacy online",
     description: "Drug licence (Form 20 and 21), GST, pharmacist registration and more: the documents a chemist needs to set up the MedMate Partner console and sell medicines online.",
     answer: "To list a pharmacy online you need a valid retail drug licence (Form 20 and 21), your registered pharmacist's details, GST registration, PAN, a bank account and basic shop details. FSSAI registration helps if you also sell nutrition products.",
     topic: "pharmacies",
@@ -104,6 +108,7 @@ const BASE_POSTS: Post[] = [
   {
     slug: "order-medicines-online-with-prescription",
     title: "How to order prescription medicines online in Bengaluru",
+    seoTitle: "Order prescription medicines online in Bengaluru",
     description: "How ordering a prescription medicine online works in India, and how it will work on MedMate: a valid prescription, a pharmacist’s check, and a licensed pharmacy near you.",
     answer: "You need a valid prescription from a registered doctor. Upload a clear photo of it when you order; a registered pharmacist checks it before the medicine is packed, and the pharmacy dispenses it under its licence. MedMate, launching soon in Bengaluru, will also offer consultations with a registered doctor who decides independently.",
     topic: "customers",
@@ -168,6 +173,7 @@ const BASE_POSTS: Post[] = [
   {
     slug: "why-pharmacies-sell-below-mrp",
     title: "MRP explained: why pharmacies can sell medicines below MRP",
+    seoTitle: "Why pharmacies can sell medicines below MRP",
     description: "What the maximum retail price on a medicine pack means, how price controls work in India, and why the same medicine can cost less at one pharmacy than another.",
     answer: "MRP is the maximum retail price, including taxes. A pharmacy can never charge more than the MRP, but it is free to charge less, which is why the same medicine costs different amounts at different shops.",
     topic: "medicines",
@@ -186,6 +192,7 @@ const BASE_POSTS: Post[] = [
   {
     slug: "generic-vs-branded-medicines-same-salt",
     title: "Generic vs branded medicines: what “same salt” means",
+    seoTitle: "Generic vs branded medicines: same salt explained",
     description: "Why two medicines with different names can contain the same active ingredient, how to read the composition on the pack, and when a substitute is appropriate.",
     answer: "Two medicines with the same salt, strength and form are meant to work the same way, even if the brand names and prices differ. Check the composition, strength and type of tablet before switching, and ask your doctor first for medicines like epilepsy, thyroid or blood thinners.",
     topic: "medicines",

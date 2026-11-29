@@ -8,8 +8,8 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: "Pharmacy billing software & online store for chemists in Bengaluru",
-    description: "MedMate Partner console for pharmacies: GST billing and POS, batch-wise inventory with expiry alerts, prescriptions, CRM and credit khata in one console, plus your own online store and 10-minute delivery (launching soon). From ₹299 a month, first 3 months free.",
+    title: ["Pharmacy billing software and online store", "Pharmacy billing software for chemists"],
+    description: "Pharmacy software for Indian chemists: GST billing, batch and expiry tracking, credit khata and your own online store. From ₹299 a month, 3 months free.",
     path: "/pharmacy-partner",
   }),
   keywords: ["pharmacy billing software", "pharmacy ERP", "GST billing software for pharmacy", "medical store software Bengaluru", "sell medicines online", "online store for pharmacy", "pharmacy POS", "credit khata app", "MedMate Partner console", "Namma MedMate"],

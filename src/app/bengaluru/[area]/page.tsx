@@ -20,8 +20,13 @@ export async function generateMetadata({ params }: Props) {
   if (!a) return {};
   return {
     ...pageMeta({
-      title: `Medicine delivery in ${a.name}, Bengaluru ${a.pins[0] ?? ""}: coming soon`.replace("  ", " "),
-      description: `MedMate is launching soon in ${a.name}${a.pins.length ? ` (${a.pins.join(", ")})` : ""}, ${a.zone}: medicines from licensed pharmacies near you, with prices compared and delivery tracked. Join the waitlist.`,
+      title: [
+        `Medicine delivery in ${a.name}, Bengaluru ${a.pins[0] ?? ""}`,
+        `Medicine delivery in ${a.name} ${a.pins[0] ?? ""}`,
+        `Medicine delivery in ${a.name}, Bengaluru`,
+        `Medicine delivery in ${a.name}`,
+      ],
+      description: `MedMate is launching in ${a.name}${a.pins.length ? ` (${a.pins.slice(0, 2).join(", ")})` : ""}: medicines from licensed pharmacies near you, prices compared, delivery tracked. Join the waitlist.`,
       path: `/bengaluru/${a.slug}`,
     }),
     keywords: [`medicine delivery ${a.name}`, `pharmacy near me ${a.name}`, `chemist in ${a.name}`, `medical shop ${a.name} Bangalore`, ...a.pins.map((p) => `pharmacy ${p}`)],

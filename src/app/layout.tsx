@@ -6,7 +6,7 @@ import { FloatingApp, GetAppDialog, MobileCta } from "@/components/get-app";
 import { LangProvider } from "@/components/lang";
 import { JsonLd } from "@/components/ui";
 import { qrSvg } from "@/lib/qr";
-import { COMPANY, DEFAULT_DESCRIPTION, DEFAULT_TITLE, IOS_URL, OG_IMAGE, PLAY_URL, SITE_URL, downloadUrl, whatsappHref } from "@/lib/site";
+import { CIN, COMPANY, DEFAULT_DESCRIPTION, GSTIN, SUPPORT, DEFAULT_TITLE, IOS_URL, OG_IMAGE, PLAY_URL, SITE_URL, downloadUrl, whatsappHref } from "@/lib/site";
 
 const outfit = Outfit({ variable: "--font-outfit", subsets: ["latin"], display: "swap" });
 // Serif for big headlines only (founder, 2026-11-09). Body, buttons and labels stay in Outfit.
@@ -64,11 +64,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             legalName: COMPANY,
             url: SITE_URL,
             logo: `${SITE_URL}/logo.png`,
-            address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressRegion: "Karnataka", addressCountry: "IN" },
+            address: { "@type": "PostalAddress", streetAddress: "2nd Floor, 190/108/2, Lakedew Residency, Haralur Main Road, HSR Layout", addressLocality: "Bengaluru", addressRegion: "Karnataka", postalCode: "560102", addressCountry: "IN" },
+            ...(SUPPORT.phone || SUPPORT.email ? { contactPoint: { "@type": "ContactPoint", contactType: "customer support", areaServed: "IN", availableLanguage: ["English", "Hindi", "Kannada"], ...(SUPPORT.phone ? { telephone: SUPPORT.phone } : {}), ...(SUPPORT.email ? { email: SUPPORT.email } : {}) } } : {}),
+            ...(CIN ? { identifier: { "@type": "PropertyValue", propertyID: "CIN", value: CIN } } : {}),
+            taxID: GSTIN,
             areaServed: { "@type": "City", name: "Bengaluru" },
             slogan: "Care, delivered in minutes",
             foundingDate: "2026",
-            founder: { "@type": "Person", name: "Roni Paul", jobTitle: "Founder & CEO" },
+            founder: { "@type": "Person", name: "Roni Paul", jobTitle: "Founder & CEO", url: "https://ronipaul.com", sameAs: ["https://ronipaul.com"] },
             ...(sameAs.length ? { sameAs } : {}),
           },
           {

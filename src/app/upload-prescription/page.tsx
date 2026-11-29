@@ -2,7 +2,7 @@ import { FeatureLanding } from "@/components/feature";
 import { pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Upload a prescription and order medicines in Bengaluru: coming soon",
+  title: ["Upload a prescription and order medicines", "Upload a prescription, order medicines in Bengaluru"],
   description: "MedMate is launching soon in Bengaluru: upload a photo of your prescription and get the medicines from a licensed pharmacy near you. A pharmacist checks every prescription before packing.",
   path: "/upload-prescription",
 });

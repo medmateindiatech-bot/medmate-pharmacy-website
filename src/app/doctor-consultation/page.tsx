@@ -2,8 +2,8 @@ import { FeatureLanding } from "@/components/feature";
 import { pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Online doctor consultation in Bengaluru: coming soon",
-  description: "MedMate is launching teleconsultations with registered doctors in Bengaluru. The doctor decides independently whether a prescription is right for you, and a pharmacist checks every prescription before dispensing.",
+  title: "Online doctor consultation in Bengaluru",
+  description: "Talk to a registered doctor online in Bengaluru, launching soon on MedMate. The doctor decides independently, and a pharmacist checks every prescription.",
   path: "/doctor-consultation",
 });
 

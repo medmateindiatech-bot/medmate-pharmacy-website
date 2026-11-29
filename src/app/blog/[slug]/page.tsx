@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const post = postBySlug((await params).slug);
   if (!post) return {};
-  const meta = pageMeta({ title: post.title, description: post.description, path: `/blog/${post.slug}`, type: "article" });
+  const meta = pageMeta({ title: [post.title, ...(post.seoTitle ? [post.seoTitle] : [])], description: post.description, path: `/blog/${post.slug}`, type: "article" });
   return {
     ...meta,
     keywords: post.keywords,

@@ -14,12 +14,19 @@ export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ cat: c.slug }));
 }
 
+/** "Fever & Pain" → "Fever & Pain medicines"; names that already say medicines stay as they are. */
+const catName = (name: string) => (/medicines?$/i.test(name) ? name : `${name} medicines`);
+
 export async function generateMetadata({ params }: Props) {
   const c = categoryBySlug((await params).cat);
   if (!c) return {};
   return pageMeta({
-    title: `${c.name} medicines: composition, uses and MRP`,
-    description: `${c.name} medicines and products: ${c.blurb} ${c.products.length} products with composition, MRP and safety information. MedMate is launching soon in Bengaluru.`,
+    title: [
+      `${catName(c.name)}: composition, uses and MRP`,
+      `${catName(c.name)}: uses and MRP`,
+      `${catName(c.name)} and MRP`,
+    ],
+    description: `${c.products.length} ${c.name.toLowerCase()} products with composition, uses, MRP and safety information. ${c.blurb}`,
     path: `/medicines/${c.slug}`,
   });
 }

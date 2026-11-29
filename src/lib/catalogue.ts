@@ -16,6 +16,9 @@ export type Product = {
   mrp: number;
   rx?: boolean;
   img?: string;
+  /** Pixel size of `img`, so the page can reserve its space before it loads. */
+  w?: number;
+  h?: number;
   pack?: Pack;
   use?: string;
 };
@@ -139,6 +142,8 @@ export function summary(p: Product, max = 155) {
     p.rx ? "Prescription required." : "",
     "Medicine information from MedMate, Bengaluru.",
   ];
+  // A very long composition can make the first sentence alone too long; fall back to name and maker so it is never empty.
+  if (parts[0].length > max - 30) parts[0] = `${p.name} by ${p.brand}.`;
   let out = "";
   for (const s of parts.filter(Boolean)) {
     if ((out + " " + s).trim().length > max) break;

@@ -5,8 +5,8 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: "MedMate blog: medicines, prescriptions and selling online",
-    description: "Plain-language articles on ordering prescription medicines, spotting fake medicines, MRP and generics, storing medicines at home, and how neighbourhood pharmacies can sell online.",
+    title: ["MedMate blog: medicines, prescriptions, pharmacies", "MedMate blog"],
+    description: "Plain-language guides on prescriptions, fake medicines, MRP and generics, storing medicines at home, and how pharmacies can sell online.",
     path: "/blog",
   }),
   alternates: { canonical: "/blog", types: { "application/rss+xml": [{ url: "/blog/rss.xml", title: "MedMate blog" }] } },

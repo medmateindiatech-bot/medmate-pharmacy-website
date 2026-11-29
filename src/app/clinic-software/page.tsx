@@ -5,8 +5,8 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: "MedMate Doctor: clinic software for India, coming soon",
-    description: "MedMate Doctor is clinic software built for Indian clinics: check-in and queue, vitals, a Doctor Console with prescription safety checks, signed e-prescriptions, GST billing, appointments and teleconsultation, ready for ABDM. Coming soon; join early access.",
+    title: ["Clinic software for Indian doctors: MedMate Doctor", "Clinic software for Indian doctors"],
+    description: "Clinic software built for Indian clinics: queue, vitals, e-prescriptions with safety checks, GST billing and teleconsultation, ready for ABDM. Coming soon.",
     path: "/clinic-software",
   }),
   keywords: ["clinic management software India", "clinic software Bengaluru", "doctor prescription software", "e-prescription software", "ABDM clinic software", "polyclinic software", "OPD management software", "MedMate Doctor"],

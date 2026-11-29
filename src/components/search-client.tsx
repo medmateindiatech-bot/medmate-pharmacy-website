@@ -63,7 +63,7 @@ export function SearchClient() {
               <li key={x.u}>
                 <Link href={x.u} className="lift flex items-center gap-4 rounded-2xl border border-line p-3">
                   <span className="art-bg flex size-16 shrink-0 items-center justify-center rounded-xl p-1.5">
-                    {x.i ? <img src={x.i} alt="" loading="lazy" className="h-full w-full object-contain mix-blend-multiply" /> : <Icon name="pill" size={24} className="text-green-700" />}
+                    {x.i ? <img src={x.i} alt="" width={56} height={56} loading="lazy" className="h-full w-full object-contain mix-blend-multiply" /> : <Icon name="pill" size={24} className="text-green-700" />}
                   </span>
                   <span className="flex min-w-0 flex-1 flex-col">
                     <span className="flex items-center gap-2"><span className="truncate font-semibold">{x.n}</span>{x.r ? <span className="d-tag rounded-md bg-red-bg px-1.5 text-red">Rx</span> : null}</span>
