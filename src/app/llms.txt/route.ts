@@ -34,7 +34,7 @@ Full text of every article and FAQ: ${SITE_URL}/llms-full.txt
 - [For pharmacies: Partner console, pricing and free demo](${SITE_URL}/pharmacy-partner)
 - [For clinics: MedMate Doctor clinic software (coming soon), early access](${SITE_URL}/clinic-software)
 - [About MedMate: founder Roni Paul's story and the team](${SITE_URL}/about)
-- [Medicine delivery in Bengaluru, launching soon: areas and pincodes](${SITE_URL}/bengaluru)
+- [Order medicines online in Bengaluru (launching soon): areas and pincodes](${SITE_URL}/bengaluru)
 - [All medicines](${SITE_URL}/medicines): ${PRODUCTS.length} products in ${CATEGORIES.length} categories
 
 ## Blog

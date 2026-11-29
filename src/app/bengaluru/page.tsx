@@ -6,11 +6,11 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: ["Medicine delivery in Bengaluru: areas and pincodes", "Medicine delivery in Bengaluru (Bangalore)"],
-    description: `MedMate is launching across Bengaluru, from Koramangala and HSR Layout to Whitefield. Check your pincode among ${AREAS.length} areas and join the waitlist.`,
+    title: ["Order medicines online in Bengaluru: areas and pincodes", "Medicine delivery in Bengaluru: areas and pincodes"],
+    description: `Order medicines online in Bengaluru from licensed pharmacies near you. MedMate is launching across ${AREAS.length} areas, from Koramangala to Whitefield.`,
     path: "/bengaluru",
   }),
-  keywords: ["medicine delivery Bengaluru", "medicine delivery Bangalore", "pharmacy near me Bangalore", "online pharmacy Bengaluru", "Bengaluru pincodes", "Bangalore pincode list"],
+  keywords: ["order medicine online Bengaluru", "online medicine order Bangalore", "medicine delivery Bengaluru", "medicine delivery Bangalore", "pharmacy near me Bangalore", "online pharmacy Bengaluru", "Bengaluru pincodes", "Bangalore pincode list"],
 };
 
 const FAQS: [string, string][] = [
@@ -33,7 +33,7 @@ export default function Bengaluru() {
             <div className="flex flex-col gap-5">
               <p className="d-eyebrow text-gold">Launching soon · {AREAS.length} areas · {pins.length} pincodes</p>
               <h1 className="d-hero">Medicine delivery in <span className="text-gold">Bengaluru</span></h1>
-              <p className="d-lead max-w-[620px] text-mint-200">MedMate is launching soon across Bengaluru (Bangalore): medicines from licensed neighbourhood pharmacies, with prices compared and delivery tracked. Find your area below and join the waitlist.</p>
+              <p className="d-lead max-w-[620px] text-mint-200">Order medicines online in Bengaluru (Bangalore) from licensed neighbourhood pharmacies, with prices compared and delivery tracked. MedMate is launching soon; find your area below and join the waitlist.</p>
               <div className="flex flex-wrap gap-3">
                 <GetAppLink from="bengaluru-hub" variant="gold">Join the waitlist<Icon name="chev-r" size={18} /></GetAppLink>
                 <a href="#pincodes" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">All pincodes</a>
