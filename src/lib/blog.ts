@@ -58,7 +58,7 @@ const BASE_POSTS: Post[] = [
       ] },
       { h: "What the rules expect", p: [
         "Every sale still happens under your retail drug licence, issued under the Drugs and Cosmetics Act, 1940 and its Rules. A registered pharmacist must check prescriptions before prescription-only medicines are dispensed, exactly as at the counter.",
-        "Schedule H and H1 medicines need a valid prescription, and H1 sales go into your register. Schedule X medicines carry far stricter controls; check the current rules before offering any of them for delivery. Rules specific to online pharmacy sales have been drafted but are still evolving, so keep your licences current and take professional advice when they change.",
+        "Schedule H and H1 medicines need a valid prescription, and H1 sales go into your register. Schedule X medicines carry far stricter controls; check the current rules before offering any of them for delivery. Rules specific to online pharmacy sales have been drafted but are still evolving, so keep your licences current and take professional advice when they change. Our founder has written a longer, sourced walk-through of each rule: [how to sell medicine online in India legally](https://ronipaul.com/notes/how-to-sell-medicine-online-india-legally).",
       ] },
       { h: "How MedMate works for your pharmacy", ul: [
         "**One console from day one.** The [MedMate Partner console](/pharmacy-partner) runs GST billing, batch-wise inventory with expiry alerts, purchases, prescriptions, CRM and credit khata on the laptop, tablet or phone you already have.",

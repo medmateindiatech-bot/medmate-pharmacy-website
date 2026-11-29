@@ -8,7 +8,7 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: ["Pharmacy billing software and online store", "Pharmacy billing software for chemists"],
+    title: ["Pharmacy management software for medical shops", "Pharmacy billing software and online store", "Pharmacy billing software for chemists"],
     description: "Pharmacy software for Indian chemists: GST billing, batch and expiry tracking, credit khata and your own online store. From ₹299 a month, 3 months free.",
     path: "/pharmacy-partner",
   }),

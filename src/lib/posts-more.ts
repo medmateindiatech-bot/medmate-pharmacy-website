@@ -247,7 +247,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "late-night-medicine-bengaluru",
     title: "Need medicine late at night in Bengaluru? Here’s what you can do",
-    seoTitle: "Need medicine late at night in Bengaluru?",
+    seoTitle: "24-hour pharmacies in Bengaluru: medicine at night",
     description: "Practical options when you need medicines at night in Bengaluru: 24-hour pharmacies, hospital pharmacies, delivery apps, and the signs that mean go to emergency, not the chemist.",
     answer: "At night in Bengaluru your options are a 24-hour pharmacy, the pharmacy inside a large hospital (many are open round the clock), or a delivery app that shows which nearby pharmacies are open. If symptoms are severe, such as chest pain, trouble breathing or a high fever in a small baby, go to emergency instead.",
     topic: "care",
