@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { FeatureLanding } from "@/components/feature";
 import { Heading, Icon } from "@/components/ui";
+import { APP_FAQS } from "@/lib/landing";
 import { pageMeta } from "@/lib/site";
 
 // Search and AI landing page for "medicine delivery app" (about 9,900 searches a month in India, rising) and the
@@ -63,14 +64,7 @@ export default function MedicineDeliveryApp() {
           </ul>
         </section>
       }
-      faqs={[
-        ["What is the best medicine delivery app in Bengaluru?", "It depends on what matters to you. MedMate, launching soon, is built for Bengaluru: it orders from licensed pharmacies near you, shows each one’s price before you pay, and tracks the rider to your door. Whichever app you use, check that it supplies from licensed pharmacies and gives you a proper bill."],
-        ["Is the MedMate app available yet?", "Not yet. MedMate is launching soon in Bengaluru on Android and iPhone. Join the waitlist and we will message you when it is live in your area."],
-        ["How is MedMate different from other medicine apps?", "Your order is filled by a licensed neighbourhood pharmacy close to you rather than a distant warehouse, and you can compare what nearby pharmacies charge before you choose one."],
-        ["Can I order prescription medicines on the app?", "Yes, against a valid prescription. Upload a clear photo; a registered pharmacist checks it before the medicines are dispensed."],
-        ["How will I pay?", "You will be able to pay by UPI, card or cash on delivery."],
-        ["I own a pharmacy. Can I join?", "Yes. Pharmacies can use the MedMate Partner console for billing and inventory today and go live on the app when it launches. See the page for pharmacies."],
-      ]}
+      faqs={APP_FAQS}
     />
   );
 }

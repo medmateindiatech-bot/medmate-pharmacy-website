@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FeatureLanding } from "@/components/feature";
 import { Heading, Icon } from "@/components/ui";
 import { AREAS, POPULAR_AREAS } from "@/lib/areas";
+import { HOME_DELIVERY_FAQS } from "@/lib/landing";
 import { pageMeta } from "@/lib/site";
 
 // Search landing page for "medicine home delivery" (about 12,000 searches a month in India, Veritas, 29 Nov 2026)
@@ -74,15 +75,7 @@ export default function MedicineHomeDelivery() {
           </section>
         </>
       }
-      faqs={[
-        ["Does MedMate deliver medicines at home in Bengaluru yet?", "Not yet. MedMate is launching soon in Bengaluru. Join the waitlist with your pincode and we will message you when pharmacies near you go live."],
-        ["Who delivers the medicines?", "Your order is packed by a licensed pharmacy near you and brought to your door by a MedMate rider or the pharmacy’s own staff, with live tracking and an OTP when you receive it."],
-        ["Can I get prescription medicines delivered at home?", "Yes, against a valid prescription. Upload a clear photo; a registered pharmacist checks it before the medicines are dispensed. Without a valid prescription, prescription medicines are not supplied."],
-        ["How much does medicine home delivery cost?", "Each pharmacy sets its medicine prices, which can be below MRP but never above it. The app shows the price and any delivery charge for your order before you pay."],
-        ["How fast is delivery?", "Orders come from pharmacies a short distance from you, so most should reach you quickly. The app will show each pharmacy’s delivery time before you order."],
-        ["Can I get medicines delivered late at night?", "That depends on which pharmacies near you are open. MedMate will show the pharmacies open now and how long each will take. Until then, see our guide to getting medicine late at night in Bengaluru, and for chest pain, trouble breathing or other emergencies call 112."],
-        ["How do I pay?", "You will be able to pay by UPI, card or cash on delivery."],
-      ]}
+      faqs={HOME_DELIVERY_FAQS}
     />
   );
 }

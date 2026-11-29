@@ -6,6 +6,7 @@ import { Footer, Header } from "@/components/chrome";
 import { FloatingApp, GetAppDialog, MobileCta } from "@/components/get-app";
 import { LangProvider } from "@/components/lang";
 import { JsonLd } from "@/components/ui";
+import { FOUNDER } from "@/lib/about";
 import { qrSvg } from "@/lib/qr";
 import { CIN, COMPANY, GA_ID, DEFAULT_DESCRIPTION, GSTIN, SUPPORT, DEFAULT_TITLE, IOS_URL, OG_IMAGE, PLAY_URL, SITE_URL, downloadUrl, whatsappHref } from "@/lib/site";
 
@@ -81,7 +82,7 @@ gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow
             areaServed: { "@type": "City", name: "Bengaluru" },
             slogan: "Care, delivered in minutes",
             foundingDate: "2026",
-            founder: { "@type": "Person", name: "Roni Paul", jobTitle: "Founder & CEO", url: "https://ronipaul.com", sameAs: ["https://ronipaul.com"] },
+            founder: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: FOUNDER.site, image: `${SITE_URL}${FOUNDER.photo}`, sameAs: [FOUNDER.site, FOUNDER.instagram] },
             ...(sameAs.length ? { sameAs } : {}),
           },
           {

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FeatureLanding } from "@/components/feature";
 import { Heading, Icon } from "@/components/ui";
 import { CATEGORIES } from "@/lib/catalogue";
+import { PRICE_FAQS } from "@/lib/landing";
 import { pageMeta } from "@/lib/site";
 
 // Search and AI landing page for "medicine price comparison" / "compare medicine prices online" and the tracked
@@ -83,13 +84,7 @@ export default function CompareMedicinePrices() {
           </section>
         </>
       }
-      faqs={[
-        ["How can I compare medicine prices across pharmacies in Bengaluru?", "Ask each chemist for their price on the same pack, or, when MedMate launches, add your medicines once and see every nearby licensed pharmacy’s total, with delivery time and charge, side by side before you pay."],
-        ["Can a pharmacy charge more than MRP?", "No. MRP is the maximum retail price including all taxes. Charging more is not allowed; any pharmacy may charge less."],
-        ["Why does the same medicine cost different amounts at different chemists?", "Pharmacies set their own discounts below MRP, depending on what they paid their distributor and how much they sell."],
-        ["Are cheaper same-salt medicines as good?", "Medicines with the same active ingredient, strength and form are meant to work the same way. A pharmacist can offer one only with your consent; ask your doctor if you are unsure."],
-        ["Does MedMate charge extra on top of the pharmacy’s price?", "The app shows the pharmacy’s price and any delivery charge for your order before you pay, so you see the full amount up front."],
-      ]}
+      faqs={PRICE_FAQS}
     />
   );
 }

@@ -8,7 +8,7 @@ export const FOUNDER = {
   role: "Founder & CEO",
   photo: "/people/roni-paul.webp",
   /** Roni Paul's founder page (story, press kit, speaking). */
-  site: "https://namma-medmate.netlify.app/roni-paul",
+  site: "https://ronipaul.com",
   instagram: "https://www.instagram.com/the_roni_paul/",
   oneLine: "Roni Paul is a health-tech entrepreneur from Bengaluru and the founder and CEO of MedMate, the platform where people buy medicine from their neighbourhood pharmacy. It is his third company since 2019.",
   quote: "Your shop has looked after this neighbourhood for years. Somebody should look after your shop now.",
@@ -58,7 +58,7 @@ export const VALUES: [string, string, string][] = [
 
 /** Team as listed on the founder's About page. Only the founder has a photo. */
 export const TEAM: { name: string; role: string; note?: string; photo?: string; site?: string }[] = [
-  { name: "Roni Paul", role: "Founder & CEO", note: "Health-tech entrepreneur · studied medicine at Astana Medical University", photo: "/people/roni-paul.webp", site: "https://namma-medmate.netlify.app/roni-paul" },
+  { name: "Roni Paul", role: "Founder & CEO", note: "Health-tech entrepreneur · studied medicine at Astana Medical University", photo: "/people/roni-paul.webp", site: "https://ronipaul.com" },
   { name: "Dr Sri Hari Alapati", role: "Medical Advisor", note: "Paediatrician · Founder, Revive Hospitals" },
   { name: "Reyansh Sharma", role: "CTO" },
   { name: "Akash Raj", role: "CDM" },

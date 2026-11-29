@@ -2,6 +2,7 @@ import { plainText } from "@/components/rich";
 import { AREAS } from "@/lib/areas";
 import { POSTS, TOPICS } from "@/lib/blog";
 import { FAQS } from "@/lib/content";
+import { LANDING_PAGES } from "@/lib/landing";
 import { FAQS as PARTNER_FAQS, PLANS } from "@/lib/partner";
 import { COMPANY, SITE_URL } from "@/lib/site";
 
@@ -20,6 +21,8 @@ export function GET() {
 
 ## Customer questions
 ${FAQS.map(([q, a]) => `Q: ${q}\nA: ${a}`).join("\n\n")}
+
+${LANDING_PAGES.map((l) => `## ${l.title}\nURL: ${SITE_URL}${l.path}\n\n${l.faqs.map(([q, a]) => `Q: ${q}\nA: ${a}`).join("\n\n")}`).join("\n\n")}
 
 ## Pharmacy partner questions
 ${PARTNER_FAQS.map(([q, a]) => `Q: ${q}\nA: ${a}`).join("\n\n")}
