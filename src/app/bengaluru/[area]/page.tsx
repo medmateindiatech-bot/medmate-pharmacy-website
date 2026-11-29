@@ -2,13 +2,21 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/product";
 import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd, Qr } from "@/components/ui";
-import { AREAS, areaBySlug, localities, nearby } from "@/lib/areas";
-import { CATEGORIES, POPULAR } from "@/lib/catalogue";
+import { AREAS, PINCODES, areaBySlug, localities, nearby } from "@/lib/areas";
+import { CATEGORIES, PRODUCTS, isThin } from "@/lib/catalogue";
 import { STEPS } from "@/lib/content";
 import { qrSvg } from "@/lib/qr";
 import { SITE_URL, downloadUrl, pageMeta } from "@/lib/site";
 
 type Props = { params: Promise<{ area: string }> };
+
+/** Non-prescription products with a photo; each area page shows a different six, so the pages are not copies. */
+const ESSENTIALS = PRODUCTS.filter((p) => !p.rx && p.img && !isThin(p));
+const essentialsFor = (slug: string) => {
+  const i = Math.max(0, AREAS.findIndex((x) => x.slug === slug));
+  const start = (i * 6) % ESSENTIALS.length;
+  return [...ESSENTIALS.slice(start), ...ESSENTIALS.slice(0, start)].slice(0, 6);
+};
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -44,6 +52,7 @@ export default async function AreaPage({ params }: Props) {
     [`Does MedMate deliver medicines in ${a.name} yet?`, `Not yet. MedMate is launching soon in Bengaluru. Join the waitlist with your ${a.name} pincode${a.pins.length ? ` (${pinText})` : ""} and we will message you when pharmacies near you go live.`],
     [`How fast will medicine delivery be in ${a.name}?`, "MedMate is designed to deliver from pharmacies a short distance from you. When it launches, the app will show each pharmacy’s delivery time and charge before you pay."],
     [`Will I be able to order prescription medicines in ${a.name}?`, "Yes. Prescription medicines will be dispensed only by a licensed pharmacy against a valid prescription, checked by a pharmacist. You can upload yours, or book a consultation with a registered doctor who decides independently."],
+    ...(near.length ? [[`Which areas are near ${a.name}?`, `Nearby areas in ${a.zone} include ${near.slice(0, 6).map((n) => n.name).join(", ")}. MedMate is launching across all of them, so you can join the waitlist with any of their pincodes.`] as [string, string]] : []),
     ...(a.pins.length ? [[`Which pincodes does ${a.name} cover?`, `${a.name} falls under pincode${a.pins.length > 1 ? "s" : ""} ${pinText}. India Post localities here include ${places.slice(0, 8).join(", ")}.`] as [string, string]] : []),
   ];
 
@@ -94,7 +103,15 @@ export default async function AreaPage({ params }: Props) {
         {places.length > 0 && (
           <section aria-labelledby="localities-h" className="flex flex-col gap-4">
             <h2 id="localities-h" className="d-h3">Localities around {a.name}</h2>
-            <p className="max-w-[760px] text-ink-2">India Post localities in {pinText}: {places.join(", ")}.</p>
+            <p className="max-w-[760px] text-ink-2">India Post post offices for each {a.name} pincode. Join the waitlist with yours.</p>
+            <dl className="grid max-w-[900px] divide-y divide-line rounded-2xl border border-line">
+              {a.pins.map((pin) => (
+                <div key={pin} className="grid gap-1 px-4 py-3 sm:grid-cols-[110px_1fr] sm:gap-4 sm:px-5">
+                  <dt className="font-bold text-forest">{pin}</dt>
+                  <dd className="text-[15px] leading-6 text-ink-2">{(PINCODES[pin] ?? []).join(", ") || "Bengaluru"}</dd>
+                </div>
+              ))}
+            </dl>
           </section>
         )}
 
@@ -103,7 +120,7 @@ export default async function AreaPage({ params }: Props) {
             <h2 id="popular-h" className="d-h2">Everyday <span className="text-green">essentials</span></h2>
             <Link href="/medicines" className="inline-flex min-h-11 items-center font-semibold text-green-700 hover:underline sm:min-h-0">All medicines</Link>
           </div>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">{POPULAR.slice(0, 6).map((p) => <ProductCard key={p.id} p={p} />)}</div>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">{essentialsFor(a.slug).map((p) => <ProductCard key={p.id} p={p} />)}</div>
           <div className="pill-list flex flex-wrap gap-2">
             {CATEGORIES.slice(0, 10).map((c) => <Link key={c.id} href={`/medicines/${c.slug}`} className="rounded-full border border-line px-4 py-2 font-medium text-ink-2 hover:border-green hover:text-green">{c.name}</Link>)}
           </div>

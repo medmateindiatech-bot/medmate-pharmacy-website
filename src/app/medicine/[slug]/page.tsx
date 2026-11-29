@@ -19,11 +19,16 @@ export async function generateMetadata({ params }: Props) {
   const p = productBySlug((await params).slug);
   if (!p) return {};
   const d = details(p.id);
+  // Two listings can share a name (e.g. 1 bottle and a pack of 3); add the pack so their titles differ.
+  const name = PRODUCTS.some((x) => x.id !== p.id && x.name === p.name) && p.sub ? `${p.name}, ${p.sub.toLowerCase()}` : p.name;
   const titles = d?.kind === "drug"
-    ? [`${p.name}: uses, side effects and price`, `${p.name}: uses and price`, `${p.name} price and uses`, p.name]
+    ? [`${name}: uses, side effects and price`, `${name}: uses and price`, `${name} price and uses`, name]
     : d
-      ? [`${p.name}: price, benefits and how to use`, `${p.name}: price and benefits`, `${p.name} price`, p.name]
-      : [`${p.name}: price and composition`, `${p.name} price`, p.name];
+      ? [`${name}: price, benefits and how to use`, `${name}: price and benefits`, `${name} price`, name]
+      : [`${name}: price and composition`, `${name} price`, name];
+  // If even the shortest option is too long, the title is cut at 60 characters; for same-named listings put the
+  // pack first so the cut titles still differ.
+  if (name !== p.name) titles.push(`${p.sub}: ${p.name}`);
   const meta = pageMeta({ title: titles, description: summary(p), path: productHref(p) });
   return isThin(p) ? { ...meta, robots: { index: false, follow: true } } : meta;
 }
