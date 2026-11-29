@@ -6,7 +6,7 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: ["Order medicines online in Bengaluru: areas and pincodes", "Medicine delivery in Bengaluru: areas and pincodes"],
+    title: ["Order medicines online in Bengaluru, by area", "Medicine delivery in Bengaluru: areas and pincodes"],
     description: `Order medicines online in Bengaluru from licensed pharmacies near you. MedMate is launching across ${AREAS.length} areas, from Koramangala to Whitefield.`,
     path: "/bengaluru",
   }),
