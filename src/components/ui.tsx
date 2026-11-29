@@ -72,7 +72,7 @@ export function GetAppLink({ from, to, children, variant = "primary", className 
     outlineDark: "border-[1.5px] border-white/40 text-white hover:bg-white/10",
   }[variant];
   return (
-    <a href={downloadHref(from, to)} data-get-app={from} data-to={to} className={`press d-btn inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-5 max-sm:w-full ${v} ${className}`}>
+    <a href={downloadHref(from, to)} rel="nofollow" data-get-app={from} data-to={to} className={`press d-btn inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-5 max-sm:w-full ${v} ${className}`}>
       {children}
     </a>
   );
@@ -98,7 +98,7 @@ export function StoreButtons({ dark = false, from }: { dark?: boolean; from: str
     <div className={`flex flex-wrap gap-2.5 max-sm:[&>*]:flex-1 max-sm:[&>*]:justify-center ${none ? "max-sm:hidden" : ""}`}>
       {stores.map((s) =>
         s.url ? (
-          <a key={s.name} href={`${downloadHref(from)}`} data-get-app={from} className={`press ${base}`}>
+          <a key={s.name} href={`${downloadHref(from)}`} rel="nofollow" data-get-app={from} className={`press ${base}`}>
             {s.glyph}
             <span className="flex flex-col leading-none"><span className="text-[10px] font-medium opacity-80">{s.top}</span><span className="text-[14px] font-bold sm:text-[15px]">{s.name}</span></span>
           </a>

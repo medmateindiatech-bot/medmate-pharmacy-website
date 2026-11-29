@@ -58,7 +58,11 @@ export default async function MedicinePage({ params }: Props) {
   const deep = downloadUrl("product");
   const qr = await qrSvg(deep);
   const subs = sameSalt(p).slice(0, 8);
-  const similar = cat.products.filter((x) => x.id !== p.id && !subs.includes(x)).slice(0, 5);
+  // The products listed after this one in its category (wrapping round), so every medicine page is linked from
+  // about five others instead of every page showing the same first five.
+  const others = cat.products.filter((x) => x.id !== p.id && !subs.includes(x));
+  const at = Math.max(0, cat.products.indexOf(p));
+  const similar = [...others.slice(at), ...others.slice(0, at)].slice(0, 5);
   const mrp = d?.mrp ? Math.round(d.mrp * 100) / 100 : p.mrp;
   const sections = buildSections(p, d);
   const thin = isThin(p);

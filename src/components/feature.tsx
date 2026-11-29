@@ -15,6 +15,8 @@ export type FeatureProps = {
   steps: [string, string, string][];
   points: [string, string, string][];
   faqs: [string, string][];
+  /** Extra sections shown before the questions (for example area links on a city page). */
+  extra?: React.ReactNode;
 };
 
 /** Landing page for one app feature: hero with QR, steps, benefits, FAQ and a closing call to action. */
@@ -79,6 +81,8 @@ export async function FeatureLanding(f: FeatureProps) {
             </div>
           ))}
         </section>
+
+        {f.extra}
 
         <section className="grid gap-6 lg:grid-cols-[1fr_1.6fr] lg:gap-10">
           <Heading title="Common" accent="questions" />

@@ -27,6 +27,7 @@ Full text of every article and FAQ: ${SITE_URL}/llms-full.txt
 - [Contact and grievances](${SITE_URL}/contact) · [Privacy notice](${SITE_URL}/privacy) · [Terms of use](${SITE_URL}/terms)
 - [Doctor consultation (coming soon)](${SITE_URL}/doctor-consultation)
 - [Upload a prescription (coming soon)](${SITE_URL}/upload-prescription)
+- [Medicine home delivery in Bengaluru (coming soon)](${SITE_URL}/medicine-home-delivery)
 - [For pharmacies: Partner console, pricing and free demo](${SITE_URL}/pharmacy-partner)
 - [For clinics: MedMate Doctor clinic software (coming soon), early access](${SITE_URL}/clinic-software)
 - [About MedMate: founder Roni Paul's story and the team](${SITE_URL}/about)
