@@ -23,7 +23,7 @@ export const REGISTERED_OFFICE = "2nd Floor, Plot No 190/108/2, Haralur Main Roa
 /** Fill these in to show them in the footer and on /contact (E-Commerce Rules 2020, IT Rules 2021). Empty values are not shown. */
 export const CIN = "U86909KA2026PTC224040";
 export const GSTIN = "29AAVCM1995Q1Z2";
-export const SUPPORT = { email: "medmateindiatech@gmail.com", phone: "+91 80504 52929" };
+export const SUPPORT = { email: "ronipaul@medmatepharmacy.com", phone: "+91 80504 52929" };
 export const GRIEVANCE_OFFICER = { name: "", designation: "", email: "", phone: "" };
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
