@@ -25,6 +25,8 @@ export const CIN = "U86909KA2026PTC224040";
 export const GSTIN = "29AAVCM1995Q1Z2";
 export const SUPPORT = { email: "ronipaul@medmatepharmacy.com", phone: "+91 80504 52929" };
 export const GRIEVANCE_OFFICER = { name: "", designation: "", email: "", phone: "" };
+/** Google Analytics 4 measurement ID (property "medmatepharmacy.com", owned by medmateindiatech@gmail.com). Empty turns analytics off. */
+export const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "G-R8QPCC8VLM";
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
 

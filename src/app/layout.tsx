@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Fraunces, Outfit } from "next/font/google";
 import "./globals.css";
 import { Footer, Header } from "@/components/chrome";
@@ -6,7 +7,7 @@ import { FloatingApp, GetAppDialog, MobileCta } from "@/components/get-app";
 import { LangProvider } from "@/components/lang";
 import { JsonLd } from "@/components/ui";
 import { qrSvg } from "@/lib/qr";
-import { CIN, COMPANY, DEFAULT_DESCRIPTION, GSTIN, SUPPORT, DEFAULT_TITLE, IOS_URL, OG_IMAGE, PLAY_URL, SITE_URL, downloadUrl, whatsappHref } from "@/lib/site";
+import { CIN, COMPANY, GA_ID, DEFAULT_DESCRIPTION, GSTIN, SUPPORT, DEFAULT_TITLE, IOS_URL, OG_IMAGE, PLAY_URL, SITE_URL, downloadUrl, whatsappHref } from "@/lib/site";
 
 const outfit = Outfit({ variable: "--font-outfit", subsets: ["latin"], display: "swap" });
 // Serif for big headlines only (founder, 2026-11-09). Body, buttons and labels stay in Outfit.
@@ -55,6 +56,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <FloatingApp qr={floatQr} />
         <MobileCta />
         </LangProvider>
+        {GA_ID && (
+          <>
+            {/* Google Analytics 4: visit statistics only. Ads features and Google signals are off (see /privacy). */}
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+            <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});`}</Script>
+          </>
+        )}
         <JsonLd data={[
           {
             "@context": "https://schema.org",
