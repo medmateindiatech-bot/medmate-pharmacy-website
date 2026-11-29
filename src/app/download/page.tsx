@@ -4,15 +4,13 @@ import { WaitlistForm } from "@/components/waitlist";
 import { qrSvg } from "@/lib/qr";
 import { APP_URL, IOS_URL, LAUNCHED, PLAY_URL, downloadUrl, mailHref, pageMeta, whatsappHref } from "@/lib/site";
 
-// Every "get the app" button links here with ?from=… for counting; keep the page out of search results so those
-// variants are not seen as ~150 duplicate pages (Veritas audit, 29 Nov 2026).
-export const metadata = { robots: { index: false, follow: true }, ...pageMeta({
+export const metadata = pageMeta({
   title: LAUNCHED ? "Download the MedMate app" : "MedMate app: launching soon in Bengaluru",
   description: LAUNCHED
     ? "Get MedMate on your phone: order medicines from licensed pharmacies near you in Bengaluru, upload a prescription and track your rider live."
     : "MedMate is launching soon in Bengaluru. Join the waitlist and we will message you when pharmacies near you go live.",
   path: "/download",
-}) };
+});
 
 export default async function Download() {
   const link = downloadUrl("download-page");

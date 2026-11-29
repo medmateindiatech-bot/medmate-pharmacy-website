@@ -16,7 +16,8 @@ export function DownloadRedirect({ appUrl, playUrl, iosUrl }: Props) {
   const [target, setTarget] = useState<string | null>(null);
 
   useEffect(() => {
-    const q = new URLSearchParams(location.search);
+    // Links carry from/to after "#"; older links and printed QR codes used "?", so read both.
+    const q = new URLSearchParams(location.hash.slice(1) || location.search);
     const from = (q.get("from") || "direct").replace(/[^a-z0-9-]/gi, "").slice(0, 40);
     const ua = navigator.userAgent;
     const android = /Android/i.test(ua);

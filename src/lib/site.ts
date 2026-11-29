@@ -38,11 +38,13 @@ export const DEFAULT_DESCRIPTION =
  * Every "get the app" action goes through /download, so one page decides where people land
  * (store on Android/iPhone once listed, the web app until then) and visits can be counted by `from`.
  * `to` is the app screen to open, e.g. /product/ab73.
+ * Both go after "#" so search engines and site crawlers see one /download page, not one per button
+ * (the "?from=" version created about 150 duplicate pages in the Veritas audit, 29 Nov 2026).
  */
 export function downloadHref(from: string, to = "/home") {
   const q = new URLSearchParams({ from });
   if (to && to !== "/home") q.set("to", to);
-  return `/download?${q}`;
+  return `/download#${q}`;
 }
 export const downloadUrl = (from: string, to?: string) => SITE_URL + downloadHref(from, to);
 
