@@ -3,7 +3,7 @@ import { SearchClient } from "@/components/search-client";
 import { Container } from "@/components/ui";
 import { pageMeta } from "@/lib/site";
 
-export const metadata = { ...pageMeta({ title: "Search medicines", description: "Search medicines by brand name or salt and order from licensed pharmacies near you on MedMate.", path: "/search" }), robots: { index: false, follow: true } };
+export const metadata = { ...pageMeta({ title: "Search medicines by brand name or salt", description: "Search medicines by brand name or salt and order from licensed pharmacies near you on MedMate.", path: "/search" }), robots: { index: false, follow: true } };
 
 export default function Search() {
   return (

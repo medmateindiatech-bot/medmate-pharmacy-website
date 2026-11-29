@@ -78,7 +78,7 @@ export default function PharmacyPartner() {
           </div>
           <div className="relative w-full max-w-[960px]">
             <img src="/partner/console-tablet.webp" alt="MedMate Partner console on a tablet at the pharmacy counter" width={1100} height={723} loading="lazy" className="mx-auto w-[86%] drop-shadow-[0_30px_40px_rgb(0_0_0/0.45)]" />
-            <img src="/partner/console-phone.webp" alt="" width={420} height={868} loading="lazy" className="absolute -bottom-4 right-0 w-[22%] drop-shadow-[0_20px_30px_rgb(0_0_0/0.45)]" />
+            <img src="/partner/console-phone.webp" alt="MedMate Partner console on a pharmacist’s phone" width={420} height={868} loading="lazy" className="absolute -bottom-4 right-0 w-[22%] drop-shadow-[0_20px_30px_rgb(0_0_0/0.45)]" />
           </div>
           <ul className="pill-list flex flex-wrap gap-2 sm:justify-center">
             {DEVICES.map(([ic, t]) => <li key={t} className="d-caption flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 font-semibold text-mint-200 ring-1 ring-white/15"><Icon name={ic} size={16} className="text-gold" />{t}</li>)}

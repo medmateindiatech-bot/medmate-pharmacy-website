@@ -47,7 +47,7 @@ export function PremiumHero({ className = "" }: { className?: string }) {
       <span className="flex min-w-0 flex-1 flex-col gap-1">
         <span className="d-eyebrow text-forest/75">{t("premium.badge")}</span>
         <span className="text-[18px] font-bold leading-6 sm:text-[20px] sm:leading-7 lg:text-[18px] lg:leading-6">{t("premium.title")}</span>
-        <span className="text-[14px] leading-5 text-forest/85 sm:text-[15px] sm:leading-6">{t("premium.short")}</span>
+        <span className="text-[14px] leading-5 text-forest sm:text-[15px] sm:leading-6">{t("premium.short")}</span>
         <PremiumSteps className="mt-1.5" />
         <span className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-2">
           <a href={downloadHref("hero-offer")} data-get-app="hero-offer" className="press d-btn inline-flex h-10 items-center gap-1.5 rounded-xl bg-forest px-4 text-[14px] text-white hover:bg-green-700">{t("premium.cta")}<Icon name="chev-r" size={16} /></a>

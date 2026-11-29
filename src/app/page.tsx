@@ -227,7 +227,7 @@ export default async function Home() {
                 ))}
               </ul>
               <Link href="/about" className="mt-2 flex items-center gap-3 rounded-2xl bg-surface p-3 ring-1 ring-gold-100">
-                <img src={FOUNDER.photo} alt="" width={44} height={44} loading="lazy" className="size-11 rounded-full object-cover object-top" />
+                <img src={FOUNDER.photo} alt={`${FOUNDER.name}, founder of MedMate`} width={44} height={44} loading="lazy" className="size-11 rounded-full object-cover object-top" />
                 <span className="flex flex-col"><span className="text-[14px] font-bold leading-5">{FOUNDER.name}, Founder & CEO</span><span className="d-caption text-muted">Read why we started MedMate</span></span>
                 <Icon name="chev-r" size={16} className="ml-auto text-faint" />
               </Link>

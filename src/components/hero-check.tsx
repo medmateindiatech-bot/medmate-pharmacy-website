@@ -17,9 +17,9 @@ export function HeroCheck() {
         <div className="flex items-start gap-3">
           <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-forest text-gold"><Icon name="star" size={20} fill /></span>
           <span className="flex min-w-0 flex-col gap-0.5">
-            <span className="d-eyebrow text-forest/80">{t("premium.badge")}</span>
+            <span className="d-eyebrow text-forest">{t("premium.badge")}</span>
             <span className="text-[18px] font-bold leading-6">{t("premium.title")}</span>
-            <span className="text-[14px] leading-5 text-forest/85">{t("premium.short")}</span>
+            <span className="text-[14px] leading-5 text-forest">{t("premium.short")}</span>
           </span>
         </div>
         <PremiumSteps />

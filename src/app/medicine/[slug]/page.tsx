@@ -256,7 +256,7 @@ export default async function MedicinePage({ params }: Props) {
         </section>
       </Container>
 
-      {!thin && <JsonLd data={{
+      <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "MedicalWebPage",
         "@id": `${url}#page`,
@@ -267,8 +267,9 @@ export default async function MedicinePage({ params }: Props) {
         publisher: { "@id": `${SITE_URL}/#org` },
         isPartOf: { "@id": `${SITE_URL}/#website` },
         citation: OFFICIAL_SOURCES.map(([name, href]) => ({ "@type": "WebPage", name, url: href })),
-        mainEntity: schema(p, d, url),
-      }} />}
+        // Listings with only a name and pack get the page details but no product claims.
+        ...(thin ? {} : { mainEntity: schema(p, d, url) }),
+      }} />
     </main>
   );
 }
