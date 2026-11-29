@@ -9,6 +9,7 @@ HOST = "medmatepharmacy.com"
 sitemap = urllib.request.urlopen(f"https://{HOST}/sitemap.xml", timeout=30).read().decode()
 urls = re.findall(r"<loc>(.*?)</loc>", sitemap)
 body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": urls[:10000]}).encode()
-req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+# Bing shares IndexNow submissions with the other participating engines.
+req = urllib.request.Request("https://www.bing.com/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "medmatepharmacy-indexnow/1.0"})
 with urllib.request.urlopen(req, timeout=30) as r:
     print(f"IndexNow: submitted {len(urls)} URLs, HTTP {r.status}")
