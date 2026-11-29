@@ -21,6 +21,7 @@ const AREA_LINKS = POPULAR_AREAS;
 const READS: [string, string][] = [
   ["How to order prescription medicines online in Bengaluru", "/blog/order-medicines-online-with-prescription"],
   ["Need medicine late at night in Bengaluru?", "/blog/late-night-medicine-bengaluru"],
+  ["The MedMate medicine delivery app", "/medicine-delivery-app"],
   ["Why pharmacies can sell medicines below MRP", "/blog/why-pharmacies-sell-below-mrp"],
   ["How to check if a medicine is genuine", "/blog/how-to-check-medicine-is-genuine"],
 ];
@@ -79,6 +80,7 @@ export default function MedicineHomeDelivery() {
         ["Can I get prescription medicines delivered at home?", "Yes, against a valid prescription. Upload a clear photo; a registered pharmacist checks it before the medicines are dispensed. Without a valid prescription, prescription medicines are not supplied."],
         ["How much does medicine home delivery cost?", "Each pharmacy sets its medicine prices, which can be below MRP but never above it. The app shows the price and any delivery charge for your order before you pay."],
         ["How fast is delivery?", "Orders come from pharmacies a short distance from you, so most should reach you quickly. The app will show each pharmacy’s delivery time before you order."],
+        ["Can I get medicines delivered late at night?", "That depends on which pharmacies near you are open. MedMate will show the pharmacies open now and how long each will take. Until then, see our guide to getting medicine late at night in Bengaluru, and for chest pain, trouble breathing or other emergencies call 112."],
         ["How do I pay?", "You will be able to pay by UPI, card or cash on delivery."],
       ]}
     />

@@ -128,6 +128,12 @@ export default async function Home() {
               <GetAppLink from="how-it-works">Join the waitlist<Icon name="chev-r" size={18} /></GetAppLink>
               <Link href="/medicines" className="press d-btn inline-flex h-12 items-center rounded-xl border-[1.5px] border-green px-5 text-green hover:bg-mint-50">Browse medicines</Link>
             </div>
+            <p className="flex flex-wrap gap-x-4 gap-y-2 text-[15px] text-ink-2">
+              <span className="font-semibold text-ink">Learn more:</span>
+              {([["Medicine home delivery", "/medicine-home-delivery"], ["Compare medicine prices", "/compare-medicine-prices"], ["The MedMate app", "/medicine-delivery-app"], ["Upload a prescription", "/upload-prescription"]] as const).map(([t, href]) => (
+                <Link key={href} href={href} className="font-semibold text-green-700 underline underline-offset-2 hover:text-forest">{t}</Link>
+              ))}
+            </p>
           </div>
           <div className="tint-zone relative mx-auto hidden w-full max-w-[380px] justify-center rounded-3xl px-6 pt-6 sm:flex sm:rounded-[40px] sm:pt-10">
             <Phone src="/screens/options.webp" alt="Choosing between nearby pharmacies by price, delivery charge and time" width={290} className="-mb-8 sm:-mb-10" />

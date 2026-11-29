@@ -257,7 +257,7 @@ export const MORE_POSTS: Post[] = [
     body: [
       { p: ["Some needs don’t wait for 9 am: a child’s fever, a toothache that won’t let you sleep, an inhaler that just ran out. Here is how to get help after dark in Bengaluru."] },
       { h: "Your options, in order", ul: [
-        "**A delivery app.** When MedMate launches in Bengaluru, it will show which pharmacies near you are open now and how long they will take.",
+        "**A delivery app.** When the [MedMate app](/medicine-delivery-app) launches in Bengaluru, it will show which pharmacies near you are open now and how long they will take ([how home delivery will work](/medicine-home-delivery)).",
         "**A 24-hour pharmacy.** Many neighbourhoods have one, often near a main road or hospital. Call before you set out.",
         "**A hospital pharmacy.** Large hospitals usually run a pharmacy around the clock, and their emergency desk can help if you are unsure what you need.",
       ] },
