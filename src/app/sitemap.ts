@@ -6,8 +6,13 @@ import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
+/** When the site's page text last changed (SEO batches, 29 Nov 2026). */
+const CONTENT_UPDATED = "2026-11-29";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // Real "last changed" dates, not the build time: a date that moves on every deploy tells search engines nothing.
+  // Bump CONTENT_UPDATED (and the medicine pages' PAGE_UPDATED) when page text actually changes.
+  const now = new Date(CONTENT_UPDATED);
   const page = (path: string, priority: number, changeFrequency: "daily" | "weekly" | "monthly" = "weekly") => ({ url: SITE_URL + path, lastModified: now, changeFrequency, priority });
   return [
     page("", 1, "daily"),

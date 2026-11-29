@@ -27,6 +27,8 @@ export const SUPPORT = { email: "ronipaul@medmatepharmacy.com", phone: "+91 8050
 export const GRIEVANCE_OFFICER = { name: "", designation: "", email: "", phone: "" };
 /** Google Analytics 4 measurement ID (property "medmatepharmacy.com", owned by medmateindiatech@gmail.com). Empty turns analytics off. */
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "G-R8QPCC8VLM";
+/** MedMate's own public profiles (Organization sameAs). Add Instagram, Facebook, X or YouTube here when they exist. */
+export const SOCIAL_PROFILES = ["https://www.linkedin.com/company/medmateonlinepharmacy"];
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
 

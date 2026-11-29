@@ -8,7 +8,7 @@ import { LangProvider } from "@/components/lang";
 import { JsonLd } from "@/components/ui";
 import { FOUNDER } from "@/lib/about";
 import { qrSvg } from "@/lib/qr";
-import { CIN, COMPANY, GA_ID, DEFAULT_DESCRIPTION, GSTIN, SUPPORT, DEFAULT_TITLE, IOS_URL, OG_IMAGE, PLAY_URL, SITE_URL, downloadUrl, whatsappHref } from "@/lib/site";
+import { CIN, COMPANY, GA_ID, SOCIAL_PROFILES, DEFAULT_DESCRIPTION, GSTIN, SUPPORT, DEFAULT_TITLE, IOS_URL, OG_IMAGE, PLAY_URL, SITE_URL, downloadUrl, whatsappHref } from "@/lib/site";
 
 const outfit = Outfit({ variable: "--font-outfit", subsets: ["latin"], display: "swap" });
 // Serif for big headlines only (founder, 2026-11-09). Body, buttons and labels stay in Outfit.
@@ -44,7 +44,7 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const dialogUrl = downloadUrl("dialog");
   const [dialogQr, floatQr, footerQr] = await Promise.all([qrSvg(dialogUrl), qrSvg(downloadUrl("float")), qrSvg(downloadUrl("footer"))]);
-  const sameAs = [PLAY_URL, IOS_URL].filter(Boolean);
+  const sameAs = [...SOCIAL_PROFILES, PLAY_URL, IOS_URL].filter(Boolean);
   return (
     <html lang="en-IN" className={`${outfit.variable} ${fraunces.variable} antialiased`}>
       <body>
