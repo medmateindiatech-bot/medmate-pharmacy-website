@@ -22,9 +22,10 @@ export function Icon({ name, size = 20, className = "", fill = false }: { name: 
  */
 export function Wordmark({ size = 26, dark = false, tagline = false }: { size?: number; dark?: boolean; tagline?: boolean }) {
   const mark = (
-    <span className="font-bold leading-none tracking-[-0.035em]" style={{ fontSize: size }}>
-      <span className={dark ? "text-white" : "text-forest"}>Med</span>
-      <span className="text-gold">Mate</span>
+    // A logo, so it is exposed as one image named "MedMate" (WCAG 1.4.3 exempts logo text from contrast; the brand gold stays).
+    <span role="img" aria-label="MedMate" className="font-bold leading-none tracking-[-0.035em]" style={{ fontSize: size }}>
+      <span aria-hidden="true" className={dark ? "text-white" : "text-forest"}>Med</span>
+      <span aria-hidden="true" className="text-gold">Mate</span>
     </span>
   );
   if (!tagline || size < 20) return mark;
