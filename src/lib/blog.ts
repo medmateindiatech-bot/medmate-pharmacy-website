@@ -256,17 +256,17 @@ const BY_CATEGORY: Record<string, string[]> = {
   fever: ["paracetamol-500-vs-650-difference", "child-fever-at-night-what-to-do", "monsoon-health-bengaluru-medicines-to-keep-at-home"],
   cold: ["cough-syrup-dry-vs-chesty-cough", "monsoon-health-bengaluru-medicines-to-keep-at-home", "child-fever-at-night-what-to-do"],
   respiratory: ["cough-syrup-dry-vs-chesty-cough", "monsoon-health-bengaluru-medicines-to-keep-at-home", "late-night-medicine-bengaluru"],
-  diabetes: ["never-run-out-of-diabetes-medicines", "how-to-store-medicines-at-home", "how-to-read-a-prescription-od-bd-tds-meaning"],
+  diabetes: ["check-blood-sugar-at-home-glucometer", "never-run-out-of-diabetes-medicines", "how-to-store-medicines-at-home", "how-to-read-a-prescription-od-bd-tds-meaning"],
   heart: ["check-blood-pressure-at-home", "blood-pressure-medicines-why-not-skip", "how-to-read-a-prescription-od-bd-tds-meaning", "generic-vs-branded-medicines-same-salt"],
   devices: ["check-blood-pressure-at-home", "blood-pressure-medicines-why-not-skip", "never-run-out-of-diabetes-medicines", "child-fever-at-night-what-to-do"],
   baby: ["child-fever-at-night-what-to-do", "how-to-store-medicines-at-home", "late-night-medicine-bengaluru"],
   firstaid: ["monsoon-health-bengaluru-medicines-to-keep-at-home", "late-night-medicine-bengaluru", "how-to-store-medicines-at-home"],
-  stomach: ["monsoon-health-bengaluru-medicines-to-keep-at-home", "how-to-read-a-prescription-od-bd-tds-meaning", "generic-vs-branded-medicines-same-salt"],
+  stomach: ["acidity-heartburn-antacids", "ors-how-to-use-dehydration", "monsoon-health-bengaluru-medicines-to-keep-at-home", "how-to-read-a-prescription-od-bd-tds-meaning", "generic-vs-branded-medicines-same-salt"],
   eye: ["how-to-store-medicines-at-home", "how-to-check-medicine-is-genuine", "how-to-read-a-prescription-od-bd-tds-meaning"],
 };
 const DEFAULT_READS = ["how-to-read-a-prescription-od-bd-tds-meaning", "generic-vs-branded-medicines-same-salt", "how-to-check-medicine-is-genuine"];
 /** Guides for a medicine page: one written for that product type first (e.g. pregnancy tests), then its category's. */
-const BY_NAME: [RegExp, string][] = [[/pregnan/i, "pregnancy-test-kit-how-to-use"], [/blood pressure monitor|bp monitor/i, "check-blood-pressure-at-home"], [/cough/i, "cough-syrup-dry-vs-chesty-cough"]];
+const BY_NAME: [RegExp, string][] = [[/pregnan/i, "pregnancy-test-kit-how-to-use"], [/blood pressure monitor|bp monitor/i, "check-blood-pressure-at-home"], [/test strip|glucomet|blood sugar/i, "check-blood-sugar-at-home-glucometer"], [/\bors\b|electral/i, "ors-how-to-use-dehydration"], [/antacid|digene|gelusil|\beno\b|pantoprazole|omeprazole|rabeprazole/i, "acidity-heartburn-antacids"], [/cough/i, "cough-syrup-dry-vs-chesty-cough"]];
 export const postsForProduct = (name: string, cat: string, n = 3) =>
   [...new Set([...BY_NAME.filter(([re]) => re.test(name)).map(([, slug]) => slug), ...(BY_CATEGORY[cat] ?? DEFAULT_READS)])].slice(0, n).map((slug) => POSTS.find((p) => p.slug === slug)!).filter(Boolean);
 export const postsForCategory = (cat: string, n = 3) => (BY_CATEGORY[cat] ?? DEFAULT_READS).slice(0, n).map((slug) => POSTS.find((p) => p.slug === slug)!).filter(Boolean);
