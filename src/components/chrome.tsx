@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FOUNDER } from "@/lib/about";
 import { PINCODES, POPULAR_AREAS, ZONES, areasForPin } from "@/lib/areas";
 import { CATEGORIES } from "@/lib/catalogue";
 import { CIN, COMPANY, LEGAL_LINKS, REGISTERED_OFFICE, SUPPORT } from "@/lib/site";
@@ -60,7 +61,7 @@ export function Footer({ qr }: { qr: string }) {
       </Container>
       <div className="border-t border-white/10">
         <Container className="flex flex-col gap-2 py-6 text-[13px] text-mint-200 sm:text-sm md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} {COMPANY}{CIN ? ` · CIN ${CIN}` : ""} · {REGISTERED_OFFICE}{SUPPORT.email ? ` · ${SUPPORT.email}` : ""}{SUPPORT.phone ? ` · ${SUPPORT.phone}` : ""} · <Link href="/contact" className="underline underline-offset-2 hover:text-white">Contact and grievances</Link></p>
+          <p>© {new Date().getFullYear()} {COMPANY}{CIN ? ` · CIN ${CIN}` : ""} · {REGISTERED_OFFICE}{SUPPORT.email ? ` · ${SUPPORT.email}` : ""}{SUPPORT.phone ? ` · ${SUPPORT.phone}` : ""} · Founded by <a href={FOUNDER.site} className="underline underline-offset-2 hover:text-white">{FOUNDER.name}</a> · <Link href="/contact" className="underline underline-offset-2 hover:text-white">Contact and grievances</Link></p>
           <p className="max-w-[640px] md:text-right">Medicine information on this site is for reference only and is not a substitute for advice from your doctor or pharmacist.</p>
         </Container>
       </div>

@@ -82,7 +82,7 @@ gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow
             areaServed: { "@type": "City", name: "Bengaluru" },
             slogan: "Care, delivered in minutes",
             foundingDate: "2026",
-            founder: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: FOUNDER.site, image: `${SITE_URL}${FOUNDER.photo}`, sameAs: [FOUNDER.site, FOUNDER.instagram] },
+            founder: { "@type": "Person", "@id": "https://ronipaul.com#person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: FOUNDER.site, image: `${SITE_URL}${FOUNDER.photo}`, sameAs: [FOUNDER.site, FOUNDER.instagram] },
             ...(sameAs.length ? { sameAs } : {}),
           },
           {
