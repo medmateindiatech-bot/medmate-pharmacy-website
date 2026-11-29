@@ -4,7 +4,7 @@ import { ProductArt, ProductCard } from "@/components/product";
 import { Badge, Breadcrumbs, Container, Faq, GetAppLink, Icon, JsonLd, Qr } from "@/components/ui";
 import { PRODUCTS, categoryOf, details, inr, isThin, productBySlug, productHref, productSlug, sameSalt, summary, type Details, type Product } from "@/lib/catalogue";
 import { POPULAR_AREAS } from "@/lib/areas";
-import { postsForCategory } from "@/lib/blog";
+import { postsForProduct } from "@/lib/blog";
 import { qrSvg } from "@/lib/qr";
 import { SITE_URL, downloadUrl, pageMeta } from "@/lib/site";
 
@@ -246,7 +246,7 @@ export default async function MedicinePage({ params }: Props) {
         <section aria-labelledby="reads" className="flex flex-col gap-4 pt-6">
           <h2 id="reads" className="d-h3">Helpful reads</h2>
           <div className="grid gap-4 md:grid-cols-3">
-            {postsForCategory(p.cat).map((b) => (
+            {postsForProduct(p.name, p.cat).map((b) => (
               <Link key={b.slug} href={`/blog/${b.slug}`} className="lift group flex flex-col gap-2 rounded-2xl border border-line p-5">
                 <span className="font-semibold leading-6 group-hover:text-green-700">{b.title}</span>
                 <span className="d-caption text-muted">{b.minutes} min read</span>

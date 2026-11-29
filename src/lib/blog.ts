@@ -254,7 +254,8 @@ export const anchor = (h: string) => h.toLowerCase().replace(/[^a-z0-9]+/g, "-")
 /** Articles to suggest on a medicine category or medicine page (category id as in the app). */
 const BY_CATEGORY: Record<string, string[]> = {
   fever: ["paracetamol-500-vs-650-difference", "child-fever-at-night-what-to-do", "monsoon-health-bengaluru-medicines-to-keep-at-home"],
-  cold: ["monsoon-health-bengaluru-medicines-to-keep-at-home", "child-fever-at-night-what-to-do", "late-night-medicine-bengaluru"],
+  cold: ["cough-syrup-dry-vs-chesty-cough", "monsoon-health-bengaluru-medicines-to-keep-at-home", "child-fever-at-night-what-to-do"],
+  respiratory: ["cough-syrup-dry-vs-chesty-cough", "monsoon-health-bengaluru-medicines-to-keep-at-home", "late-night-medicine-bengaluru"],
   diabetes: ["never-run-out-of-diabetes-medicines", "how-to-store-medicines-at-home", "how-to-read-a-prescription-od-bd-tds-meaning"],
   heart: ["blood-pressure-medicines-why-not-skip", "how-to-read-a-prescription-od-bd-tds-meaning", "generic-vs-branded-medicines-same-salt"],
   devices: ["blood-pressure-medicines-why-not-skip", "never-run-out-of-diabetes-medicines", "child-fever-at-night-what-to-do"],
@@ -264,4 +265,8 @@ const BY_CATEGORY: Record<string, string[]> = {
   eye: ["how-to-store-medicines-at-home", "how-to-check-medicine-is-genuine", "how-to-read-a-prescription-od-bd-tds-meaning"],
 };
 const DEFAULT_READS = ["how-to-read-a-prescription-od-bd-tds-meaning", "generic-vs-branded-medicines-same-salt", "how-to-check-medicine-is-genuine"];
+/** Guides for a medicine page: one written for that product type first (e.g. pregnancy tests), then its category's. */
+const BY_NAME: [RegExp, string][] = [[/pregnan/i, "pregnancy-test-kit-how-to-use"], [/cough/i, "cough-syrup-dry-vs-chesty-cough"]];
+export const postsForProduct = (name: string, cat: string, n = 3) =>
+  [...new Set([...BY_NAME.filter(([re]) => re.test(name)).map(([, slug]) => slug), ...(BY_CATEGORY[cat] ?? DEFAULT_READS)])].slice(0, n).map((slug) => POSTS.find((p) => p.slug === slug)!).filter(Boolean);
 export const postsForCategory = (cat: string, n = 3) => (BY_CATEGORY[cat] ?? DEFAULT_READS).slice(0, n).map((slug) => POSTS.find((p) => p.slug === slug)!).filter(Boolean);
