@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumbs, Container, GetAppLink, Heading, Icon, JsonLd } from "@/components/ui";
+import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd } from "@/components/ui";
 import { BELIEFS, FACTS, FOUNDER, JOURNEY, REGISTERED_OFFICE, STORY, STORY_QUOTE, TEAM, VALUES } from "@/lib/about";
 import { COMPANY, SITE_URL, pageMeta } from "@/lib/site";
 
@@ -8,6 +8,14 @@ export const metadata = pageMeta({
   description: "MedMate is a Bengaluru health-tech company founded in 2026 by Roni Paul, building software, delivery and e-prescriptions for neighbourhood pharmacies.",
   path: "/about",
 });
+
+// Plain answers to the "which MedMate?" question: several unrelated businesses share the name (Veritas and Google AI answers mix them up).
+const ABOUT_FAQS: [string, string][] = [
+  ["Is MedMate Pharmacy the same as Medmate Pharma or the Medmate app in Australia?", `No. MedMate Pharmacy (medmatepharmacy.com) is run by ${COMPANY}, a Bengaluru company founded in 2026 by Roni Paul. Medmate Pharma Pvt. Ltd. in Kochi and Medmate in Australia are separate businesses that happen to have similar names.`],
+  ["Who founded MedMate Pharmacy?", "Roni Paul, its Founder and CEO, started MedMate in Bengaluru in 2026. He grew up in a family that runs a pharmacy and a drug-distribution business. His website is ronipaul.com."],
+  ["Is MedMate Pharmacy delivering medicines yet?", "Not yet. MedMate Pharmacy is launching soon in Bengaluru. You can join the waitlist on this website, and pharmacies can already use the MedMate Partner console for billing and inventory."],
+  ["Where is MedMate Pharmacy based?", `In HSR Layout, Bengaluru. The registered office is ${REGISTERED_OFFICE}.`],
+];
 
 const initials = (name: string) => name.replace(/^Dr\s+/, "").split(" ").map((w) => w[0]).slice(0, 2).join("");
 
@@ -135,6 +143,11 @@ export default function About() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section aria-labelledby="about-faq-h" className="grid gap-5 lg:grid-cols-[1fr_1.6fr] lg:gap-10">
+          <h2 id="about-faq-h" className="d-h2">Common <span className="text-green">questions</span></h2>
+          <Faq items={ABOUT_FAQS} />
         </section>
 
         {/* Company information */}
