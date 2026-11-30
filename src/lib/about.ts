@@ -57,12 +57,18 @@ export const VALUES: [string, string, string][] = [
 ];
 
 /** Team as listed on the founder's About page. Only the founder has a photo. */
-export const TEAM: { name: string; role: string; note?: string; photo?: string; site?: string }[] = [
-  { name: "Roni Paul", role: "Founder & CEO", note: "Health-tech entrepreneur · studied medicine at Astana Medical University", photo: "/people/roni-paul.webp", site: "https://ronipaul.com" },
-  { name: "Dr Sri Hari Alapati", role: "Medical Advisor", note: "Paediatrician · Founder, Revive Hospitals" },
-  { name: "Reyansh Sharma", role: "CTO" },
-  { name: "Akash Raj", role: "CDM" },
-  { name: "Heemashree Gogoi", role: "Head of Pharmacy", note: "Licensed pharmacist" },
+// Team as in the seed pitch deck (MedMate_Seed_Gate_Deck, 30 Oct 2026), with public-facing credentials only.
+export const TEAM: { name: string; role: string; years: number; points: string[]; photo?: string; site?: string }[] = [
+  { name: "Roni Paul", role: "Founder & CEO", years: 8, photo: "/people/roni-paul.webp", site: "https://ronipaul.com",
+    points: ["Serial founder: third company", "Ex-COO, healthcare startup", "Revive Hospital associate", "Studied medicine, Astana Medical University"] },
+  { name: "Dr. Sri Hari Alapaty", role: "Pediatrician · Medical Advisor", years: 29, photo: "/people/sri-hari-alapaty.webp",
+    points: ["Founder, Revive Hospital", "Signs off e-prescription clinical protocols", "Sets prescription and Schedule H rules", "Reviews app and medicine content"] },
+  { name: "Ramesh Choudhury", role: "Supply Chain Lead", years: 25,
+    points: ["Ex Cipla · Ex Glenmark", "Manipal Hospital", "Manufacturer and hospital supply", "Expiry, returns and recalls"] },
+  { name: "Reyansh Sharma", role: "Founding Engineer", years: 4,
+    points: ["Ex Deloitte", "Platform architect", "Builds all four MedMate apps", "Security and data privacy"] },
+  { name: "Akash Srivastava", role: "Founding Member · Growth Head", years: 6, photo: "/people/akash-srivastava.webp",
+    points: ["Pharmacy partnerships", "City launch playbook", "Brand and demand generation", "Partner, iInnovation agency"] },
 ];
 
 export { REGISTERED_OFFICE } from "./site";

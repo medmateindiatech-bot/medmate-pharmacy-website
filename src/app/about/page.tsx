@@ -17,7 +17,7 @@ const ABOUT_FAQS: [string, string][] = [
   ["Where is MedMate Pharmacy based?", `In HSR Layout, Bengaluru. The registered office is ${REGISTERED_OFFICE}.`],
 ];
 
-const initials = (name: string) => name.replace(/^Dr\s+/, "").split(" ").map((w) => w[0]).slice(0, 2).join("");
+const initials = (name: string) => name.replace(/^Dr\.?\s+/, "").split(" ").map((w) => w[0]).slice(0, 2).join("");
 
 export default function About() {
   return (
@@ -125,23 +125,31 @@ export default function About() {
 
         {/* Team */}
         <section id="team" aria-labelledby="team-h" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="The team" title="Meet the" accent="team" lead="Founders, doctors, engineers and pharmacists building for the corner chemist." />
-          <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
-            {TEAM.map((m) => (
-              <li key={m.name} className="flex flex-col items-center gap-3 rounded-3xl border border-line p-4 text-center sm:p-6">
-                {m.photo ? (
-                  <img src={m.photo} alt={m.name} width={112} height={112} loading="lazy" className="size-20 rounded-full object-cover object-top ring-4 ring-mint-100 sm:size-28" />
-                ) : (
-                  <span className="flex size-20 items-center justify-center rounded-full bg-forest text-[26px] font-bold text-gold ring-4 ring-mint-100 sm:size-28 sm:text-[32px]" aria-hidden>{initials(m.name)}</span>
-                )}
-                <div className="flex min-w-0 flex-col gap-1">
-                  <h3 className="text-[15px] font-bold leading-5 sm:text-[17px] sm:leading-6">{m.name}</h3>
-                  <p className="text-[14px] font-semibold text-green-700 sm:text-[16px]">{m.role}</p>
-                  {m.note && <p className="d-caption text-muted">{m.note}</p>}
-                  {m.site && <a href={m.site} target="_blank" rel="noopener" className="d-caption mt-1 font-semibold text-green-700 underline underline-offset-2">Visit website</a>}
-                </div>
-              </li>
-            ))}
+          <Heading center eyebrow="The team" title="A team for every step of the" accent="medicine chain" lead="Clinical, supply-chain, technology and growth experience behind MedMate Pharmacy." />
+          <ul className="grid grid-cols-1 gap-4 min-[480px]:grid-cols-2 lg:grid-cols-5">
+            {TEAM.map((m, i) => {
+              const lead = i === 0;
+              return (
+                <li key={m.name} className={`flex flex-col items-center gap-3 rounded-3xl p-5 text-center sm:p-6 ${lead ? "bg-forest text-white" : "border border-line bg-surface"}`}>
+                  {m.photo ? (
+                    <img src={m.photo} alt={`${m.name}, ${m.role}, MedMate`} width={112} height={112} loading="lazy" className={`size-24 rounded-full object-cover object-top ring-4 sm:size-28 ${lead ? "ring-gold" : "ring-mint-100"}`} />
+                  ) : (
+                    <span className={`flex size-24 items-center justify-center rounded-full bg-forest text-[28px] font-bold text-gold ring-4 sm:size-28 sm:text-[32px] ${lead ? "ring-gold" : "ring-mint-100"}`} aria-hidden>{initials(m.name)}</span>
+                  )}
+                  <div className="flex min-w-0 flex-col gap-1">
+                    <h3 className={`text-[17px] font-bold leading-6 ${lead ? "text-white" : ""}`}>{m.name}</h3>
+                    <p className={`text-[14px] font-semibold leading-5 ${lead ? "text-gold" : "text-green-700"}`}>{m.role}</p>
+                  </div>
+                  <p className={`rounded-full px-3 py-1 text-[13px] font-bold ${lead ? "bg-white/10 text-gold ring-1 ring-gold/60" : "bg-mint-100 text-forest"}`}>{m.years} yrs experience</p>
+                  <ul className={`flex w-full flex-col gap-1.5 text-left text-[14px] leading-5 ${lead ? "text-mint-200" : "text-ink-2"}`}>
+                    {m.points.map((pt) => (
+                      <li key={pt} className="flex gap-2"><span aria-hidden className={`mt-[7px] size-1.5 shrink-0 rounded-full ${lead ? "bg-gold" : "bg-green"}`} />{pt}</li>
+                    ))}
+                  </ul>
+                  {m.site && <a href={m.site} target="_blank" rel="noopener" className={`mt-auto text-[14px] font-semibold underline underline-offset-2 ${lead ? "text-gold" : "text-green-700"}`}>ronipaul.com ↗</a>}
+                </li>
+              );
+            })}
           </ul>
         </section>
 
@@ -194,7 +202,7 @@ export default function About() {
           foundingLocation: { "@type": "Place", name: "Bengaluru, Karnataka, India" },
           address: { "@type": "PostalAddress", streetAddress: "2nd Floor, Plot No 190/108/2, Haralur Main Road, HSR Extension", addressLocality: "Bengaluru", addressRegion: "Karnataka", postalCode: "560102", addressCountry: "IN" },
           founder: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role, image: SITE_URL + FOUNDER.photo, description: FOUNDER.oneLine, url: FOUNDER.site, sameAs: [FOUNDER.site, FOUNDER.instagram] },
-          employee: TEAM.map((m) => ({ "@type": "Person", name: m.name, jobTitle: m.role })),
+          employee: TEAM.map((m) => ({ "@type": "Person", name: m.name, jobTitle: m.role, description: m.points.join("; "), ...(m.photo ? { image: SITE_URL + m.photo } : {}), ...(m.site ? { url: m.site, sameAs: [m.site] } : {}) })),
         },
       }} />
     </main>
