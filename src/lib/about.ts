@@ -57,15 +57,15 @@ export const VALUES: [string, string, string][] = [
 ];
 
 /** Team as listed on the founder's About page. Only the founder has a photo. */
-// Team from the seed pitch deck (30 Oct 2026), public-facing credentials only. Ramesh Choudhury left off for now and Akash shown as brand lead (Roni, 30 Nov 2026).
+// Team from the seed pitch deck (30 Oct 2026), public-facing credentials only. Ramesh Choudhury left off for now and Akash shown as Founding Member with brand work (Roni, 30 Nov 2026).
 export const TEAM: { name: string; role: string; years: number; points: string[]; photo?: string; site?: string }[] = [
   { name: "Roni Paul", role: "Founder & CEO", years: 8, photo: "/people/roni-paul.webp", site: "https://ronipaul.com",
-    points: ["Serial founder: third company", "Ex-COO, healthcare startup", "Revive Hospital associate", "Studied medicine, Astana Medical University"] },
+    points: ["Leads the pharmacy partnership network", "Leads the doctor network", "Runs operations", "Serial founder: third company", "Ex-COO, healthcare startup", "Revive Hospital associate", "Studied medicine, Astana Medical University"] },
   { name: "Dr. Sri Hari Alapaty", role: "Pediatrician · Medical Advisor", years: 29, photo: "/people/sri-hari-alapaty.webp",
     points: ["Founder, Revive Hospital", "Signs off e-prescription clinical protocols", "Sets prescription and Schedule H rules", "Reviews app and medicine content"] },
   { name: "Reyansh Sharma", role: "Founding Engineer", years: 4,
     points: ["Ex Deloitte", "Platform architect", "Builds all four MedMate apps", "Security and data privacy"] },
-  { name: "Akash Srivastava", role: "Founding Member · Head of Brand", years: 6, photo: "/people/akash-srivastava.webp",
+  { name: "Akash Srivastava", role: "Founding Member", years: 6, photo: "/people/akash-srivastava.webp",
     points: ["Brand identity and design", "Campaigns and social media", "Content and creative production", "Partner, iInnovation agency"] },
 ];
 
