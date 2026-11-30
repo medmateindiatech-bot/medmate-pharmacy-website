@@ -130,11 +130,14 @@ export function Qr({ svg, size = 132, className = "" }: { svg: string; size?: nu
 }
 
 /** App screenshot in a phone bezel. Screens are captures of the app in development with sample data, and say so. */
+/** Bump when the app screens in /public/screens change: they keep their names and are cached for 30 days. */
+const SCREENS_V = "?v=20261130";
+
 export function Phone({ src, alt, width = 280, className = "", priority }: { src: string; alt: string; width?: number; className?: string; priority?: boolean }) {
   return (
     <div className={`shrink-0 rounded-[40px] bg-ink p-[8px] shadow-[0_30px_60px_-20px_rgb(20_32_26/0.45)] max-sm:[--phone-max:240px] sm:rounded-[44px] sm:p-[9px] ${className}`} style={{ width: `min(${width}px, var(--phone-max, 100%))` }}>
       <div className="relative overflow-hidden rounded-[32px] bg-surface sm:rounded-[36px]" style={{ aspectRatio: "390 / 844" }}>
-        <img src={src} srcSet={`${src.replace(/\.webp$/, "-480.webp")} 480w, ${src} 600w`} sizes="(max-width: 639px) 240px, 300px" alt={alt} width={390} height={844} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async" className="h-full w-full object-cover object-top" />
+        <img src={src + SCREENS_V} srcSet={`${src.replace(/\.webp$/, "-480.webp")}${SCREENS_V} 480w, ${src}${SCREENS_V} 600w`} sizes="(max-width: 639px) 240px, 300px" alt={alt} width={390} height={844} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async" className="h-full w-full object-cover object-top" />
         <span className="absolute left-1/2 top-2 h-5 w-20 -translate-x-1/2 rounded-full bg-ink" aria-hidden />
         <span className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-ink/75 px-2.5 py-1 text-[10px] font-semibold text-white">App preview · sample data</span>
       </div>
