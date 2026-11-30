@@ -74,6 +74,8 @@ export const OG_IMAGE = { url: "/og.png", width: 1200, height: 630, alt: "MedMat
 export const TITLE_MAX = 60;
 export const DESCRIPTION_MAX = 155;
 const BRAND_SUFFIX = " | MedMate"; // added by the title template in layout.tsx
+/** Preferred suffix: the full brand name, which only this site uses ("MedMate" alone is shared with other companies). */
+const LONG_BRAND_SUFFIX = " | MedMate Pharmacy";
 
 /** Cuts text at a word boundary so it fits `max` characters. */
 function cutWords(text: string, max: number) {
@@ -89,6 +91,8 @@ function cutWords(text: string, max: number) {
 export function fitTitle(options: string | string[]): { full: string; meta: Metadata["title"] } {
   const list = (Array.isArray(options) ? options : [options]).map((t) => t.replace(/\s+/g, " ").trim()).filter(Boolean);
   const withBrand = list.find((t) => t.length + BRAND_SUFFIX.length <= TITLE_MAX);
+  // Same wording, longer brand when it still fits: never trade a better title for the longer suffix.
+  if (withBrand && withBrand.length + LONG_BRAND_SUFFIX.length <= TITLE_MAX) return { full: withBrand + LONG_BRAND_SUFFIX, meta: { absolute: withBrand + LONG_BRAND_SUFFIX } };
   if (withBrand) return { full: withBrand + BRAND_SUFFIX, meta: withBrand };
   const alone = list.find((t) => t.length <= TITLE_MAX) ?? cutWords(list[list.length - 1], TITLE_MAX);
   return { full: alone, meta: { absolute: alone } };
@@ -115,7 +119,7 @@ export function pageMeta({ title, description, path, type = "website" }: { title
     title: t.meta,
     description: d,
     alternates: { canonical: path },
-    openGraph: { type, siteName: "MedMate", locale: "en_IN", title: t.full, description: d, url: path, images: [OG_IMAGE] },
+    openGraph: { type, siteName: "MedMate Pharmacy", locale: "en_IN", title: t.full, description: d, url: path, images: [OG_IMAGE] },
     twitter: { card: "summary_large_image", title: t.full, description: d, images: [OG_IMAGE.url] },
   };
 }
