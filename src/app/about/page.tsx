@@ -125,8 +125,8 @@ export default function About() {
 
         {/* Team */}
         <section id="team" aria-labelledby="team-h" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="The team" title="A team for every step of the" accent="medicine chain" lead="Clinical, supply-chain, technology and growth experience behind MedMate Pharmacy." />
-          <ul className="grid grid-cols-1 gap-4 min-[480px]:grid-cols-2 lg:grid-cols-5">
+          <Heading center eyebrow="The team" title="A team for every step of the" accent="medicine chain" lead="Clinical, technology and brand experience behind MedMate Pharmacy." />
+          <ul className="grid grid-cols-1 gap-4 min-[480px]:grid-cols-2 lg:grid-cols-4">
             {TEAM.map((m, i) => {
               const lead = i === 0;
               return (
