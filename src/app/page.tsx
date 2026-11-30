@@ -69,7 +69,7 @@ export default async function Home() {
           </div>
 
           <div className="relative mx-auto hidden w-full max-w-[520px] items-center justify-center sm:flex sm:h-[560px] lg:h-[620px]">
-            <Phone src="/screens/tracking.webp" alt="MedMate order tracking screen with the rider on a live map" width={250} className="absolute left-0 top-16 hidden -rotate-6 opacity-95 sm:block" />
+            <Phone src="/screens/pharmacies.webp" alt="MedMate pharmacies screen: licensed stores near you with delivery times" width={250} className="absolute left-0 top-16 hidden -rotate-6 opacity-95 sm:block" />
             <Phone src="/screens/home.webp" alt="MedMate home screen with search, upload prescription and offers" width={290} priority className="relative z-10 sm:translate-x-14" />
             <Chip className="left-0 top-8 flex sm:-left-4 sm:top-6" icon="pin" title="Pharmacies near you" sub="Prices compared before you pay" />
             <Chip className="bottom-24 right-0 hidden sm:flex sm:-right-2" icon="rx-doc" title="Rx checked" sub="By a licensed pharmacist" />
@@ -94,7 +94,7 @@ export default async function Home() {
         <Container className="flex flex-col gap-3">
           <p className="d-eyebrow text-green-700">A look inside the app</p>
           <div className="snap-row gap-3">
-            {([["home", "Home: search, upload a prescription, offers"], ["options", "Compare nearby pharmacies by price and time"], ["upload", "Upload a prescription"], ["tracking", "Track your rider live"], ["schedule", "Dose reminders and refills"]] as const).map(([k, cap]) => (
+            {([["home", "Home: search, upload a prescription, offers"], ["options", "Compare nearby pharmacies by price and time"], ["upload", "Upload a prescription"], ["pharmacies", "Licensed pharmacies near you"], ["schedule", "Dose reminders for the family"]] as const).map(([k, cap]) => (
               <figure key={k} className="flex w-[200px] flex-col gap-2">
                 <Phone src={`/screens/${k}.webp`} alt={cap} width={200} className="max-sm:[--phone-max:200px]" />
                 <figcaption className="d-caption px-1 text-muted">{cap}</figcaption>
@@ -252,7 +252,7 @@ export default async function Home() {
           </div>
           <div className="hidden justify-center sm:flex">
             <div className="brand-zone relative flex w-full max-w-[460px] justify-center rounded-3xl px-6 pt-6 sm:rounded-[40px] sm:pt-10">
-              <Phone src="/screens/schedule.webp" alt="Medicine schedule with today’s doses and refill count" width={280} className="-mb-8 sm:-mb-10" />
+              <Phone src="/screens/schedule.webp" alt="Medicine dosage reminder with this week’s doses" width={280} className="-mb-8 sm:-mb-10" />
             </div>
           </div>
         </Container>

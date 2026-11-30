@@ -38,7 +38,7 @@ export default function MedicineHomeDelivery() {
       lead="MedMate is launching medicine home delivery across Bengaluru. Your order comes from a licensed neighbourhood pharmacy a short ride away, so you see each pharmacy’s price before you pay, prescription medicines are checked by a pharmacist, and you can track the rider to your door."
       cta="Join the waitlist"
       to="/home"
-      screen={["/screens/tracking.webp", "Preview of live rider tracking in the MedMate app in development"]}
+      screen={["/screens/pharmacies.webp", "Preview of licensed pharmacies near you, with delivery times, in the MedMate app in development"]}
       steps={[
         ["search", "Search or upload", "Search for a medicine by brand or salt, or upload a photo of your prescription."],
         ["store", "Compare nearby pharmacies", "See what licensed pharmacies near you charge for your order, and the delivery time and charge, before you pay."],

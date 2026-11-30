@@ -18,7 +18,7 @@ export default function DoctorConsultation() {
       lead="When MedMate launches, you will be able to book an audio or video consultation with a registered medical practitioner. The doctor makes an independent decision about whether a prescription is right for you, and may decide it is not."
       cta="Join the waitlist"
       to="/home"
-      screen={["/screens/tracking.webp", "Preview of the MedMate app in development"]}
+      screen={["/screens/consult.webp", "Preview of the doctor call screen in the MedMate app in development"]}
       steps={[
         ["steth", "Book a consultation", "Choose a time that suits you. You will see the doctor’s name, qualification and registration number before the call."],
         ["phone", "Talk to the doctor", "Describe your symptoms or your existing treatment. The doctor follows India’s Telemedicine Practice Guidelines."],
