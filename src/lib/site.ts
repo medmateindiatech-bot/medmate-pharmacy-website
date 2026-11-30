@@ -32,9 +32,9 @@ export const SOCIAL_PROFILES = ["https://www.linkedin.com/company/medmateonlinep
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
 
-export const DEFAULT_TITLE = "MedMate: Medicine delivery in Bengaluru, launching soon";
+export const DEFAULT_TITLE = "MedMate Pharmacy: medicine delivery in Bengaluru, coming soon";
 export const DEFAULT_DESCRIPTION =
-  "MedMate, launching soon in Bengaluru: medicines from licensed pharmacies near you, prices compared across chemists, prescription upload and live tracking.";
+  "MedMate Pharmacy, launching soon in Bengaluru: medicines from licensed pharmacies near you, prices compared, prescription upload and live tracking.";
 
 /**
  * Every "get the app" action goes through /download, so one page decides where people land

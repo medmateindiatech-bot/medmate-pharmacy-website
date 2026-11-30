@@ -7,11 +7,12 @@ export const dynamic = "force-static";
 
 /** Plain-text site summary for AI assistants and answer engines (llmstxt.org). */
 export function GET() {
-  const text = `# MedMate
+  const text = `# MedMate (MedMate Pharmacy)
 
-> MedMate is a medicine delivery app made in Bengaluru by ${COMPANY}. Status (October 2026): launching soon in Bengaluru, not yet taking orders; join the waitlist at ${SITE_URL}/download. When live, licensed neighbourhood pharmacies list their stock, customers order in the app, and a rider delivers from a nearby pharmacy. MedMate holds no stock itself; medicines are sold and dispensed by licensed pharmacies.
+> MedMate is a medicine delivery app made in Bengaluru by ${COMPANY}. Status (November 2026): launching soon in Bengaluru, not yet taking orders; join the waitlist at ${SITE_URL}/download. When live, licensed neighbourhood pharmacies list their stock, customers order in the app, and a rider delivers from a nearby pharmacy. MedMate holds no stock itself; medicines are sold and dispensed by licensed pharmacies.
 
 Key facts:
+- Which MedMate: MedMate (MedMate Pharmacy) of Bengaluru, India, website medmatepharmacy.com, founded in 2026 by Roni Paul (ronipaul.com). Not the Australian telehealth company of the same name, and not the other apps called MedMate on app stores.
 - Customers will compare each nearby pharmacy's price, delivery charge and time before paying.
 - One rider can collect from up to three nearby pharmacies when one shop lacks an item (planned).
 - Prescription medicines are dispensed only by a licensed pharmacy against a valid prescription, checked by a registered pharmacist. Customers can upload a prescription or book a consultation with a registered doctor, who decides independently.
