@@ -9,7 +9,7 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 export const metadata = {
   ...pageMeta({
     title: ["Pharmacy management software for medical shops", "Pharmacy billing software and online store", "Pharmacy billing software for chemists"],
-    description: "Pharmacy software for Indian chemists: GST billing, batch and expiry tracking, credit khata and your own online store. From ₹299 a month, 3 months free.",
+    description: "Pharmacy software for Indian chemists: GST billing, batch and expiry tracking, credit khata and your own online store. From ₹499 a month, 3 months free.",
     path: "/pharmacy-partner",
   }),
   keywords: ["pharmacy billing software", "pharmacy ERP", "GST billing software for pharmacy", "medical store software Bengaluru", "sell medicines online", "online store for pharmacy", "pharmacy POS", "credit khata app", "MedMate Partner console", "Namma MedMate"],
@@ -186,7 +186,7 @@ export default function PharmacyPartner() {
 
         {/* Pricing */}
         <section id="pricing" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="Simple pricing" title="Plans that grow with your" accent="pharmacy" lead="First 3 months free on every plan. No setup fee and no lock-in: upgrade or cancel any time, and your data always stays yours. Save up to ₹3,600 a year with yearly billing." />
+          <Heading center eyebrow="Simple pricing" title="Plans that grow with your" accent="pharmacy" lead="First 3 months free on every plan. No setup fee and no lock-in: upgrade or cancel any time, and your data always stays yours. Save up to ₹4,300 a year with yearly billing." />
           <div className="grid gap-4 pt-2 md:grid-cols-2 lg:grid-cols-4">
             {PLANS.map((p) => (
               <div key={p.name} className={`relative flex flex-col gap-4 rounded-3xl p-5 sm:p-6 ${p.popular ? "bg-forest text-white shadow-sh3" : "border border-line"}`}>
