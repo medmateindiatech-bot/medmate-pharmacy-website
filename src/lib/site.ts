@@ -35,6 +35,7 @@ export const SOCIAL_PROFILES = [
   "https://www.linkedin.com/company/medmateonlinepharmacy",
   "https://www.instagram.com/medmateonlinepharmacy",
   "https://www.threads.com/@medmateonlinepharmacy",
+  "https://www.facebook.com/medmateonlinepharmacy",
   "https://maps.google.com/?cid=8774889004285307064",
 ];
 export const CITY = "Bengaluru";
