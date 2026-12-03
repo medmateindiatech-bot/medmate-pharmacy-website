@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd } from "@/components/ui";
 import { BELIEFS, FACTS, FOUNDER, JOURNEY, REGISTERED_OFFICE, STORY, STORY_QUOTE, TEAM, VALUES } from "@/lib/about";
-import { COMPANY, SITE_URL, pageMeta } from "@/lib/site";
+import { COMPANY, SITE_URL, SOCIAL_PROFILES, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: ["About MedMate: founder Roni Paul, story and team", "About MedMate: our story, founder and team"],
-  description: "MedMate is a Bengaluru health-tech company founded in 2026 by Roni Paul, building software, delivery and e-prescriptions for neighbourhood pharmacies.",
+  title: ["About MedMate Pharmacy: founder Roni Paul, story and team", "About MedMate Pharmacy: story, founder and team", "About MedMate: founder Roni Paul, story and team"],
+  description: "MedMate Pharmacy is a Bengaluru health-tech company founded in 2026 by Roni Paul, building software, delivery and e-prescriptions for local pharmacies.",
   path: "/about",
 });
 
@@ -191,12 +191,15 @@ export default function About() {
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "AboutPage",
-        name: "About MedMate",
+        name: "About MedMate Pharmacy",
         url: `${SITE_URL}/about`,
         mainEntity: {
           "@type": "Organization",
           "@id": `${SITE_URL}/#org`,
           name: "MedMate",
+          alternateName: ["MedMate Pharmacy", "medmatepharmacy.com"],
+          url: SITE_URL,
+          sameAs: SOCIAL_PROFILES,
           legalName: COMPANY,
           foundingDate: "2026-07-14",
           foundingLocation: { "@type": "Place", name: "Bengaluru, Karnataka, India" },
