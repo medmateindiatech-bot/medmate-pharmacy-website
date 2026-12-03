@@ -10,6 +10,7 @@ export const FOUNDER = {
   /** Roni Paul's founder page (story, press kit, speaking). */
   site: "https://ronipaul.com",
   instagram: "https://www.instagram.com/the_roni_paul/",
+  linkedin: "https://www.linkedin.com/in/the-roni-paul",
   oneLine: "Roni Paul is a health-tech entrepreneur from Bengaluru and the founder and CEO of MedMate, the platform where people buy medicine from their neighbourhood pharmacy. It is his third company since 2019.",
   quote: "Your shop has looked after this neighbourhood for years. Somebody should look after your shop now.",
 };

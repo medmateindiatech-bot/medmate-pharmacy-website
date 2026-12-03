@@ -198,10 +198,10 @@ export default function About() {
           "@id": `${SITE_URL}/#org`,
           name: "MedMate",
           legalName: COMPANY,
-          foundingDate: "2026",
+          foundingDate: "2026-07-14",
           foundingLocation: { "@type": "Place", name: "Bengaluru, Karnataka, India" },
           address: { "@type": "PostalAddress", streetAddress: "2nd Floor, Plot No 190/108/2, Haralur Main Road, HSR Extension", addressLocality: "Bengaluru", addressRegion: "Karnataka", postalCode: "560102", addressCountry: "IN" },
-          founder: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role, image: SITE_URL + FOUNDER.photo, description: FOUNDER.oneLine, url: FOUNDER.site, sameAs: [FOUNDER.site, FOUNDER.instagram] },
+          founder: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role, image: SITE_URL + FOUNDER.photo, description: FOUNDER.oneLine, url: FOUNDER.site, sameAs: [FOUNDER.site, FOUNDER.linkedin, FOUNDER.instagram] },
           employee: TEAM.map((m) => ({ "@type": "Person", name: m.name, jobTitle: m.role, description: m.points.join("; "), ...(m.photo ? { image: SITE_URL + m.photo } : {}), ...(m.site ? { url: m.site, sameAs: [m.site] } : {}) })),
         },
       }} />
