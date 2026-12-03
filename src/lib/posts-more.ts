@@ -252,8 +252,9 @@ export const MORE_POSTS: Post[] = [
     answer: "At night in Bengaluru your options are a 24-hour pharmacy, the pharmacy inside a large hospital (many are open round the clock), or a delivery app that shows which nearby pharmacies are open. If symptoms are severe, such as chest pain, trouble breathing or a high fever in a small baby, go to emergency instead.",
     topic: "care",
     date: "2026-10-04",
+    updated: "2026-12-03",
     minutes: 3,
-    keywords: ["24 hour pharmacy Bangalore", "medicine delivery at night Bengaluru", "night chemist near me", "late night medicine Bangalore"],
+    keywords: ["24 hour pharmacy Bangalore", "24 hour pharmacy that delivers at home Bangalore", "medicine delivery at night Bengaluru", "night chemist near me", "late night medicine Bangalore"],
     body: [
       { p: ["Some needs don’t wait for 9 am: a child’s fever, a toothache that won’t let you sleep, an inhaler that just ran out. Here is how to get help after dark in Bengaluru."] },
       { h: "Your options, in order", ul: [
@@ -267,6 +268,7 @@ export const MORE_POSTS: Post[] = [
     ],
     faq: [
       ["Where can I buy medicine at night in Bengaluru?", "From a 24-hour pharmacy, a large hospital’s pharmacy, or through a delivery app that shows which nearby pharmacies are open now."],
+      ["Is there a 24-hour pharmacy in Bangalore that delivers at home?", "Some 24-hour and hospital pharmacies take phone orders and deliver nearby, so call first to check. When MedMate launches in Bengaluru, the app will show which pharmacies near you are open now and how long delivery will take."],
       ["What number do I call for a medical emergency in India?", "112 is India’s emergency number. 108 is widely used for ambulances in Karnataka."],
     ],
     cta: { title: "See who is open near you", text: "Check pharmacies near your address in the MedMate app.", to: "/home" },
