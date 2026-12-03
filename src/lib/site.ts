@@ -27,17 +27,18 @@ export const SUPPORT = { email: "ronipaul@medmatepharmacy.com", phone: "+91 8050
 export const GRIEVANCE_OFFICER = { name: "", designation: "", email: "", phone: "" };
 /** Google Analytics 4 measurement ID (property "medmatepharmacy.com", owned by medmateindiatech@gmail.com). Empty turns analytics off. */
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "G-R8QPCC8VLM";
+/** MedMate's social media pages, shown with their logos in the footer. */
+export const SOCIALS = [
+  { name: "LinkedIn", url: "https://www.linkedin.com/company/medmateonlinepharmacy" },
+  { name: "Instagram", url: "https://www.instagram.com/medmateonlinepharmacy" },
+  { name: "Facebook", url: "https://www.facebook.com/medmateonlinepharmacy" },
+  { name: "Threads", url: "https://www.threads.com/@medmateonlinepharmacy" },
+] as const;
 /**
  * MedMate's own public profiles (Organization sameAs), so search engines tie this site to them and not to other Medmates.
  * The Maps link is the verified Google Business Profile (cid of place 0x79c6ab0edbe828b8). Add Crunchbase once it is live.
  */
-export const SOCIAL_PROFILES = [
-  "https://www.linkedin.com/company/medmateonlinepharmacy",
-  "https://www.instagram.com/medmateonlinepharmacy",
-  "https://www.threads.com/@medmateonlinepharmacy",
-  "https://www.facebook.com/medmateonlinepharmacy",
-  "https://maps.google.com/?cid=8774889004285307064",
-];
+export const SOCIAL_PROFILES: string[] = [...SOCIALS.map((s) => s.url), "https://maps.google.com/?cid=8774889004285307064"];
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
 
