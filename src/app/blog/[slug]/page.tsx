@@ -48,7 +48,7 @@ export default async function PostPage({ params }: Props) {
           <p className="d-lead text-ink-2">{post.description}</p>
           <p className="d-caption flex flex-wrap items-center gap-x-2 text-muted">
             <span>By the MedMate team</span><span aria-hidden>·</span>
-            {post.reviewedBy && <><span>Reviewed by {post.reviewedBy}</span><span aria-hidden>·</span></>}
+            {post.reviewedBy && <><span>Medically reviewed by <Link href="/about#team" className="font-semibold text-green-700 hover:underline">{post.reviewedBy}</Link>{post.reviewedOn && <> on <time dateTime={post.reviewedOn}>{longDate(post.reviewedOn)}</time></>}</span><span aria-hidden>·</span></>}
             <span>{post.updated ? <>Updated <time dateTime={post.updated}>{longDate(post.updated)}</time></> : <time dateTime={post.date}>{longDate(post.date)}</time>}</span><span aria-hidden>·</span>
             <span>{post.minutes} min read</span>
           </p>
@@ -96,7 +96,7 @@ export default async function PostPage({ params }: Props) {
           {post.cta === "partner" ? (
             <div className="brand-zone flex flex-col items-start gap-4 rounded-3xl p-5 text-white sm:p-7">
               <p className="d-eyebrow text-gold">MedMate for pharmacies</p>
-              <h2 className="d-h3">Turn your counter into a 10-minute pharmacy</h2>
+              <h2 className="d-h3">Take your pharmacy online, with local delivery</h2>
               <p className="text-mint-200">One console for billing, inventory, prescriptions and credit, with your online store and delivery launching soon. From ₹499 a month, first 3 months free.</p>
               <Link href="/pharmacy-partner#register" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Book a free demo<Icon name="chev-r" size={18} /></Link>
             </div>
@@ -155,7 +155,10 @@ export default async function PostPage({ params }: Props) {
         dateModified: post.updated ?? post.date,
         inLanguage: "en-IN",
         wordCount: post.body.flatMap((b) => [...(b.p ?? []), ...(b.ul ?? [])]).map(plainText).join(" ").split(/\s+/).length,
-        mainEntityOfPage: url,
+        // reviewedBy and lastReviewed are WebPage properties in schema.org, so they sit on the page, not the article.
+        mainEntityOfPage: post.reviewedBy
+          ? { "@type": "WebPage", "@id": url, reviewedBy: { "@type": "Person", name: post.reviewedBy.split(",")[0].trim(), url: `${SITE_URL}/about#team` }, ...(post.reviewedOn ? { lastReviewed: post.reviewedOn } : {}) }
+          : url,
         url,
         image: `${SITE_URL}/og.png`,
         author: { "@type": "Organization", name: "MedMate", url: SITE_URL },

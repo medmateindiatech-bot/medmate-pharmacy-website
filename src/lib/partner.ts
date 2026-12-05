@@ -9,7 +9,7 @@ export const DEVICES: [string, string][] = [["briefcase", "Desktop ERP"], ["card
 /** [icon, title, text, status] — status "soon" shows a Coming soon tag. */
 export const PILLARS: [string, string, string, "soon" | "live"][] = [
   ["store", "Your digital storefront", "Your exact shop on the MedMate app: your name, your pricing, your brand. Nearby patients discover you and order online, and every customer stays yours.", "soon"],
-  ["scooter", "10-minute delivery", "Ultra-fast local delivery through the shared MedMate rider network, or your own staff, with live tracking and OTP handover. Beat the dark stores without building a fleet.", "soon"],
+  ["scooter", "Fast local delivery", "Ultra-fast local delivery through the shared MedMate rider network, or your own staff, with live tracking and OTP handover. Beat the dark stores without building a fleet.", "soon"],
   ["steth", "“Our Doctor, Your Medicine”", "Built-in teleconsultations for customers who need one: a registered doctor consults in the app and decides independently, and any prescription can be filled at your counter.", "soon"],
   ["card", "Unified ERP & POS", "Ring up walk-ins and online orders on one screen: fast GST billing, FEFO live inventory, batch and expiry alerts, purchases and one-tap distributor reorders.", "live"],
   ["user", "CRM, loyalty & khata", "Every sale becomes a relationship: patients and prescriptions on file, refill reminders, WhatsApp marketing, and credit khata for hospitals, wards and regulars.", "live"],
@@ -42,7 +42,7 @@ export const COMPARE: [string, Cell, Cell, Cell, Cell][] = [
   ["Fast GST billing & POS", 0, 1, 0, 1],
   ["Live inventory with expiry and restock alerts", 0, 0.5, 0, 1],
   ["Your own storefront and brand online", 0, 0, 0, "soon"],
-  ["10-minute delivery from a shop nearby", 0, 0, 0.5, "soon"],
+  ["Fast delivery from a shop nearby", 0, 0, 0.5, "soon"],
   ["“Our Doctor, Your Medicine” teleconsultations", 0, 0, 0, "soon"],
   ["Your customers stay yours", 1, 1, 0, 1],
   ["Customer CRM, refills and loyalty", 0, 0.5, 0, 1],

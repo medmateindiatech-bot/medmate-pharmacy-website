@@ -63,7 +63,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
             <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
-gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});`}</Script>
+gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});
+(function(){var K='mm-conv';
+document.addEventListener('submit',function(e){var f=e.target;if(!f||!f.getAttribute||(f.getAttribute('method')||'').toLowerCase()!=='post')return;var n=f.getAttribute('name');if(!n)return;var s=f.elements.namedItem('source');try{sessionStorage.setItem(K,JSON.stringify({form:n,source:(s&&s.value)||location.pathname}))}catch(_){}},true);
+try{var c=JSON.parse(sessionStorage.getItem(K)||'null');if(c&&/\\/thanks\\/?$/.test(location.pathname)){sessionStorage.removeItem(K);gtag('event',c.form==='waitlist'?'sign_up':'generate_lead',{method:c.form,form_name:c.form,lead_source:String(c.source).slice(0,100)});}}catch(_){}})();`}</Script>
           </>
         )}
         <JsonLd data={[

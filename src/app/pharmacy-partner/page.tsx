@@ -41,7 +41,7 @@ export default function PharmacyPartner() {
           <div className="grid items-center gap-10 pb-10 sm:gap-12 sm:pb-16 lg:grid-cols-[1fr_1.05fr] lg:pb-24">
             <div className="flex flex-col gap-5 sm:gap-6">
               <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />Every sale becomes a relationship</p>
-              <h1 className="d-hero">Turn your counter into a <span className="text-gold">10-minute pharmacy.</span></h1>
+              <h1 className="d-hero">Take your counter <span className="text-gold">online, with local delivery.</span></h1>
               <p className="d-lead max-w-[580px] text-mint-200">The MedMate Partner console is Bengaluru’s quick-commerce network for medicines, built only for local chemists. Your shop on the MedMate app, delivery in minutes through our rider network, and doctor consultations with “Our Doctor, Your Medicine”, all run from one ERP and POS. <strong className="font-semibold text-white">Launching soon: join now as a premier partner.</strong></p>
               <div className="flex flex-wrap gap-3">
                 <a href="#register" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Book a free demo<Icon name="chev-r" size={18} /></a>
@@ -111,7 +111,7 @@ export default function PharmacyPartner() {
 
         {/* Everything in one place */}
         <section id="features" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="Everything in one place" title="Run the whole pharmacy, not five" accent="apps" lead="Walk-in billing, online orders, prescriptions, inventory and credit: one console instead of a drawer full of registers, and no aggregator taking your customers. Your online store and 10-minute delivery are launching soon." />
+          <Heading center eyebrow="Everything in one place" title="Run the whole pharmacy, not five" accent="apps" lead="Walk-in billing, online orders, prescriptions, inventory and credit: one console instead of a drawer full of registers, and no aggregator taking your customers. Your online store and local delivery are launching soon." />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {PILLARS.map(([ic, t, s, status]) => (
               <div key={t} className="flex flex-col gap-3 rounded-2xl border border-line p-5 sm:p-6">

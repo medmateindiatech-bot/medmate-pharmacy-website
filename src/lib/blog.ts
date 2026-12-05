@@ -32,6 +32,8 @@ export type Post = {
   sources?: [string, string][];
   /** Name and role of the pharmacist or doctor who reviewed the post. Leave empty until someone has actually reviewed it. */
   reviewedBy?: string;
+  /** Date (YYYY-MM-DD) the reviewer signed the post off. Shown in the byline and as lastReviewed in the schema. */
+  reviewedOn?: string;
   /** App screen the closing call to action opens; pharmacy posts point to the partner page instead. */
   cta: { title: string; text: string; to: string } | "partner";
 };
@@ -43,7 +45,7 @@ const BASE_POSTS: Post[] = [
     slug: "sell-medicines-online-pharmacy-india",
     title: "How a neighbourhood pharmacy can sell medicines online in India",
     seoTitle: "How a pharmacy can sell medicines online in India",
-    description: "A practical guide for chemists: the ways to take orders online, what the rules expect, and how the MedMate Partner console gets your shop ready for online orders and 10-minute delivery.",
+    description: "A practical guide for chemists: the ways to take orders online, what the rules expect, and how the MedMate Partner console gets your shop ready for online orders and local delivery.",
     answer: "A neighbourhood pharmacy can sell online without building an app: join a hyperlocal network that shows your stock and prices to people nearby and sends a rider to your counter. You keep selling under your own retail drug licence, your pharmacist still checks every prescription, and you keep your customers.",
     topic: "pharmacies",
     date: "2026-10-04",
@@ -63,7 +65,7 @@ const BASE_POSTS: Post[] = [
       { h: "How MedMate works for your pharmacy", ul: [
         "**One console from day one.** The [MedMate Partner console](/pharmacy-partner) runs GST billing, batch-wise inventory with expiry alerts, purchases, prescriptions, CRM and credit khata on the laptop, tablet or phone you already have.",
         "**Your own storefront (launching soon).** Your shop on the MedMate app, with your name, your prices and your brand. Customers nearby order from you, and every customer stays yours.",
-        "**10-minute delivery (launching soon).** Use the shared MedMate rider network or your own staff, with live tracking and OTP handover.",
+        "**Fast local delivery (launching soon).** Use the shared MedMate rider network or your own staff, with live tracking and OTP handover.",
         "**“Our Doctor, Your Medicine” (launching soon).** Customers who need a consultation can talk to a registered doctor in the app. The doctor decides independently, and any prescription can be filled at your counter. Your pharmacist still checks it before packing.",
         "**You set your prices.** Your shop's prices show in the app, always within MRP, and every sale is billed by your pharmacy. The Partner console starts at ₹499 a month, with the first 3 months free.",
       ] },

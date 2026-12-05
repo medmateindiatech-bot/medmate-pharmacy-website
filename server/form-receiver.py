@@ -4,7 +4,8 @@
 Runs on the Hostinger VPS behind Caddy, which sends every POST on medmatepharmacy.com here. For each submission it:
   1. drops obvious spam (the hidden "company-website" field filled in, or too many posts from one address),
   2. appends it as one JSON line to $FORMS_DIR/<form-name>.jsonl (nothing is lost if email fails),
-  3. emails it to $FORMS_TO through the recipient's mail server,
+  3. sends instant alerts: a phone push with no personal details (ntfy) and/or an email with the details
+     (Resend HTTPS API, or SMTP if configured),
   4. sends the visitor on to the form's thank-you page (303 redirect).
 
 Python standard library only. Settings come from the environment (see /etc/site-forms.env on the server):
@@ -14,6 +15,12 @@ Python standard library only. Settings come from the environment (see /etc/site-
   SMTP_PORT     587 when signing in (SMTP_USER set), else 25
   SMTP_USER     mailbox to sign in as, e.g. ronipaul@medmatepharmacy.com (then FORMS_FROM defaults to it)
   SMTP_PASS     that mailbox's password; keep it only in /etc/site-forms.env (root-only file)
+  ALERT_NTFY_URL  phone push alert, e.g. https://ntfy.sh/<long-random-topic>. Install the free ntfy app and
+                subscribe to the same topic. The push says only which form arrived and the running count:
+                never a name, number or message, so nothing personal leaves the server this way.
+  RESEND_API_KEY  email alert with the submission details through Resend's HTTPS API (no SMTP sign-in, so the
+                Microsoft 365 security defaults stay on). Needs medmatepharmacy.com verified in Resend.
+  ALERT_FROM    sender for Resend alerts (default website@medmatepharmacy.com); recipient is FORMS_TO
   FORMS_DIR     where submissions are saved (default /var/lib/site-forms)
   PORT          local port Caddy proxies to (default 3005)
   ADMIN_USER / ADMIN_PASS_HASH   sign-in for the private sign-ups page at /admin/forms (set them with
@@ -38,6 +45,7 @@ import smtplib
 import ssl
 import threading
 import time
+import urllib.request
 from collections import defaultdict, deque
 from email.message import EmailMessage
 from email.utils import formatdate, make_msgid
@@ -64,6 +72,11 @@ MAX_BODY = 32 * 1024
 RATE_LIMIT = (8, 600)  # at most 8 posts per address in 10 minutes
 
 FORM_TITLES = {"waitlist": "Waitlist", "pharmacy-partner": "Pharmacy partners", "clinic-early-access": "Clinic early access", "contact": "Contact"}
+ALERT_NTFY_URL = os.environ.get("ALERT_NTFY_URL", "")
+RESEND_API_KEY = os.environ.get("RESEND_API_KEY", "")
+ALERT_FROM = os.environ.get("ALERT_FROM", "website@medmatepharmacy.com")
+ADMIN_URL = "https://medmatepharmacy.com/admin/forms"
+LEAD_FORMS = {"pharmacy-partner", "clinic-early-access", "contact"}  # people waiting for a reply: high priority
 ADMIN_FAILS = (5, 900)  # at most 5 wrong passwords per address in 15 minutes
 
 _recent: dict[str, deque] = defaultdict(deque)
@@ -132,6 +145,60 @@ def send_mail(form: str, record: dict) -> None:
         log(f"mailed {form} to {FORMS_TO}")
     except Exception as e:  # the submission is already saved; just record the failure
         log(f"mail failed for {form}: {e!r}")
+
+
+def count_saved(form: str) -> int:
+    try:
+        with open(os.path.join(FORMS_DIR, f"{form}.jsonl"), encoding="utf-8") as f:
+            return sum(1 for line in f if line.strip())
+    except OSError:
+        return 0
+
+
+def post_json(url: str, body: bytes, headers: dict) -> int:
+    req = urllib.request.Request(url, data=body, headers={"User-Agent": "medmate-site-forms/1", **headers}, method="POST")
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.status
+
+
+def push_alert(form: str) -> None:
+    """Phone push via ntfy. Form name and count only, never personal details."""
+    if not ALERT_NTFY_URL:
+        return
+    title = FORM_TITLES.get(form, form)
+    lead = form in LEAD_FORMS
+    text = f"New entry: {title} (total {count_saved(form)}). " + ("Reply today. " if lead else "") + "Open the sign-ups page for details."
+    try:
+        post_json(ALERT_NTFY_URL, text.encode(), {"Title": f"MedMate website: {title}", "Tags": "briefcase" if lead else "tada",
+                                                  "Priority": "high" if lead else "default", "Click": ADMIN_URL})
+        log(f"pushed {form} alert")
+    except Exception as e:
+        log(f"push failed for {form}: {e!r}")
+
+
+def resend_alert(form: str, record: dict) -> None:
+    """Email with the submission details via Resend's HTTPS API."""
+    if not (RESEND_API_KEY and FORMS_TO):
+        return
+    fields = record["fields"]
+    who = fields.get("name") or fields.get("pharmacy") or fields.get("clinic") or fields.get("phone") or "someone"
+    lines = [f"New '{FORM_TITLES.get(form, form)}' form on medmatepharmacy.com", ""]
+    lines += [f"{k}: {v}" for k, v in fields.items()]
+    lines += ["", f"Page: {record['page']}", f"Received: {record['time']}", f"All sign-ups: {ADMIN_URL}"]
+    body = {"from": f"MedMate website <{ALERT_FROM}>", "to": [FORMS_TO], "subject": f"Website {form}: {who}"[:150], "text": "\n".join(lines)}
+    if "@" in fields.get("email", ""):
+        body["reply_to"] = fields["email"].strip()
+    try:
+        post_json("https://api.resend.com/emails", json.dumps(body).encode(), {"Authorization": f"Bearer {RESEND_API_KEY}", "Content-Type": "application/json"})
+        log(f"emailed {form} alert via Resend")
+    except Exception as e:
+        log(f"Resend failed for {form}: {e!r}")
+
+
+def alert(form: str, record: dict) -> None:
+    push_alert(form)
+    resend_alert(form, record)
+    send_mail(form, record)
 
 
 # ---------------------------------------------------------------- private sign-ups page
@@ -379,10 +446,11 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(500)
             return
         log(f"saved {form} from {ip}")
-        threading.Thread(target=send_mail, args=(form, record), daemon=True).start()
+        threading.Thread(target=alert, args=(form, record), daemon=True).start()
         self.redirect(target)
 
 
 if __name__ == "__main__":
-    log(f"listening on 127.0.0.1:{PORT}, mailing to {FORMS_TO or '(no one)'} via {SMTP_HOST or '(no server)'}")
+    channels = [c for c, on in (("ntfy push", ALERT_NTFY_URL), ("Resend email", RESEND_API_KEY and FORMS_TO), ("SMTP email", FORMS_TO and SMTP_HOST)) if on]
+    log(f"listening on 127.0.0.1:{PORT}; alerts: {', '.join(channels) or 'none (saved only)'}")
     ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()

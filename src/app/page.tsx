@@ -264,7 +264,7 @@ export default async function Home() {
           <div className="brand-zone grid overflow-hidden rounded-3xl text-white sm:rounded-[32px] lg:grid-cols-[1.15fr_1fr]">
             <div className="flex flex-col gap-4 p-5 sm:p-8 md:p-12">
               <p className="d-eyebrow text-gold">MedMate for pharmacies</p>
-              <h2 className="d-h2">Own a pharmacy? Turn your counter into a <span className="text-gold">10-minute pharmacy.</span></h2>
+              <h2 className="d-h2">Own a pharmacy? Take your counter <span className="text-gold">online, with local delivery.</span></h2>
               <p className="d-lead text-mint-200">One console for GST billing, inventory, prescriptions, CRM and credit khata, with your own online store and delivery launching soon. Your prices, your customers, your name on the store. Plans from ₹499 a month.</p>
               <div className="mt-2 flex flex-wrap gap-3">
                 <Link href="/pharmacy-partner#register" className="press d-btn inline-flex h-12 w-fit items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Book a free demo<Icon name="chev-r" size={18} /></Link>
