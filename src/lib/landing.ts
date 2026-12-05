@@ -29,7 +29,9 @@ export const APP_FAQS: [string, string][] = [
 
 export const NEAR_ME_FAQS: [string, string][] = [
   ["How do I find a pharmacy near me in Bengaluru?", "Type your pincode on this page to see your area and its localities. When MedMate launches, the app will show the licensed pharmacies near you that have your medicines, with each one’s price and delivery time."],
-  ["How do I find a medical store open now near me?", "Opening hours differ from shop to shop, and many large hospitals run a pharmacy round the clock. MedMate will show which nearby pharmacies are open now. For an emergency, call 112."],
+  ["How do I find a medical store open now near me?", "Opening hours differ from shop to shop, so check the shop's listed hours or call before you go. Many large hospitals run a pharmacy round the clock. When MedMate launches, the app will show which nearby pharmacies are open now. For an emergency, call 112."],
+  ["Is there a 24 hour medical shop near me in Bengaluru?", "Some chemists stay open all night, often on main roads or near hospitals, and many large hospitals run a pharmacy round the clock. Call ahead to check, and save the nearest one's number in your phone."],
+  ["Where can I buy medicine at night in Bengaluru?", "Try a large hospital's pharmacy or a 24-hour medical shop, and call first. For chest pain, trouble breathing or other emergencies, call 112 or 108 instead."],
   ["How can I tell if a chemist is licensed?", "A licensed retail pharmacy displays its drug licence, has a registered pharmacist, and gives a bill with the batch number and expiry date. If in doubt, contact the Karnataka State Drugs Control Department."],
   ["Will a pharmacy near me deliver?", "Many neighbourhood chemists deliver to regular customers. MedMate is launching soon to bring delivery from nearby licensed pharmacies to the whole of Bengaluru, with live tracking."],
   ["Do pharmacies near me charge the same price?", "No. MRP is the most anyone can charge, and each pharmacy decides its own discount below it, so prices can differ between chemists a few streets apart."],

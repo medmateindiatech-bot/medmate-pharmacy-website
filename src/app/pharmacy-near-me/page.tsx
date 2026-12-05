@@ -9,12 +9,12 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 // searches a month; Veritas keyword gap, 29 Nov 2026) and the tracked keyword "medical store near me open now".
 export const metadata = {
   ...pageMeta({
-    title: ["Pharmacy near me in Bengaluru: find chemists by pincode", "Pharmacy near me in Bengaluru, by pincode"],
+    title: ["Pharmacy near me open now in Bengaluru, by pincode", "Medical store near me open now, Bengaluru", "Pharmacy near me in Bengaluru, by pincode"],
     description:
-      "Find licensed pharmacies and chemists near you in Bengaluru by pincode. MedMate, launching soon, compares their prices and delivers from the nearest one.",
+      "Find a pharmacy or medical store near you that is open now in Bengaluru: 24-hour and hospital pharmacies, night tips and chemists by pincode.",
     path: "/pharmacy-near-me",
   }),
-  keywords: ["pharmacy near me", "chemist near me", "medical store near me", "pharmacies near me open now", "drug store near me", "chemist shop near me Bangalore"],
+  keywords: ["pharmacy near me", "pharmacy near me open now", "medical store near me open now", "24 hours medical shop near me", "night medical store near me", "chemist near me", "medical store near me", "drug store near me", "chemist shop near me Bangalore"],
 };
 
 const CHECKS: [string, string, string][] = [
@@ -22,6 +22,14 @@ const CHECKS: [string, string, string][] = [
   ["user", "A registered pharmacist", "Prescription medicines must be dispensed by or under a registered pharmacist. Ask for them if you are unsure about a medicine."],
   ["rx-doc", "A proper bill", "Ask for a bill showing the medicine, batch number, expiry date and price. You need it for returns, insurance and safety recalls."],
   ["store", "Never above MRP", "No pharmacy may charge more than the MRP printed on the pack. Many charge less, so prices can differ between nearby chemists."],
+];
+
+// "Open now" help (search-demand build list #4, 5 Dec 2026): "medical store near me open now" is the biggest local search.
+const OPEN_NOW: [string, string, string][] = [
+  ["clock", "Check the hours before you go", "Opening hours differ from shop to shop, and some close for lunch or on certain days. Look up the shop’s listed hours on a maps app, or simply call: it is the only way to be sure it is open now."],
+  ["steth", "Hospital pharmacies", "Many large hospitals run a pharmacy round the clock for their patients and the public. At night, this is often the most reliable place to get a prescription filled."],
+  ["store", "24-hour medical shops", "Some neighbourhood chemists stay open all night, often on main roads or near hospitals. Save the number of the nearest one in your phone before you need it."],
+  ["bell", "Plan for the night before it comes", "Keep a small home kit (paracetamol, ORS, a thermometer, basic first aid) and reorder regular medicines a few days early, so a late-night search is rarely needed."],
 ];
 
 export default function PharmacyNearMe() {
@@ -37,7 +45,7 @@ export default function PharmacyNearMe() {
             <div className="flex flex-col gap-5">
               <p className="d-eyebrow text-gold">Bengaluru · {pins.length} pincodes · launching soon</p>
               <h1 className="d-hero">Pharmacy <span className="text-gold">near me</span></h1>
-              <p className="d-lead max-w-[620px] text-mint-200">Bengaluru has a chemist on almost every street. Type your pincode to see your area. When MedMate launches, it will show the licensed pharmacies near you that have your medicines, what each one charges and how fast they can deliver, so you never walk from shop to shop again.</p>
+              <p className="d-lead max-w-[620px] text-mint-200">Bengaluru has a chemist on almost every street. Type your pincode to see your area. When MedMate launches, it will show the licensed pharmacies near you that are open now and have your medicines, what each one charges and how fast they can deliver, so you never walk from shop to shop again.</p>
               <div className="flex flex-wrap gap-3">
                 <GetAppLink from="pharmacy-near-me" variant="gold">Join the waitlist<Icon name="chev-r" size={18} /></GetAppLink>
                 <Link href="/bengaluru" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">All {AREAS.length} areas</Link>
@@ -49,6 +57,24 @@ export default function PharmacyNearMe() {
       </section>
 
       <Container className="flex flex-col gap-12 py-10 sm:py-16 lg:gap-20">
+        <section aria-labelledby="open-now-h" className="flex flex-col gap-6">
+          <Heading eyebrow="Open now" title="Finding a medical store" accent="open right now" />
+          <p id="open-now-h" className="max-w-[720px] text-[17px] leading-7 text-ink-2">Need a medicine now, or late at night? Here is what works in Bengaluru today. When MedMate launches, the app will show which pharmacies near you are open now, whether they have your medicines and how long delivery will take.</p>
+          <ul className="grid gap-4 md:grid-cols-2">
+            {OPEN_NOW.map(([ic, t, s]) => (
+              <li key={t} className="flex gap-4 rounded-2xl border border-line p-5">
+                <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-forest text-gold"><Icon name={ic} size={20} /></span>
+                <div className="flex flex-col gap-1"><h3 className="text-[17px] font-bold leading-6">{t}</h3><p className="text-[15px] leading-6 text-ink-2">{s}</p></div>
+              </li>
+            ))}
+          </ul>
+          <div className="flex gap-4 rounded-2xl bg-[#FDECEC] p-5 ring-1 ring-[#F5C2C2]">
+            <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#B42318]"><Icon name="phone" size={20} /></span>
+            <p className="text-[15px] leading-6 text-ink"><strong>Emergency? Don’t look for a pharmacy.</strong> Call <strong>112</strong>, or <strong>108</strong> for an ambulance in Karnataka, for chest pain, trouble breathing, signs of a stroke, a seizure, heavy bleeding or a baby under 3 months with a fever of 38°C or more.</p>
+          </div>
+          <p className="text-ink-2">More: <Link href="/blog/late-night-medicine-bengaluru" className="font-semibold text-green-700 underline underline-offset-2">medicine late at night in Bengaluru</Link> · <Link href="/blog/medicine-delivery-in-10-minutes-bengaluru" className="font-semibold text-green-700 underline underline-offset-2">is 10-minute medicine delivery realistic?</Link> · <Link href="/blog/monsoon-health-bengaluru-medicines-to-keep-at-home" className="font-semibold text-green-700 underline underline-offset-2">what to keep at home</Link></p>
+        </section>
+
         <section aria-labelledby="checks" className="flex flex-col gap-6">
           <Heading eyebrow="Before you buy" title="How to tell a pharmacy is" accent="the real thing" />
           <ul id="checks" className="grid gap-4 md:grid-cols-2">
@@ -87,7 +113,7 @@ export default function PharmacyNearMe() {
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "WebPage",
-        name: "Pharmacy near me in Bengaluru",
+        name: "Pharmacy near me open now in Bengaluru",
         url: `${SITE_URL}/pharmacy-near-me`,
         about: { "@type": "Thing", name: "Pharmacies in Bengaluru" },
         publisher: { "@id": `${SITE_URL}/#org` },
