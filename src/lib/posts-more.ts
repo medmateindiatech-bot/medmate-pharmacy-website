@@ -15,8 +15,9 @@ export const MORE_POSTS: Post[] = [
     answer: "OD means once a day, BD twice a day, TDS three times a day and QID four times a day. HS means at bedtime, SOS means only if needed, AC means before food and PC means after food. A line like 1-0-1 means one dose in the morning, none in the afternoon and one at night.",
     topic: "medicines",
     date: "2026-10-04",
-    minutes: 5,
-    keywords: ["BD meaning in prescription", "OD BD TDS meaning", "1-0-1 prescription meaning", "how to read prescription", "SOS meaning medicine"],
+    updated: "2026-12-07",
+    minutes: 6,
+    keywords: ["BD meaning in prescription", "OD BD TDS meaning", "1-0-1 prescription meaning", "how to read prescription", "SOS meaning medicine", "upload prescription and get medicine name", "can't read doctor's handwriting prescription"],
     body: [
       { p: ["You are back home from the clinic, the strip is on the table, and the prescription says “Tab. X 650 mg, 1-0-1 × 5 days, PC”. The doctor explained it, but that was twenty minutes and one auto ride ago. If this has happened to you, you are in very good company."] },
       { p: ["Indian prescriptions use a short set of Latin abbreviations and a number code. Once you know them, most prescriptions take seconds to read."] },
@@ -38,6 +39,12 @@ export const MORE_POSTS: Post[] = [
       { h: "Words for the medicine itself", ul: ["**Tab** tablet, **Cap** capsule, **Syp** or **Syr** syrup, **Inj** injection, **Gtt** drops, **Oint** ointment.", "**Rx** at the top simply means “prescription”.", "Strength is written next to the name, such as 500 mg, or 5 ml for syrups. Always match the strength on the pack to the strength on the prescription."] },
       { h: "Five questions to ask before you leave the clinic", ul: ["What is each medicine for?", "How long should I take it, and can I stop when I feel better?", "Before or after food?", "What should I do if I miss a dose?", "Is there anything I should avoid, like alcohol, driving or other medicines?"] },
       { h: "If you still can’t read it", p: ["Ask the pharmacist. Reading prescriptions is part of their job, and a good pharmacist would much rather explain than have you guess. When MedMate launches, the pharmacist will check your [uploaded prescription](/upload-prescription) before packing, and the app’s medicine schedule will turn “1-0-1” into reminders at the right times."] },
+      { h: "Can’t read the medicine names? Upload the prescription", p: ["Doctors’ handwriting is the most common reason people cannot read a prescription, and guessing is risky: some medicine names look alike when handwritten, and a single wrong letter can mean a different medicine. Do not search the internet for a name you are not sure of and buy what comes up."], ul: [
+        "**At a pharmacy:** show the prescription and ask the pharmacist to read each medicine, strength and dose to you. You can write them down or note them on your phone.",
+        "**With MedMate, when it launches:** [upload a photo of the prescription](/upload-prescription) instead of typing names. Pharmacies near you will confirm which medicines it lists, what they have and what each costs, and a registered pharmacist checks it before anything is packed.",
+        "**For a clear photo:** lay the page flat in good light, include the whole page (doctor’s name, registration number, date, your name and every medicine), and avoid shadows and blur.",
+        "**Still unsure?** Call the clinic and ask. The doctor would rather confirm a name than have you take the wrong medicine.",
+      ] },
       { p: [NOT_ADVICE] },
     ],
     faq: [
@@ -45,6 +52,8 @@ export const MORE_POSTS: Post[] = [
       ["What does 1-0-1 mean on a prescription?", "One dose in the morning, none in the afternoon and one at night."],
       ["What does SOS mean on a prescription?", "Take it only if you need it, for example when you have pain or fever. It is not a regular dose."],
       ["What is the difference between AC and PC?", "AC means before food and PC means after food."],
+      ["Can I upload my prescription to find the medicine names?", "Yes. When MedMate launches in Bengaluru, you can upload a photo of your prescription instead of typing the medicine names. Pharmacies near you will confirm which medicines it lists, what they have and the price, and a registered pharmacist checks it before packing. Today, any pharmacist can read it for you at the counter."],
+      ["What should I do if I can't read my doctor's handwriting?", "Do not guess, because some medicine names look alike when handwritten. Ask a pharmacist to read it to you, or call the clinic and ask the doctor to confirm each medicine, strength and dose."],
     ],
     cta: { title: "Turn your prescription into reminders", text: "Upload your prescription in MedMate, order from a pharmacy near you, and get dose reminders.", to: "/upload-rx" },
   },
