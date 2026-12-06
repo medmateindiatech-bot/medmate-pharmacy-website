@@ -87,7 +87,7 @@ try{var c=JSON.parse(sessionStorage.getItem(K)||'null');if(c&&/\\/thanks\\/?$/.t
             areaServed: { "@type": "City", name: "Bengaluru" },
             slogan: "Care, delivered in minutes",
             foundingDate: "2026-07-14",
-            founder: { "@type": "Person", "@id": "https://ronipaul.com#person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: FOUNDER.site, image: `${SITE_URL}${FOUNDER.photo}`, sameAs: [FOUNDER.site, FOUNDER.linkedin, FOUNDER.instagram] },
+            founder: { "@type": "Person", "@id": "https://ronipaul.com#person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: FOUNDER.site, image: `${SITE_URL}${FOUNDER.photo}`, sameAs: [FOUNDER.site, FOUNDER.linkedin, FOUNDER.instagram, FOUNDER.facebook] },
             ...(sameAs.length ? { sameAs } : {}),
           },
           {
