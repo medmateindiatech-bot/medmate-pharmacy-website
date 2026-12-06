@@ -34,6 +34,8 @@ export type Post = {
   reviewedBy?: string;
   /** Date (YYYY-MM-DD) the reviewer signed the post off. Shown in the byline and as lastReviewed in the schema. */
   reviewedOn?: string;
+  /** Language of the post when it is not English (Hindi posts get Hindi page labels and inLanguage hi-IN). */
+  lang?: "hi";
   /** App screen the closing call to action opens; pharmacy posts point to the partner page instead. */
   cta: { title: string; text: string; to: string } | "partner";
 };
@@ -260,7 +262,7 @@ export const postBySlug = (slug: string) => POSTS.find((p) => p.slug === slug);
 export const related = (post: Post, n = 3) =>
   [...POSTS.filter((p) => p.slug !== post.slug && p.topic === post.topic), ...POSTS.filter((p) => p.slug !== post.slug && p.topic !== post.topic)].slice(0, n);
 /** Heading anchors for the table of contents. */
-export const anchor = (h: string) => h.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export const anchor = (h: string) => h.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
 
 /** Articles to suggest on a medicine category or medicine page (category id as in the app). */
 const BY_CATEGORY: Record<string, string[]> = {

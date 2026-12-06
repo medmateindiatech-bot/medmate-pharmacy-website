@@ -20,11 +20,17 @@ export async function generateMetadata({ params }: Props) {
   return {
     ...meta,
     keywords: post.keywords,
-    openGraph: { ...meta.openGraph, type: "article", publishedTime: post.date, modifiedTime: post.updated ?? post.date, section: TOPICS[post.topic].name, tags: post.keywords },
+    openGraph: { ...meta.openGraph, ...(post.lang === "hi" ? { locale: "hi_IN" } : {}), type: "article", publishedTime: post.date, modifiedTime: post.updated ?? post.date, section: TOPICS[post.topic].name, tags: post.keywords },
   };
 }
 
-const longDate = (d: string) => new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+const longDate = (d: string, locale = "en-IN") => new Date(d).toLocaleDateString(locale, { day: "numeric", month: "long", year: "numeric" });
+
+/** Page labels for non-English posts (the site chrome around them stays English). */
+const LABELS = {
+  en: { by: "By the MedMate team", updated: "Updated", min: "min read", quick: "Quick answer", toc: "In this article", sources: "Sources and further reading", faq: "Questions", soonTitle: "MedMate is launching soon in Bengaluru", soonText: "Medicines from licensed pharmacies near you, with prices compared and delivery tracked. Join the waitlist to be first.", join: "Join the waitlist", locale: "en-IN" },
+  hi: { by: "MedMate टीम", updated: "अपडेट", min: "मिनट में पढ़ें", quick: "संक्षेप में जवाब", toc: "इस लेख में", sources: "स्रोत", faq: "सवाल-जवाब", soonTitle: "MedMate जल्द ही बेंगलुरु में शुरू हो रहा है", soonText: "आपके पास की लाइसेंस वाली फ़ार्मेसी से दवाई, कीमतों की तुलना और डिलीवरी ट्रैकिंग के साथ। सबसे पहले जानने के लिए waitlist से जुड़ें।", join: "Waitlist से जुड़ें", locale: "hi-IN" },
+};
 
 export default async function PostPage({ params }: Props) {
   const post = postBySlug((await params).slug);
@@ -37,30 +43,31 @@ export default async function PostPage({ params }: Props) {
   const toc = post.body.filter((b) => b.h).map((b) => b.h!);
   const more = related(post);
   const share = encodeURIComponent(`${post.title} ${url}`);
+  const L = LABELS[post.lang ?? "en"];
 
   return (
     <main>
       <Container className="grid grid-cols-[minmax(0,1fr)] gap-10 py-6 sm:py-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-12">
-        <article className="flex max-w-[720px] flex-col gap-5 sm:gap-6">
+        <article lang={post.lang} className="flex max-w-[720px] flex-col gap-5 sm:gap-6">
           <Breadcrumbs base={SITE_URL} items={[["Home", "/"], ["Blog", "/blog"], [post.title, `/blog/${post.slug}`]]} />
           <Link href={`/blog#${post.topic}`} className="d-eyebrow w-fit text-green-700 hover:underline">{TOPICS[post.topic].name}</Link>
           <h1 className="d-h1">{post.title}</h1>
           <p className="d-lead text-ink-2">{post.description}</p>
           <p className="d-caption flex flex-wrap items-center gap-x-2 text-muted">
-            <span>By the MedMate team</span><span aria-hidden>·</span>
+            <span>{L.by}</span><span aria-hidden>·</span>
             {post.reviewedBy && <><span>Medically reviewed by <Link href="/about#team" className="font-semibold text-green-700 hover:underline">{post.reviewedBy}</Link>{post.reviewedOn && <> on <time dateTime={post.reviewedOn}>{longDate(post.reviewedOn)}</time></>}</span><span aria-hidden>·</span></>}
-            <span>{post.updated ? <>Updated <time dateTime={post.updated}>{longDate(post.updated)}</time></> : <time dateTime={post.date}>{longDate(post.date)}</time>}</span><span aria-hidden>·</span>
-            <span>{post.minutes} min read</span>
+            <span>{post.updated ? <>{L.updated} <time dateTime={post.updated}>{longDate(post.updated, L.locale)}</time></> : <time dateTime={post.date}>{longDate(post.date, L.locale)}</time>}</span><span aria-hidden>·</span>
+            <span>{post.minutes} {L.min}</span>
           </p>
 
-          <section id="quick-answer" aria-label="Quick answer" className="rounded-2xl border-l-4 border-gold bg-gold-50 p-4 sm:p-5">
-            <p className="d-eyebrow mb-1.5 text-gold-ink">Quick answer</p>
+          <section id="quick-answer" aria-label={L.quick} className="rounded-2xl border-l-4 border-gold bg-gold-50 p-4 sm:p-5">
+            <p className="d-eyebrow mb-1.5 text-gold-ink">{L.quick}</p>
             <p className="text-[16px] leading-6 text-ink sm:text-[17px] sm:leading-7">{post.answer}</p>
           </section>
 
           {toc.length > 2 && (
-            <nav aria-label="In this article" className="rounded-2xl bg-mint-50 p-5 ring-1 ring-mint-200">
-              <p className="d-eyebrow mb-2 text-green-700">In this article</p>
+            <nav aria-label={L.toc} className="rounded-2xl bg-mint-50 p-5 ring-1 ring-mint-200">
+              <p className="d-eyebrow mb-2 text-green-700">{L.toc}</p>
               <ol className="flex list-decimal flex-col gap-1 pl-5 text-[15px] marker:text-green">
                 {toc.map((h) => <li key={h}><a href={`#${anchor(h)}`} className="text-ink-2 hover:text-green-700">{h.replace(/^\d+\.\s*/, "")}</a></li>)}
               </ol>
@@ -79,7 +86,7 @@ export default async function PostPage({ params }: Props) {
 
           {post.sources && post.sources.length > 0 && (
             <section aria-labelledby="sources" className="rounded-2xl bg-surface-2 p-5">
-              <h2 id="sources" className="d-eyebrow mb-2 text-muted">Sources and further reading</h2>
+              <h2 id="sources" className="d-eyebrow mb-2 text-muted">{L.sources}</h2>
               <ul className="flex flex-col gap-1 text-[15px]">
                 {post.sources.map(([label, href]) => <li key={href}><a href={href} target="_blank" rel="noopener" className="font-semibold text-green-700 underline underline-offset-2">{label}</a></li>)}
               </ul>
@@ -88,7 +95,7 @@ export default async function PostPage({ params }: Props) {
 
           {post.faq && (
             <section aria-labelledby="faq" className="flex flex-col gap-4 pt-4">
-              <h2 id="faq" className="d-h3">Questions</h2>
+              <h2 id="faq" className="d-h3">{L.faq}</h2>
               <Faq items={post.faq} />
             </section>
           )}
@@ -102,9 +109,9 @@ export default async function PostPage({ params }: Props) {
             </div>
           ) : (
             <div className="brand-zone flex flex-col items-start gap-4 rounded-3xl p-5 text-white sm:p-7">
-              <h2 className="d-h3">{LAUNCHED ? post.cta.title : "MedMate is launching soon in Bengaluru"}</h2>
-              <p className="text-mint-200">{LAUNCHED ? post.cta.text : "Medicines from licensed pharmacies near you, with prices compared and delivery tracked. Join the waitlist to be first."}</p>
-              <GetAppLink from={from} to={to} variant="gold">Join the waitlist<Icon name="chev-r" size={18} /></GetAppLink>
+              <h2 className="d-h3">{LAUNCHED ? post.cta.title : L.soonTitle}</h2>
+              <p className="text-mint-200">{LAUNCHED ? post.cta.text : L.soonText}</p>
+              <GetAppLink from={from} to={to} variant="gold">{L.join}<Icon name="chev-r" size={18} /></GetAppLink>
             </div>
           )}
 
@@ -153,7 +160,7 @@ export default async function PostPage({ params }: Props) {
         articleSection: TOPICS[post.topic].name,
         datePublished: post.date,
         dateModified: post.updated ?? post.date,
-        inLanguage: "en-IN",
+        inLanguage: post.lang === "hi" ? "hi-IN" : "en-IN",
         wordCount: post.body.flatMap((b) => [...(b.p ?? []), ...(b.ul ?? [])]).map(plainText).join(" ").split(/\s+/).length,
         // reviewedBy and lastReviewed are WebPage properties in schema.org, so they sit on the page, not the article.
         mainEntityOfPage: post.reviewedBy
