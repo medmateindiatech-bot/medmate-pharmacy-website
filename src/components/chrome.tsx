@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { FOUNDER } from "@/lib/about";
-import { PINCODES, POPULAR_AREAS, ZONES, areasForPin } from "@/lib/areas";
+import { PINCODES, ZONES, areasForPin } from "@/lib/areas";
 import { CATEGORIES } from "@/lib/catalogue";
 import { CIN, COMPANY, LEGAL_LINKS, REGISTERED_OFFICE, SUPPORT } from "@/lib/site";
 import { MobileNav } from "./mobile-nav";
@@ -90,7 +90,7 @@ function FooterCol({ title, links, external }: { title: string; links: [string, 
   );
 }
 
-/** Every Bengaluru area with its pincodes, linking to the area pages (local search reach). */
+/** Pincode finder plus the city zones; the full area list lives on /bengaluru (area pages are noindex, so the footer no longer links each one). */
 function Areas() {
   const total = ZONES.reduce((n, z) => n + z.areas.length, 0);
   const finder = Object.fromEntries(Object.keys(PINCODES).map((p) => [p, { places: PINCODES[p], areas: areasForPin(p).map((a) => [a.name, a.slug] as [string, string]) }]));
@@ -101,44 +101,14 @@ function Areas() {
           <h2 id="areas-footer-h" className="text-[20px] font-bold">Coming soon across <span className="text-gold">Bengaluru</span></h2>
           <Link href="/bengaluru" className="d-caption inline-flex min-h-11 items-center font-semibold text-mint-200 underline underline-offset-4 hover:text-white sm:min-h-0">All {total} areas and pincodes</Link>
         </div>
-        <div className="flex flex-col gap-4 sm:hidden">
-          <PincodeFinder data={finder} />
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:gap-10">
+          <div className="w-full lg:max-w-[420px]"><PincodeFinder data={finder} /></div>
           <ul className="pill-list flex flex-wrap gap-2">
-            {POPULAR_AREAS.slice(0, 8).map((a) => <li key={a.slug}><Link href={`/bengaluru/${a.slug}`} className="rounded-full bg-white/10 px-3.5 text-[14px] font-semibold text-white ring-1 ring-white/15">{a.name}</Link></li>)}
+            {ZONES.map((z) => <li key={z.slug}><Link href={`/bengaluru#${z.slug}`} className="rounded-full bg-white/10 px-3.5 text-[14px] font-semibold text-white ring-1 ring-white/15">{z.zone}</Link></li>)}
             <li><Link href="/bengaluru" className="rounded-full bg-gold px-3.5 text-[14px] font-bold text-forest">All {total} areas</Link></li>
           </ul>
         </div>
-        <div className="hidden grid-cols-2 gap-x-6 gap-y-8 sm:grid md:grid-cols-3 lg:grid-cols-6">
-          {ZONES.map((z) => {
-            const [first, rest] = [z.areas.slice(0, 2), z.areas.slice(2)];
-            return (
-              <div key={z.slug} className="flex min-w-0 flex-col gap-2">
-                <Link href={`/bengaluru#${z.slug}`} className="d-eyebrow text-gold hover:underline">{z.zone}</Link>
-                <ul className="flex flex-col gap-1.5">{first.map((a) => <AreaLine key={a.slug} name={a.name} slug={a.slug} pins={a.pins} />)}</ul>
-                {rest.length > 0 && (
-                  <details className="group">
-                    <summary className="d-caption inline-flex cursor-pointer items-center gap-1 font-semibold text-gold hover:text-gold-200">
-                      <span className="group-open:hidden">See {rest.length} more</span>
-                      <span className="hidden group-open:inline">See less</span>
-                      <Icon name="chev-d" size={14} className="chev transition-transform" />
-                    </summary>
-                    <ul className="mt-1.5 flex flex-col gap-1.5">{rest.map((a) => <AreaLine key={a.slug} name={a.name} slug={a.slug} pins={a.pins} />)}</ul>
-                  </details>
-                )}
-              </div>
-            );
-          })}
-        </div>
       </Container>
     </section>
-  );
-}
-
-function AreaLine({ name, slug, pins }: { name: string; slug: string; pins: string[] }) {
-  return (
-    <li className="text-[13px] leading-5 [overflow-wrap:anywhere]">
-      <Link href={`/bengaluru/${slug}`} className="text-mint-200 hover:text-white">{name}</Link>
-      {pins.length > 0 && <span className="text-mint-300/70"> · {pins.join(", ")}</span>}
-    </li>
   );
 }

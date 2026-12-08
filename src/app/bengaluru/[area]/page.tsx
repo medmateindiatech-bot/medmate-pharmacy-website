@@ -37,6 +37,8 @@ export async function generateMetadata({ params }: Props) {
       description: `MedMate is launching in ${a.name}${a.pins.length ? ` (${a.pins.slice(0, 2).join(", ")})` : ""}: medicines from licensed pharmacies near you, prices compared, delivery tracked. Join the waitlist.`,
       path: `/bengaluru/${a.slug}`,
     }),
+    // Near-identical template pages: kept for visitors, out of Google's index so they don't drag down the core pages (7 Dec 2026).
+    robots: { index: false, follow: true },
     keywords: [`medicine delivery ${a.name}`, `pharmacy near me ${a.name}`, `chemist in ${a.name}`, `medical shop ${a.name} Bangalore`, ...a.pins.map((p) => `pharmacy ${p}`)],
   };
 }

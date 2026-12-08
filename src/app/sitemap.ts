@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { CATEGORIES, PRODUCTS, details, isThin, productHref } from "@/lib/catalogue";
-import { AREAS } from "@/lib/areas";
 import { POSTS } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
@@ -29,7 +28,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/clinic-software", 0.8, "monthly"),
     page("/blog", 0.8, "weekly"),
     page("/bengaluru", 0.9, "weekly"),
-    ...AREAS.map((a) => page(`/bengaluru/${a.slug}`, 0.7, "monthly")),
     page("/about", 0.6, "monthly"),
     page("/contact", 0.5, "monthly"),
     page("/privacy", 0.3, "monthly"),
