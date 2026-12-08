@@ -5,8 +5,8 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: ["Clinic software for Indian doctors: MedMate Doctor", "Clinic software for Indian doctors"],
-    description: "Clinic software built for Indian clinics: queue, vitals, e-prescriptions with safety checks, GST billing and teleconsultation, ready for ABDM. Coming soon.",
+    title: ["Clinic management software for Indian doctors", "Clinic management software for doctors", "Clinic software for Indian doctors"],
+    description: "Clinic management software for Indian doctors: OPD queue, vitals, e-prescriptions with safety checks, GST billing and teleconsult. ABDM-ready. Coming soon.",
     path: "/clinic-software",
   }),
   keywords: ["clinic management software India", "clinic software Bengaluru", "doctor prescription software", "e-prescription software", "ABDM clinic software", "polyclinic software", "OPD management software", "MedMate Doctor"],
@@ -70,9 +70,9 @@ export default function ClinicSoftware() {
             <div className="flex flex-col gap-5 sm:gap-6">
               <div className="flex flex-wrap items-center gap-3">
                 <Soon dark />
-                <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />MedMate Doctor · clinic software</p>
+                <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />MedMate Doctor · Clinic management software</p>
               </div>
-              <h1 className="d-hero">Run your whole clinic from <span className="text-gold">one screen.</span></h1>
+              <h1 className="d-hero">Clinic management software: <span className="text-gold">your whole clinic on one screen.</span></h1>
               <p className="d-lead max-w-[580px] text-mint-200">Check-in, vitals, consult, e-prescription, bill and follow-up, joined up. Built around how Indian clinics really work, and ready for ABDM. <strong className="font-semibold text-white">Launching soon, starting in Bengaluru.</strong> Join early access and your clinic is set up first.</p>
               <div className="flex flex-wrap gap-3">
                 <a href="#early-access" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Get early access<Icon name="chev-r" size={18} /></a>
@@ -249,6 +249,7 @@ export default function ClinicSoftware() {
         description: "Clinic software for India, coming soon: check-in and queue, vitals, a Doctor Console with prescription safety checks, signed FHIR e-prescriptions, GST billing, appointments, teleconsultation and reports, ready for ABDM.",
         url: `${SITE_URL}/clinic-software`,
         publisher: { "@id": `${SITE_URL}/#org` },
+        offers: PLANS.filter((p) => p.price != null).map((p) => ({ "@type": "Offer", name: `${p.name} plan`, price: p.price, priceCurrency: "INR", description: `${p.line} Planned launch price per month, plus GST.` })),
       }} />
     </main>
   );

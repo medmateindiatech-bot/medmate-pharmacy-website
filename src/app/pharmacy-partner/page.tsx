@@ -8,8 +8,8 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: ["Pharmacy management software for medical shops", "Pharmacy billing software and online store", "Pharmacy billing software for chemists"],
-    description: "Pharmacy software for Indian chemists: GST billing, batch and expiry tracking, credit khata and your own online store. From ₹499 a month, 3 months free.",
+    title: ["Pharmacy billing and management software", "Pharmacy management software for medical shops", "Pharmacy billing software for chemists"],
+    description: "Pharmacy billing software for medical stores: GST billing, batch and expiry tracking, credit khata and your own online store. ₹499/month, 3 months free.",
     path: "/pharmacy-partner",
   }),
   keywords: ["pharmacy billing software", "pharmacy ERP", "GST billing software for pharmacy", "medical store software Bengaluru", "sell medicines online", "online store for pharmacy", "pharmacy POS", "credit khata app", "MedMate Partner console", "Namma MedMate"],
@@ -40,8 +40,8 @@ export default function PharmacyPartner() {
           <div className="[&_a]:text-mint-200 [&_a:hover]:text-white [&_span[aria-current]]:text-white"><Breadcrumbs base={SITE_URL} items={[["Home", "/"], ["For pharmacies", "/pharmacy-partner"]]} /></div>
           <div className="grid items-center gap-10 pb-10 sm:gap-12 sm:pb-16 lg:grid-cols-[1fr_1.05fr] lg:pb-24">
             <div className="flex flex-col gap-5 sm:gap-6">
-              <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />Every sale becomes a relationship</p>
-              <h1 className="d-hero">Take your counter <span className="text-gold">online, with local delivery.</span></h1>
+              <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />MedMate Partner console · Pharmacy billing software</p>
+              <h1 className="d-hero">Pharmacy software that takes your counter <span className="text-gold">online, with local delivery.</span></h1>
               <p className="d-lead max-w-[580px] text-mint-200">The MedMate Partner console is Bengaluru’s quick-commerce network for medicines, built only for local chemists. Your shop on the MedMate app, delivery in minutes through our rider network, and doctor consultations with “Our Doctor, Your Medicine”, all run from one ERP and POS. <strong className="font-semibold text-white">Launching soon: join now as a premier partner.</strong></p>
               <div className="flex flex-wrap gap-3">
                 <a href="#register" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Book a free demo<Icon name="chev-r" size={18} /></a>
