@@ -166,7 +166,7 @@ export default async function MedicinePage({ params }: Props) {
 
               <section className="not-prose mt-10 flex items-start gap-3 rounded-2xl bg-surface-2 p-4 text-[14px] leading-5 text-muted">
                 <Icon name="info" size={18} className="mt-px shrink-0" />
-                <p>This information is for reference only and does not replace advice from your doctor or pharmacist. Do not start, stop or change a medicine without medical advice. Details come from the product’s listing and may differ from the pack you receive; always read the label.</p>
+                <p>This information is for reference only and does not replace advice from your doctor or pharmacist. Do not start, stop or change a medicine without medical advice. Details come from the product’s listing and may differ from the pack you receive; always read the label. <Link href="/editorial-policy" className="font-semibold text-green-700 underline underline-offset-2">How we check our medicine information</Link>.</p>
               </section>
               <section aria-labelledby="sources" className="not-prose mt-4 text-[14px] leading-6 text-ink-2">
                 <h2 id="sources" className="d-caption font-semibold text-ink">Check with official sources</h2>

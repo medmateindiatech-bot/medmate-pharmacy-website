@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/bengaluru", 0.9, "weekly"),
     page("/about", 0.6, "monthly"),
     page("/contact", 0.5, "monthly"),
+    page("/editorial-policy", 0.4, "monthly"),
     page("/privacy", 0.3, "monthly"),
     page("/terms", 0.3, "monthly"),
     ...CATEGORIES.map((c) => page(`/medicines/${c.slug}`, 0.8)),

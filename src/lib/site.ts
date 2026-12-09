@@ -70,6 +70,7 @@ export const mailHref = (url: string) =>
 export const LEGAL_LINKS = [
   ["Privacy notice", "/privacy"],
   ["Terms of use", "/terms"],
+  ["Editorial policy", "/editorial-policy"],
   ["Contact and grievances", "/contact"],
 ] as const;
 

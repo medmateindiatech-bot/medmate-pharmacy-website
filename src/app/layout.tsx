@@ -82,7 +82,7 @@ try{var c=JSON.parse(sessionStorage.getItem(K)||'null');if(c&&/\\/thanks\\/?$/.t
             logo: `${SITE_URL}/logo.png`,
             address: { "@type": "PostalAddress", streetAddress: "2nd Floor, 190/108/2, Lakedew Residency, Haralur Main Road, HSR Layout", addressLocality: "Bengaluru", addressRegion: "Karnataka", postalCode: "560102", addressCountry: "IN" },
             ...(SUPPORT.phone || SUPPORT.email ? { contactPoint: { "@type": "ContactPoint", contactType: "customer support", areaServed: "IN", availableLanguage: ["English", "Hindi", "Kannada"], ...(SUPPORT.phone ? { telephone: SUPPORT.phone } : {}), ...(SUPPORT.email ? { email: SUPPORT.email } : {}) } } : {}),
-            ...(CIN ? { identifier: { "@type": "PropertyValue", propertyID: "CIN", value: CIN } } : {}),
+            identifier: [...(CIN ? [{ "@type": "PropertyValue", propertyID: "CIN", value: CIN }] : []), { "@type": "PropertyValue", propertyID: "GSTIN", value: GSTIN }],
             taxID: GSTIN,
             areaServed: { "@type": "City", name: "Bengaluru" },
             slogan: "Care, delivered in minutes",

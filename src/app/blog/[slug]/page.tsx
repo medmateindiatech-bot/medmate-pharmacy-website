@@ -28,8 +28,8 @@ const longDate = (d: string, locale = "en-IN") => new Date(d).toLocaleDateString
 
 /** Page labels for non-English posts (the site chrome around them stays English). */
 const LABELS = {
-  en: { by: "By the MedMate team", updated: "Updated", min: "min read", quick: "Quick answer", toc: "In this article", sources: "Sources and further reading", faq: "Questions", soonTitle: "MedMate is launching soon in Bengaluru", soonText: "Medicines from licensed pharmacies near you, with prices compared and delivery tracked. Join the waitlist to be first.", join: "Join the waitlist", locale: "en-IN" },
-  hi: { by: "MedMate टीम", updated: "अपडेट", min: "मिनट में पढ़ें", quick: "संक्षेप में जवाब", toc: "इस लेख में", sources: "स्रोत", faq: "सवाल-जवाब", soonTitle: "MedMate जल्द ही बेंगलुरु में शुरू हो रहा है", soonText: "आपके पास की लाइसेंस वाली फ़ार्मेसी से दवाई, कीमतों की तुलना और डिलीवरी ट्रैकिंग के साथ। सबसे पहले जानने के लिए waitlist से जुड़ें।", join: "Waitlist से जुड़ें", locale: "hi-IN" },
+  en: { by: "By the MedMate team", updated: "Updated", min: "min read", quick: "Quick answer", toc: "In this article", sources: "Sources and further reading", policy: "How we write and check our guides", faq: "Questions", soonTitle: "MedMate is launching soon in Bengaluru", soonText: "Medicines from licensed pharmacies near you, with prices compared and delivery tracked. Join the waitlist to be first.", join: "Join the waitlist", locale: "en-IN" },
+  hi: { by: "MedMate टीम", updated: "अपडेट", min: "मिनट में पढ़ें", quick: "संक्षेप में जवाब", toc: "इस लेख में", sources: "स्रोत", policy: "हम गाइड कैसे लिखते और जांचते हैं", faq: "सवाल-जवाब", soonTitle: "MedMate जल्द ही बेंगलुरु में शुरू हो रहा है", soonText: "आपके पास की लाइसेंस वाली फ़ार्मेसी से दवाई, कीमतों की तुलना और डिलीवरी ट्रैकिंग के साथ। सबसे पहले जानने के लिए waitlist से जुड़ें।", join: "Waitlist से जुड़ें", locale: "hi-IN" },
 };
 
 export default async function PostPage({ params }: Props) {
@@ -92,6 +92,8 @@ export default async function PostPage({ params }: Props) {
               </ul>
             </section>
           )}
+
+          <p className="d-caption text-muted"><Link href="/editorial-policy" className="font-semibold text-green-700 underline underline-offset-2">{L.policy}</Link></p>
 
           {post.faq && (
             <section aria-labelledby="faq" className="flex flex-col gap-4 pt-4">

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd } from "@/components/ui";
 import { BELIEFS, FACTS, FOUNDER, JOURNEY, REGISTERED_OFFICE, STORY, STORY_QUOTE, TEAM, VALUES } from "@/lib/about";
-import { COMPANY, SITE_URL, SOCIAL_PROFILES, pageMeta } from "@/lib/site";
+import { CIN, COMPANY, GSTIN, SITE_URL, SOCIAL_PROFILES, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: ["About MedMate Pharmacy: founder Roni Paul, story and team", "About MedMate Pharmacy: story, founder and team", "About MedMate: founder Roni Paul, story and team"],
@@ -165,7 +165,7 @@ export default function About() {
             <h2 id="company-h" className="d-h2">Company <span className="text-green">information</span></h2>
           </div>
           <dl className="divide-y divide-line rounded-2xl border border-line bg-surface">
-            {[["Entity", COMPANY], ["Founded", "2026, Bengaluru"], ["Registered office", REGISTERED_OFFICE]].map(([k, v]) => (
+            {[["Entity", COMPANY], ["Founded", "2026, Bengaluru"], ["Registered office", REGISTERED_OFFICE], ["CIN", CIN], ["GSTIN", GSTIN], ["Drug licences", "Held by each partner pharmacy that fills orders; MedMate checks every licence before a pharmacy is listed."], ["Health content", "Written from official sources and checked as set out in our editorial policy."]].map(([k, v]) => (
               <div key={k} className="grid gap-1 px-5 py-4 sm:grid-cols-[180px_1fr] sm:gap-4"><dt className="text-muted">{k}</dt><dd className="text-ink">{v}</dd></div>
             ))}
           </dl>

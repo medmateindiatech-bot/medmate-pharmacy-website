@@ -1,5 +1,5 @@
 import { Breadcrumbs, Container, Heading, Icon } from "@/components/ui";
-import { CIN, COMPANY, GRIEVANCE_OFFICER, REGISTERED_OFFICE, SITE_URL, SUPPORT, pageMeta } from "@/lib/site";
+import { CIN, COMPANY, GRIEVANCE_OFFICER, GSTIN, REGISTERED_OFFICE, SITE_URL, SUPPORT, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Contact MedMate and raise a complaint",
@@ -15,6 +15,8 @@ export default function Contact() {
     ["Legal name", COMPANY],
     ["Registered office", REGISTERED_OFFICE],
     ...(CIN ? [["CIN", CIN] as [string, string]] : []),
+    ["GSTIN", GSTIN],
+    ["Drug licences", "Held by each partner pharmacy that fills orders"],
     ...(SUPPORT.email ? [["Customer support email", SUPPORT.email] as [string, string]] : []),
     ...(SUPPORT.phone ? [["Customer support phone", SUPPORT.phone] as [string, string]] : []),
   ];
