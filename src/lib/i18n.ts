@@ -5,7 +5,7 @@ export const LANGS: [Lang, string][] = [["en", "English"], ["kn", "ಕನ್ನ�
 
 const en = {
   "hero.badge": "Launching soon in Bengaluru",
-  "hero.title": "Medicines from pharmacies near you,",
+  "hero.title": "MedMate Pharmacy: medicines from pharmacies near you,",
   "hero.accent": "coming soon to Bengaluru.",
   "hero.lead": "Compare prices, upload a prescription, track your rider to the door.",
   "pin.label": "Check your pincode",

@@ -33,9 +33,9 @@ export default async function Home() {
           <div className="flex min-w-0 flex-col gap-4 sm:gap-6 lg:gap-4">
             <div className="sm:hidden"><LangToggle dark /></div>
             <p className="d-caption hidden w-fit items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 font-semibold text-mint-200 ring-1 ring-white/15 sm:inline-flex">
-              <Icon name="pin" size={14} className="text-gold" />MedMate Pharmacy · Launching soon in Bengaluru · Licensed neighbourhood pharmacies
+              <Icon name="pin" size={14} className="text-gold" />Launching soon in Bengaluru · Licensed neighbourhood pharmacies
             </p>
-            <h1 className="d-hero"><span className="sm:hidden"><T k="hero.title" /> <span className="text-gold"><T k="hero.accent" /></span></span><span className="hidden sm:inline">Medicine delivery from pharmacies near you, <span className="text-gold">coming soon to Bengaluru.</span></span></h1>
+            <h1 className="d-hero"><span className="sm:hidden"><T k="hero.title" /> <span className="text-gold"><T k="hero.accent" /></span></span><span className="hidden sm:inline">MedMate Pharmacy: medicine delivery from pharmacies near you, <span className="text-gold">coming soon to Bengaluru.</span></span></h1>
             <p className="d-lead max-w-[560px] text-mint-200"><span className="sm:hidden"><T k="hero.lead" /></span><span className="hidden sm:inline">Compare prices across nearby chemists, upload a prescription or talk to a doctor, and track your rider to your door.</span></p>
             <PremiumHero className="max-w-[560px] max-sm:!hidden" />
             <div className="sm:hidden"><HeroCheck /></div>

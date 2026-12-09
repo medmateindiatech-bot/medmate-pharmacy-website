@@ -26,7 +26,7 @@ export const FEATURES: [string, string, string][] = [
 ];
 
 export const FAQS: [string, string][] = [
-  ["What is MedMate?", "MedMate is a medicine delivery app being built in Bengaluru and launching soon. Licensed neighbourhood pharmacies will list their stock, you will order in the app, and a rider will bring your medicines from a pharmacy near you. MedMate does not hold stock itself; medicines are sold and dispensed by licensed pharmacies."],
+  ["What is MedMate Pharmacy?", "MedMate Pharmacy, or MedMate for short, is a medicine delivery app being built in Bengaluru and launching soon. Licensed neighbourhood pharmacies will list their stock, you will order in the app, and a rider will bring your medicines from a pharmacy near you. MedMate does not hold stock itself; medicines are sold and dispensed by licensed pharmacies."],
   ["When will MedMate launch, and how fast will delivery be?", "MedMate is launching soon in Bengaluru. It is designed to deliver from pharmacies within a few kilometres of you, and the app will show each pharmacy’s delivery time and charge before you pay. Join the waitlist to hear when we go live in your area."],
   ["Will I be able to order prescription medicines?", "Yes. Prescription medicines will be dispensed only by a licensed pharmacy against a valid prescription, checked by a registered pharmacist. You can upload your prescription, or book a consultation with a registered doctor, who decides independently whether a prescription is right for you."],
   ["How does the doctor consultation work?", "You book an audio or video call with a registered doctor in the app. The doctor makes an independent medical decision and may not prescribe. If a prescription medicine cannot be dispensed, you will not be charged for it."],
