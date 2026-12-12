@@ -3,8 +3,8 @@ import { PlanSelect } from "@/components/plan-select";
 import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd } from "@/components/ui";
 import { POSTS } from "@/lib/blog";
 import { ZONES } from "@/lib/areas";
-import { COMPARE, COMPARE_COLS, DEVICES, ECOSYSTEM, FAQS, HERO_CHECKS, PILLARS, PLANS, STEPS, TOOLKIT, type Cell } from "@/lib/partner";
-import { SITE_URL, pageMeta } from "@/lib/site";
+import { COMPARE, COMPARE_COLS, DEVICES, ECOSYSTEM, FAQS, HERO_LIVE, HERO_SOON, PILLARS, PLANS, STEPS, TOOLKIT, type Cell } from "@/lib/partner";
+import { CIN, COMPANY, GSTIN, SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
@@ -41,15 +41,17 @@ export default function PharmacyPartner() {
           <div className="grid items-center gap-10 pb-10 sm:gap-12 sm:pb-16 lg:grid-cols-[1fr_1.05fr] lg:pb-24">
             <div className="flex flex-col gap-5 sm:gap-6">
               <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />MedMate Partner console · Pharmacy billing software</p>
-              <h1 className="d-hero">Pharmacy software that takes your counter <span className="text-gold">online, with local delivery.</span></h1>
-              <p className="d-lead max-w-[580px] text-mint-200">The MedMate Partner console is Bengaluru’s quick-commerce network for medicines, built only for local chemists. Your shop on the MedMate app, delivery in minutes through our rider network, and doctor consultations with “Our Doctor, Your Medicine”, all run from one ERP and POS. <strong className="font-semibold text-white">Launching soon: join now as a premier partner.</strong></p>
+              <h1 className="d-hero">Pharmacy billing software for your counter, <span className="text-gold">with your online store next.</span></h1>
+              <p className="d-lead max-w-[580px] text-mint-200">The MedMate Partner console runs a neighbourhood chemist’s whole counter: GST billing, stock and expiry, purchases, prescriptions, customers and credit khata, on the laptop, tablet or phone you already have. Your own online store, local delivery and doctor consultations are coming soon in Bengaluru.</p>
+              <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-white"><span className="text-[28px] font-extrabold leading-none tracking-[-0.02em] text-gold">₹499</span><span className="font-semibold">a month after 3 free months.</span><span className="text-mint-200">No setup fee, no lock-in.</span><a href="#pricing" className="font-semibold text-gold underline underline-offset-4 hover:text-white">See all 4 plans</a></p>
               <div className="flex flex-wrap gap-3">
                 <a href="#register" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Book a free demo<Icon name="chev-r" size={18} /></a>
                 <a href="#console" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">See the console</a>
               </div>
-              <ul className="grid max-w-[520px] grid-cols-2 gap-2">
-                {HERO_CHECKS.map((t) => <li key={t} className="d-caption flex items-center gap-2 rounded-full bg-white/5 px-3 py-2 font-semibold text-mint-200 ring-1 ring-white/15"><Icon name="check" size={14} className="text-gold" />{t}</li>)}
-              </ul>
+              <div className="grid max-w-[560px] gap-3 rounded-2xl bg-white/5 p-4 ring-1 ring-white/15 sm:grid-cols-2">
+                <div className="flex flex-col gap-2"><p className="d-tag w-fit rounded-md bg-mint-100 px-2 py-0.5 text-green-700">Live today</p><ul className="flex flex-col gap-1.5">{HERO_LIVE.map((t) => <li key={t} className="d-caption flex items-center gap-2 font-semibold text-white"><Icon name="check" size={14} className="text-gold" />{t}</li>)}</ul></div>
+                <div className="flex flex-col gap-2"><p className="d-tag w-fit rounded-md bg-gold px-2 py-0.5 text-forest">Coming soon</p><ul className="flex flex-col gap-1.5">{HERO_SOON.map((t) => <li key={t} className="d-caption flex items-center gap-2 font-semibold text-mint-200"><Icon name="clock" size={14} className="text-mint-200" />{t}</li>)}</ul></div>
+              </div>
             </div>
             {/* Pharmacy photo with the console on top: the shop and the software together */}
             <div className="relative mx-auto w-full max-w-[640px] pb-[22%]">
@@ -160,11 +162,11 @@ export default function PharmacyPartner() {
 
         {/* Comparison */}
         <section id="different" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="The dark-store battle" title="Beat the dark stores at their own" accent="game" lead="Corporate e-pharmacies and 10-minute dark stores are pulling customers off your counter. MedMate gives your shop the same speed and storefront, hyperlocal, so your customers, your prices and your name on the store stay yours." />
+          <Heading center eyebrow="Compare" title="How MedMate compares with other ways to run a" accent="pharmacy" lead="A paper register, ordinary billing software, and large online pharmacies or 10-minute delivery apps each do part of the job. Here is what each one gives a neighbourhood chemist, with what is live today and what is coming soon marked plainly." />
           <p className="d-caption -mb-6 flex items-center justify-center gap-1.5 text-muted sm:hidden"><Icon name="chev-l" size={14} />Swipe to compare<Icon name="chev-r" size={14} /></p>
           <div className="no-scrollbar relative -mx-4 overflow-x-auto px-4">
             <table className="w-full min-w-[640px] border-separate border-spacing-0 overflow-hidden rounded-2xl border border-line text-left">
-              <caption className="sr-only">How MedMate compares with a paper register, generic pharmacy software and e-pharmacies</caption>
+              <caption className="sr-only">How MedMate compares with a paper register, ordinary billing software and online pharmacies or delivery apps</caption>
               <thead>
                 <tr>
                   <th scope="col" className="sticky left-0 z-10 bg-surface-2 p-3 text-[14px] font-semibold text-muted sm:p-4">Feature</th>
@@ -181,7 +183,29 @@ export default function PharmacyPartner() {
               </tbody>
             </table>
           </div>
-          <p className="d-caption text-center text-muted">Your online store and delivery are launching soon in Bengaluru. Set up the console now and go live the day they open.</p>
+          <p className="d-caption text-center text-muted">Your online store and delivery are launching soon in Bengaluru. Set up the console now and go live the day they open. Read the full guide: <Link href="/blog/pharmacy-software-vs-online-pharmacy-vs-delivery-apps" className="font-semibold text-green underline underline-offset-2">local pharmacy, online pharmacy or delivery app?</Link></p>
+        </section>
+
+        {/* Who is behind MedMate: only facts we can show */}
+        <section aria-labelledby="who-h" className="grid gap-6 rounded-3xl bg-surface-2 p-5 ring-1 ring-line sm:p-8 lg:grid-cols-[1fr_1.4fr] lg:gap-10">
+          <div className="flex flex-col gap-3">
+            <p className="d-eyebrow text-green-700">Who is behind MedMate</p>
+            <h2 id="who-h" className="d-h2">A registered Bengaluru company, <span className="text-green">not a reseller</span></h2>
+            <p className="text-ink-2">We build and support the console ourselves, from our office in HSR Layout. You deal with the same team before and after you sign up, and you can check every detail below.</p>
+            <div className="flex flex-wrap gap-3 pt-1"><Link href="/about" className="font-semibold text-green underline underline-offset-4">About MedMate</Link><Link href="/contact" className="font-semibold text-green underline underline-offset-4">Contact and grievances</Link></div>
+          </div>
+          <dl className="grid gap-3 sm:grid-cols-2">
+            {([
+              ["Company", COMPANY],
+              ["CIN", CIN],
+              ["GSTIN", GSTIN],
+              ["Founder", "Roni Paul"],
+              ["Your data", "Encrypted daily backups, and you can export everything any time"],
+              ["Drug licences", "Your shop keeps its own licence; MedMate never holds stock"],
+            ] as [string, string][]).map(([k, v]) => (
+              <div key={k} className="flex flex-col gap-1 rounded-2xl bg-surface p-4 ring-1 ring-line"><dt className="d-caption font-semibold uppercase tracking-wide text-muted">{k}</dt><dd className="text-[15px] font-medium text-ink">{k === "Founder" ? <><a href="https://ronipaul.com" className="text-green underline underline-offset-2">Roni Paul</a>, who grew up in a family that runs a pharmacy and a drug-distribution business</> : v}</dd></div>
+            ))}
+          </dl>
         </section>
 
         {/* Pricing */}
@@ -235,7 +259,7 @@ export default function PharmacyPartner() {
           <div className="flex flex-col gap-4">
             <p className="d-eyebrow text-green-700">Book a free demo</p>
             <h2 id="register-h" className="d-h2">Own the future of pharmacy in your <span className="text-green">neighbourhood</span></h2>
-            <p className="text-ink-2">Run your whole shop on one console today, and be first live when quick-commerce delivery opens. Tell us about your shop and we will set up a 20-minute demo on WhatsApp or at your counter.</p>
+            <p className="text-ink-2">Run your whole shop on one console today, and be first live when local delivery opens. Tell us about your shop and we will set up a 20-minute demo on WhatsApp or at your counter.</p>
             <ul className="flex flex-col gap-2 text-ink-2">
               {["Free to start: first 3 months free", "Live in about 7 days, data migrated for you", "No setup fee, no lock-in"].map((t) => <li key={t} className="flex items-center gap-2"><Icon name="check" size={16} className="text-green" />{t}</li>)}
             </ul>

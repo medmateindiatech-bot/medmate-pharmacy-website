@@ -81,6 +81,57 @@ const BASE_POSTS: Post[] = [
     cta: "partner",
   },
   {
+    slug: "pharmacy-software-vs-online-pharmacy-vs-delivery-apps",
+    title: "Local pharmacy, online pharmacy or 10-minute delivery app: how they compare for a chemist",
+    seoTitle: "Local pharmacy vs online pharmacy vs delivery apps",
+    description: "A plain comparison for neighbourhood chemists: paper registers, ordinary billing software, large online pharmacies, 10-minute delivery apps and a hyperlocal network like MedMate. Who keeps the customer, the price and the stock.",
+    answer: "Large online pharmacies and 10-minute delivery apps sell medicines from their own stock, so they compete with your counter for the same customers. Billing software runs your shop but does not bring you online orders. A hyperlocal network like MedMate does both: it runs your billing and stock today and, once it opens, sends nearby online orders to your shop at your prices.",
+    topic: "pharmacies",
+    date: "2026-12-12",
+    minutes: 6,
+    keywords: ["pharmacy software comparison", "local pharmacy vs online pharmacy", "e-pharmacy vs local chemist", "quick commerce medicines", "pharmacy billing software India", "sell medicines online pharmacy"],
+    body: [
+      { p: ["Most chemists today are asked the same question by customers, distributors and their own children: should the shop go online, and how? There are five common ways to run a pharmacy counter in India now. Each one answers a different part of that question."] },
+      { h: "1. Paper register and a calculator", ul: [
+        "**What it does well:** costs nothing, and every customer is yours.",
+        "**Where it falls short:** no batch or expiry tracking, GST returns take hours, and stock runs out without warning. It brings no online orders.",
+      ] },
+      { h: "2. Ordinary pharmacy billing software", ul: [
+        "**What it does well:** fast GST bills, stock and batch records, and reports for your CA. Prices in India range from a few hundred rupees a month to one-time licences of several thousand.",
+        "**Where it falls short:** it runs the shop you already have. It does not put your shop in front of new customers online, and many tools still run on one desktop only.",
+      ] },
+      { h: "3. Large online pharmacies", ul: [
+        "**What they do well:** wide range, home delivery across many cities, and steady discounts.",
+        "**Where they fall short for you:** they hold their own stock in warehouses, set their own prices and keep the customer relationship. They compete with your counter rather than send you orders.",
+      ] },
+      { h: "4. 10-minute delivery apps", ul: [
+        "**What they do well:** very fast delivery from stores close to the customer.",
+        "**Where they fall short for you:** prescription medicines need a licensed pharmacy and a pharmacist's check, so these apps either run their own licensed stores or tie up with a few chemists on their terms. The customer still belongs to the app.",
+      ] },
+      { h: "5. A hyperlocal network like MedMate", ul: [
+        "**Live today:** the [MedMate Partner console](/pharmacy-partner) runs GST billing, stock with batch and expiry alerts, purchases, prescriptions, customers and credit khata on the laptop, tablet or phone you already have.",
+        "**Coming soon in Bengaluru:** your own store on the MedMate app, local delivery by MedMate riders or your own staff, and doctor consultations whose prescriptions can be filled at your counter.",
+        "**What stays yours:** your drug licence, your stock, your prices (always within MRP) and your customers. MedMate holds no stock of its own.",
+      ] },
+      { h: "Side by side", ul: [
+        "**Who holds the stock:** you (register, software, MedMate); the app or online pharmacy (the other two).",
+        "**Who sets the price:** you (register, software, MedMate); the platform (the other two).",
+        "**Who keeps the customer:** you (register, software, MedMate); the platform (the other two).",
+        "**Brings you online orders:** online pharmacies and delivery apps do, but for themselves; MedMate will, for your shop, once it opens in your area.",
+        "**Runs your billing and stock:** billing software and MedMate.",
+      ] },
+      { h: "Which one fits your shop", p: [
+        "If you only want faster bills, any good billing software will do. If you also want customers near you to find and order from your shop online, without handing them to a platform, pick a tool that does both. The MedMate Partner console starts at ₹499 a month after 3 free months, with no setup fee and no lock-in. See [plans and features](/pharmacy-partner#pricing) or read [how a pharmacy can sell medicines online](/blog/sell-medicines-online-pharmacy-india).",
+      ] },
+    ],
+    faq: [
+      ["Do online pharmacies and delivery apps send orders to local chemists?", "Some tie up with a few chemists, but most sell from their own stock, at their own prices, to customers who belong to the app. A hyperlocal network sends each order to a licensed pharmacy near the customer."],
+      ["Is MedMate a billing software or an online pharmacy?", "Both parts, for your shop. The Partner console is billing and stock software you can use today. Your shop's online store and local delivery on the MedMate app are coming soon in Bengaluru. MedMate does not hold stock or sell medicines itself."],
+      ["How much does the MedMate Partner console cost?", "Plans run from ₹499 to ₹1,799 a month, each free for the first 3 months, with no setup fee and no lock-in."],
+    ],
+    cta: "partner",
+  },
+  {
     slug: "documents-to-list-pharmacy-online",
     title: "Documents you need to list your pharmacy online: a checklist",
     seoTitle: "Documents to list your pharmacy online",

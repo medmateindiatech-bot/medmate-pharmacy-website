@@ -2,14 +2,15 @@
 // (namma-medmate.netlify.app/namma, reviewed 2026-10-04). Unverified figures from that page
 // (partner counts, testimonials, projected uplift, pin-code counts, third-party logos) are left out on purpose.
 
-export const HERO_CHECKS = ["You set your own prices", "Your brand, your customers", "First 3 months free", "Delivery launching soon"];
+export const HERO_LIVE = ["GST billing and POS", "Stock, batch and expiry alerts", "Customers, refills and khata", "Reports to share with your CA"];
+export const HERO_SOON = ["Your own online store", "Local delivery", "Doctor consultations in the app"];
 
 export const DEVICES: [string, string][] = [["briefcase", "Desktop ERP"], ["card", "Tablet counter"], ["phone", "Phone on the move"], ["refill", "Realtime sync"]];
 
 /** [icon, title, text, status] — status "soon" shows a Coming soon tag. */
 export const PILLARS: [string, string, string, "soon" | "live"][] = [
   ["store", "Your digital storefront", "Your exact shop on the MedMate app: your name, your pricing, your brand. Nearby patients discover you and order online, and every customer stays yours.", "soon"],
-  ["scooter", "Fast local delivery", "Ultra-fast local delivery through the shared MedMate rider network, or your own staff, with live tracking and OTP handover. Beat the dark stores without building a fleet.", "soon"],
+  ["scooter", "Fast local delivery", "Local delivery through the shared MedMate rider network, or your own staff, with live tracking and OTP handover. No need to build your own delivery team.", "soon"],
   ["steth", "“Our Doctor, Your Medicine”", "Built-in teleconsultations for customers who need one: a registered doctor consults in the app and decides independently, and any prescription can be filled at your counter.", "soon"],
   ["card", "Unified ERP & POS", "Ring up walk-ins and online orders on one screen: fast GST billing, FEFO live inventory, batch and expiry alerts, purchases and one-tap distributor reorders.", "live"],
   ["user", "CRM, loyalty & khata", "Every sale becomes a relationship: patients and prescriptions on file, refill reminders, WhatsApp marketing, and credit khata for hospitals, wards and regulars.", "live"],
@@ -37,7 +38,7 @@ export const STEPS: [string, string, string][] = [
 
 /** Comparison: 1 = yes, 0 = no, 0.5 = partly, "soon" = coming soon. Columns: paper register, generic software, e-pharmacy / dark store, MedMate. */
 export type Cell = 1 | 0 | 0.5 | "soon";
-export const COMPARE_COLS = ["Paper register", "Generic pharmacy software", "E-pharmacy or dark store", "MedMate"];
+export const COMPARE_COLS = ["Paper register", "Generic pharmacy software", "Online pharmacy or delivery app", "MedMate"];
 export const COMPARE: [string, Cell, Cell, Cell, Cell][] = [
   ["Fast GST billing & POS", 0, 1, 0, 1],
   ["Live inventory with expiry and restock alerts", 0, 0.5, 0, 1],
@@ -72,6 +73,6 @@ export const FAQS: [string, string][] = [
   ["Can I keep my current suppliers?", "Yes. The console manages purchases, batches and reorders with your existing distributors, with one-tap reorder when stock runs low."],
   ["Can a neighbourhood pharmacy sell medicines online without building its own app?", "Yes. The MedMate Partner console gives your shop an online store under its own name, launching soon in Bengaluru, so you do not need to build or market an app. You keep your drug licence and your customers, your pharmacist checks every prescription before an order is packed, and orders arrive at your counter at your prices."],
   ["How does the online store work?", "Your online store is part of every plan and is launching soon in Bengaluru. Set up the console now and your shop goes live online the day it opens. Orders come straight to your counter at your prices, and every customer stays yours. We walk you through how online orders work in your free demo."],
-  ["How does delivery work?", "Delivery is coming soon. When it launches you can assign your own staff or use the shared MedMate rider network, with live tracking and OTP handover on every order, typically to the door in about 30 minutes."],
+  ["How does delivery work?", "Delivery is coming soon. When it launches you can assign your own staff or use the shared MedMate rider network, with live tracking and OTP handover on every order."],
   ["Which areas do you cover?", "We are onboarding chemists across Bengaluru: south, east, north, west, central and greater Bengaluru, and expanding across Karnataka. Book a demo and we will tell you your area’s status."],
 ];
