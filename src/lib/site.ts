@@ -80,6 +80,10 @@ export const ld = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c
 /** Page metadata with its own canonical URL and social cards (every page must set its canonical). */
 /** Social share image (public/og.png, built by scripts/make-images.py). */
 export const OG_IMAGE = { url: "/og.png", width: 1200, height: 630, alt: "MedMate: medicines from pharmacies near you, launching soon in Bengaluru" };
+/** Homepage share + search thumbnail: real catalogue products (medicines and first aid), founder ask 2026-12-13. */
+export const HOME_IMAGE = { url: "/home/medicines-first-aid-og.jpg", width: 1200, height: 630, alt: "Medicines and first-aid products available on MedMate" };
+/** Same picture in the three ratios Google asks for in structured data. */
+export const HOME_IMAGES = ["/home/medicines-first-aid-16x9.jpg", "/home/medicines-first-aid-4x3.jpg", "/home/medicines-first-aid-1x1.jpg"];
 
 /** Google shows about 60 characters of a title and 155 of a description; longer ones get cut off mid-word. */
 export const TITLE_MAX = 60;

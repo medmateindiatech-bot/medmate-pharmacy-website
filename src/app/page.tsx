@@ -6,14 +6,20 @@ import { AREAS } from "@/lib/areas";
 import { POSTS, TOPICS } from "@/lib/blog";
 import { FAQS, FEATURES, PARTNER, STEPS, TRUST } from "@/lib/content";
 import { qrSvg } from "@/lib/qr";
-import { APP_URL, DEFAULT_DESCRIPTION, DEFAULT_TITLE, IOS_URL, LAUNCHED, PLAY_URL, SITE_URL, downloadUrl, pageMeta } from "@/lib/site";
+import { APP_URL, DEFAULT_DESCRIPTION, DEFAULT_TITLE, HOME_IMAGE, HOME_IMAGES, IOS_URL, LAUNCHED, PLAY_URL, SITE_URL, downloadUrl, pageMeta } from "@/lib/site";
 import { WaitlistForm } from "@/components/waitlist";
 import { HeroCheck } from "@/components/hero-check";
 import { PremiumHero } from "@/components/premium-note";
 import { LangToggle, T } from "@/components/lang";
 import { FOUNDER } from "@/lib/about";
 
-export const metadata = { ...pageMeta({ title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION, path: "/" }), title: { absolute: DEFAULT_TITLE } };
+const homeMeta = pageMeta({ title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION, path: "/" });
+export const metadata = {
+  ...homeMeta,
+  title: { absolute: DEFAULT_TITLE },
+  openGraph: { ...homeMeta.openGraph, images: [HOME_IMAGE] },
+  twitter: { ...homeMeta.twitter, images: [HOME_IMAGE.url] },
+};
 
 /** Hero quick links: fully listed products, with short labels. */
 const QUICK = ([["ab73", "Doliprane 650"], ["ab62", "Diclofam Gel"], ["ab80", "Ozole"], ["ab78", "Acigon"], ["DR059078", "BP monitor"], ["DR106559", "Sugar test strips"]] as const)
@@ -330,6 +336,16 @@ export default async function Home() {
         </Container>
       </section>
 
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": `${SITE_URL}/#webpage`,
+        url: SITE_URL,
+        name: DEFAULT_TITLE,
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        primaryImageOfPage: { "@type": "ImageObject", url: `${SITE_URL}${HOME_IMAGE.url}`, width: HOME_IMAGE.width, height: HOME_IMAGE.height, caption: HOME_IMAGE.alt },
+        image: HOME_IMAGES.map((src) => `${SITE_URL}${src}`),
+      }} />
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "MobileApplication",
