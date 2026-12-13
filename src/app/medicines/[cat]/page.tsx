@@ -4,6 +4,10 @@ import { ProductCard } from "@/components/product";
 import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd, Qr } from "@/components/ui";
 import { CATEGORIES, categoryBySlug, productHref } from "@/lib/catalogue";
 import { postsForCategory } from "@/lib/blog";
+import guidesJson from "@/lib/category-guides.json";
+
+type Guide = { intro: string; types: [string, string][]; doctor: string[]; tips: string[]; faq: [string, string][]; sources: [string, string][] };
+const GUIDES = guidesJson as unknown as Record<string, Guide>;
 import { qrSvg } from "@/lib/qr";
 import { SITE_URL, downloadUrl, pageMeta } from "@/lib/site";
 
@@ -36,7 +40,9 @@ export default async function CategoryPage({ params }: Props) {
   if (!c) notFound();
   const qr = await qrSvg(downloadUrl(`category-${c.slug}`));
   const rx = c.products.filter((p) => p.rx).length;
+  const guide = GUIDES[c.id];
   const faqs: [string, string][] = [
+    ...(guide?.faq ?? []),
     [`Will I be able to order ${c.name.toLowerCase()} products on MedMate in Bengaluru?`, `Yes, once MedMate launches in Bengaluru. You will set your address, add what you need, and see the licensed pharmacies near you that stock it, with each one’s price, delivery charge and time. Join the waitlist to hear when we go live.`],
     rx > 0
       ? ["Do I need a prescription?", `${rx} of the ${c.products.length} products here are prescription-only and carry an Rx tag. They are dispensed only against a valid prescription from a registered doctor, checked by a pharmacist.`]
@@ -64,6 +70,40 @@ export default async function CategoryPage({ params }: Props) {
         <section aria-label={`${c.name} products`} className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
           {c.products.map((p) => <ProductCard key={p.id} p={p} />)}
         </section>
+
+        {guide && (
+          <section aria-labelledby="cat-guide" className="flex flex-col gap-6">
+            <div className="flex max-w-3xl flex-col gap-3">
+              <h2 id="cat-guide" className="d-h2">{c.name}: <span className="text-green">what to know</span></h2>
+              <p className="text-[17px] leading-7 text-ink-2">{guide.intro}</p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {guide.types.map(([t, d]) => (
+                <div key={t} className="rounded-2xl border border-line p-5">
+                  <h3 className="font-semibold text-ink">{t}</h3>
+                  <p className="mt-1 leading-6 text-ink-2">{d}</p>
+                </div>
+              ))}
+            </div>
+            <div className="grid gap-4 md:grid-cols-2">
+              <div className="rounded-2xl bg-surface-2 p-5">
+                <h3 className="font-semibold text-ink">When to see a doctor</h3>
+                <ul className="mt-2 flex list-disc flex-col gap-1.5 pl-5 leading-6 text-ink-2">{guide.doctor.map((x) => <li key={x}>{x}</li>)}</ul>
+              </div>
+              <div className="rounded-2xl bg-mint-50 p-5">
+                <h3 className="font-semibold text-ink">Using them safely</h3>
+                <ul className="mt-2 flex list-disc flex-col gap-1.5 pl-5 leading-6 text-ink-2">{guide.tips.map((x) => <li key={x}>{x}</li>)}</ul>
+              </div>
+            </div>
+            {guide.sources.length > 0 && (
+              <p className="d-caption text-muted">
+                Written in plain language by the MedMate team from public references:{" "}
+                {guide.sources.map(([label, href], i) => <span key={href}>{i > 0 && " · "}<a href={href} rel="noopener" className="text-green-700 underline underline-offset-2">{label}</a></span>)}.
+                {" "}This is general information, not medical advice.
+              </p>
+            )}
+          </section>
+        )}
 
         <section className="brand-zone flex flex-col items-start justify-between gap-5 rounded-3xl p-5 text-white sm:gap-6 sm:rounded-[28px] sm:p-8 md:flex-row md:items-center">
           <div className="flex flex-col gap-2">

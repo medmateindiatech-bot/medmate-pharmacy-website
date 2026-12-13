@@ -1,0 +1,1042 @@
+{
+ "fever": {
+  "intro": "Fever and pain medicines are the ones most homes keep on hand. They cover a high temperature, headache, body ache, toothache, period pain, and the joint and muscle pain that comes with sprains, back strain or arthritis. Most fevers come from viral infections and settle in two or three days; the medicine makes you comfortable while your body clears the infection. Pain relievers ease the symptom, so if the cause keeps coming back it is worth finding out why.",
+  "types": [
+   [
+    "Paracetamol",
+    "The usual first choice for fever and mild to moderate pain. Gentle on the stomach, but the daily limit matters: too much can damage the liver."
+   ],
+   [
+    "Anti-inflammatory painkillers (NSAIDs)",
+    "Ibuprofen, diclofenac, aceclofenac, etoricoxib and similar medicines ease pain and swelling. They are best taken with food and are not suitable for everyone with stomach, kidney or heart problems."
+   ],
+   [
+    "Gels and sprays",
+    "Diclofenac gels and sprays put the medicine on the sore muscle or joint, with less of the stomach risk that tablets carry."
+   ],
+   [
+    "Muscle relaxants and combinations",
+    "Some prescription products add a muscle relaxant or an enzyme to a painkiller. Take these only as prescribed."
+   ]
+  ],
+  "doctor": [
+   "A fever above 39°C, or any fever lasting more than three days",
+   "Fever with a stiff neck, a rash that does not fade when pressed, confusion or trouble breathing",
+   "A baby under three months with any fever",
+   "Sudden severe headache, chest pain, or pain after a fall or injury",
+   "Black stools or vomiting blood while taking painkillers"
+  ],
+  "tips": [
+   "Check every label for paracetamol so you do not double up across cold and flu products",
+   "Do not combine two anti-inflammatory painkillers",
+   "Children need doses worked out from their weight, not adult tablets cut in half",
+   "Drink plenty of fluids when you have a fever"
+  ],
+  "faq": [
+   [
+    "Should I take paracetamol or an anti-inflammatory?",
+    "Paracetamol suits most fevers and everyday aches. Anti-inflammatories help more when there is swelling, such as a sprain or joint pain, but carry more stomach, kidney and heart risks. A pharmacist can help you choose."
+   ],
+   [
+    "Can I give these medicines to my child?",
+    "Only children’s forms, at the dose for their weight and age. Some painkillers, such as aspirin and nimesulide, are not given to children."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Paracetamol for adults",
+    "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+   ],
+   [
+    "NHS: NSAIDs",
+    "https://www.nhs.uk/conditions/nsaids/"
+   ],
+   [
+    "NHS: High temperature (fever) in adults",
+    "https://www.nhs.uk/conditions/fever-in-adults/"
+   ]
+  ]
+ },
+ "cold": {
+  "intro": "Cough and cold medicines ease the symptoms of common colds, flu and allergies: a blocked or runny nose, sneezing, sore throat and cough. Colds are caused by viruses, so antibiotics do not help, and most get better on their own in about a week to ten days. The right product depends on the kind of cough: a dry, tickly cough is treated differently from a chesty cough that brings up mucus.",
+  "types": [
+   [
+    "Dry-cough syrups",
+    "Contain a cough suppressant such as dextromethorphan, often with an antihistamine. Many cause drowsiness."
+   ],
+   [
+    "Chesty-cough syrups",
+    "Contain an expectorant or mucolytic, such as ambroxol or guaifenesin, that loosens mucus so it is easier to cough up."
+   ],
+   [
+    "Antihistamines",
+    "Cetirizine, levocetirizine, fexofenadine and chlorpheniramine ease sneezing, a runny nose and itchy eyes, especially from allergies."
+   ],
+   [
+    "Decongestants and combination tablets",
+    "Phenylephrine relieves a blocked nose; many cold tablets combine it with paracetamol and an antihistamine."
+   ]
+  ],
+  "doctor": [
+   "A cough lasting more than three weeks, or coughing up blood",
+   "Breathlessness, wheezing or chest pain",
+   "A high fever that does not settle, or symptoms that get worse after a week",
+   "A child who is breathing fast, very sleepy or not feeding"
+  ],
+  "tips": [
+   "Match the syrup to the cough: dry or chesty",
+   "Check for paracetamol in combination products so you do not take it twice",
+   "Avoid alcohol and driving with syrups that cause drowsiness",
+   "Most cough and cold medicines are not for children under 6 unless a doctor advises"
+  ],
+  "faq": [
+   [
+    "Do I need an antibiotic for a cold?",
+    "No. Colds and flu are viral infections and antibiotics do not work on them. Taking them when they are not needed adds side effects and helps resistance spread."
+   ],
+   [
+    "What helps a cold apart from medicines?",
+    "Rest, plenty of fluids, warm drinks, honey for a cough in anyone over one year old, and steam or saline drops for a blocked nose."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Common cold",
+    "https://www.nhs.uk/conditions/common-cold/"
+   ],
+   [
+    "NHS: Cough",
+    "https://www.nhs.uk/conditions/cough/"
+   ],
+   [
+    "NHS: Antihistamines",
+    "https://www.nhs.uk/conditions/antihistamines/"
+   ]
+  ]
+ },
+ "stomach": {
+  "intro": "Stomach care covers medicines for acidity and heartburn, indigestion, gas and bloating, stomach cramps, nausea, constipation and loose motions. Many of these problems are short-lived and linked to food, stress or an infection, and settle with simple changes. Others, such as reflux that keeps coming back, may need regular treatment that a doctor reviews.",
+  "types": [
+   [
+    "Antacids",
+    "Neutralise acid quickly for occasional heartburn. Often combined with simethicone for gas."
+   ],
+   [
+    "Acid reducers (PPIs)",
+    "Pantoprazole, omeprazole, rabeprazole, esomeprazole and lansoprazole cut acid production and are used for reflux and ulcers, usually before breakfast."
+   ],
+   [
+    "Anti-sickness and gut-movement medicines",
+    "Domperidone helps nausea and bloating and is often combined with a PPI. It is prescribed for short courses."
+   ],
+   [
+    "Antispasmodics",
+    "Drotaverine and similar medicines relax the gut muscle to ease cramping pain."
+   ],
+   [
+    "Rehydration and probiotics",
+    "ORS replaces fluid and salts lost in loose motions; probiotics are sometimes used alongside."
+   ]
+  ],
+  "doctor": [
+   "Vomiting blood or passing black, tarry stools",
+   "Trouble swallowing, weight loss without trying, or new indigestion after 55",
+   "Severe or constant tummy pain",
+   "Loose motions with blood, high fever or signs of dehydration, especially in children and older people",
+   "Symptoms that keep returning despite treatment"
+  ],
+  "tips": [
+   "Take PPIs about an hour before breakfast and swallow them whole",
+   "Keep a gap of two hours between antacids and other medicines",
+   "Start ORS early in loose motions and keep sipping",
+   "Do not use long-term acid medicines without a doctor’s review"
+  ],
+  "faq": [
+   [
+    "How long can I take acid tablets?",
+    "Short courses are common. Taking PPIs for a year or more can lower magnesium and vitamin B12 levels, so long-term use should be reviewed by your doctor."
+   ],
+   [
+    "When should I use ORS?",
+    "As soon as loose motions or vomiting start, to replace lost water and salts. Mix it exactly as the pack says."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Indigestion",
+    "https://www.nhs.uk/conditions/indigestion/"
+   ],
+   [
+    "NHS: Heartburn and acid reflux",
+    "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+   ],
+   [
+    "NHS: Diarrhoea and vomiting",
+    "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+   ]
+  ]
+ },
+ "antibiotic": {
+  "intro": "Antibiotics treat infections caused by bacteria, such as some chest, ear, throat, urine, skin and stomach infections. This category also includes antifungal, antimalarial, deworming and TB medicines. Every product here is prescription-only. Antibiotics do not work on viruses, so they do not help colds, flu or most sore throats. Using them only when needed, at the right dose and for the full course, keeps them working for everyone.",
+  "types": [
+   [
+    "Penicillins",
+    "Amoxicillin and amoxicillin with clavulanic acid are among the most prescribed antibiotics. People with a penicillin allergy must not take them."
+   ],
+   [
+    "Cephalosporins",
+    "Cefixime, cefpodoxime, cefuroxime, cephalexin and ceftriaxone treat a range of chest, urine, ear and skin infections."
+   ],
+   [
+    "Macrolides",
+    "Azithromycin is often given as a short three to five day course."
+   ],
+   [
+    "Fluoroquinolones",
+    "Ofloxacin and levofloxacin are used for some urine, stomach and chest infections, with specific cautions for tendons and older people."
+   ],
+   [
+    "Antifungals, antimalarials and TB medicines",
+    "Itraconazole for fungal infections, artemether with lumefantrine for malaria, and combination tablets for tuberculosis."
+   ]
+  ],
+  "doctor": [
+   "A rash, swelling of the face or lips, or breathing trouble after a dose: get help immediately",
+   "Severe or bloody diarrhoea during or after a course",
+   "No improvement after two or three days of treatment",
+   "Symptoms that return after the course ends"
+  ],
+  "tips": [
+   "Finish the course even when you feel better, unless your doctor says otherwise",
+   "Do not save leftover antibiotics or share them",
+   "Tell your doctor about any past allergy to an antibiotic",
+   "Some antibiotics should not be taken with antacids, iron or calcium at the same time"
+  ],
+  "faq": [
+   [
+    "Why can’t I buy antibiotics without a prescription?",
+    "They are Schedule H medicines. A doctor needs to confirm a bacterial infection and choose the right drug and dose; misuse breeds resistant bacteria."
+   ],
+   [
+    "What is antibiotic resistance?",
+    "When bacteria change so that antibiotics no longer kill them. It grows every time antibiotics are taken when not needed or stopped too early."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Antibiotics",
+    "https://www.nhs.uk/conditions/antibiotics/"
+   ],
+   [
+    "MedlinePlus: Antibiotic resistance",
+    "https://medlineplus.gov/antibioticresistance.html"
+   ]
+  ]
+ },
+ "diabetes": {
+  "intro": "Diabetes care brings together the tablets used for type 2 diabetes along with home testing supplies such as blood glucose sensors. Type 2 diabetes is very common in India, and treatment usually starts with diet, activity and metformin, adding other medicines when needed. Keeping blood sugar in range lowers the long-term risk of damage to the eyes, kidneys, nerves, heart and feet. Most of these medicines are prescription-only and taken every day.",
+  "types": [
+   [
+    "Metformin",
+    "The usual first medicine. It lowers the sugar the liver releases and helps the body use insulin. Stomach upset is common at first."
+   ],
+   [
+    "Sulfonylureas",
+    "Glimepiride helps the pancreas release more insulin, and can cause low blood sugar if meals are skipped."
+   ],
+   [
+    "DPP-4 inhibitors (gliptins)",
+    "Sitagliptin and vildagliptin, often combined with metformin, with a low risk of hypoglycaemia."
+   ],
+   [
+    "SGLT2 inhibitors",
+    "Dapagliflozin removes extra sugar through the urine and also protects the heart and kidneys."
+   ],
+   [
+    "Other add-ons and monitoring",
+    "Voglibose and repaglinide target sugar after meals; glucometers and sensors help you track readings at home."
+   ]
+  ],
+  "doctor": [
+   "Signs of low sugar that do not improve after taking sugar: sweating, shaking, confusion",
+   "Very high readings with thirst, passing a lot of urine, vomiting or drowsiness",
+   "A foot wound, blister or colour change that is not healing",
+   "Blurred vision or chest pain"
+  ],
+  "tips": [
+   "Take your medicines at the same times each day and do not skip meals with sugar-lowering tablets",
+   "Keep glucose tablets or sugar handy",
+   "Get HbA1c, kidney function and eyes checked regularly",
+   "Never stop or change a dose without your doctor"
+  ],
+  "faq": [
+   [
+    "What should I do if my sugar goes low?",
+    "Take 15 to 20 g of fast sugar, such as glucose tablets, fruit juice or sugar in water, recheck after 15 minutes, then eat a snack."
+   ],
+   [
+    "Can I stop my diabetes medicine when my sugar is normal?",
+    "No. Normal readings usually mean the treatment is working. Talk to your doctor before making any change."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/"
+   ],
+   [
+    "NHS: Metformin",
+    "https://www.nhs.uk/medicines/metformin/"
+   ],
+   [
+    "NHS: Low blood sugar (hypoglycaemia)",
+    "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+   ]
+  ]
+ },
+ "heart": {
+  "intro": "Heart and blood pressure medicines treat high blood pressure, angina, heart failure and related conditions. High blood pressure rarely causes symptoms, which is why it is often missed, yet over years it raises the risk of heart attack, stroke and kidney disease. These are prescription medicines, usually taken every day for the long term. Many people need two medicines together, which is why combination tablets are common.",
+  "types": [
+   [
+    "ARBs",
+    "Telmisartan and valsartan relax blood vessels by blocking a hormone that tightens them."
+   ],
+   [
+    "Calcium channel blockers",
+    "Amlodipine and cilnidipine widen blood vessels. Ankle swelling is a known side effect."
+   ],
+   [
+    "Beta blockers",
+    "Metoprolol, atenolol and bisoprolol slow the heart and lower its workload. They should not be stopped suddenly."
+   ],
+   [
+    "Heart failure and hospital medicines",
+    "Sacubitril with valsartan for heart failure, and dobutamine injection given only in hospital."
+   ]
+  ],
+  "doctor": [
+   "Chest pain, pain spreading to the arm or jaw, or sudden breathlessness: call emergency services",
+   "Face drooping, arm weakness or slurred speech",
+   "Fainting, a very slow pulse or severe dizziness",
+   "Swelling of the legs with breathlessness, or sudden weight gain"
+  ],
+  "tips": [
+   "Take your medicine at the same time daily, even when you feel well",
+   "Check your blood pressure at home and keep a record for your doctor",
+   "Do not stop beta blockers suddenly",
+   "Limit salt, stay active and do not smoke"
+  ],
+  "faq": [
+   [
+    "Can I stop my BP medicine once my readings are normal?",
+    "Usually not. Normal readings mean the medicine is working; stopping often lets the pressure rise again. Discuss any change with your doctor."
+   ],
+   [
+    "Why do I need two BP medicines?",
+    "Medicines that work in different ways often control blood pressure better together, at lower doses, than one medicine at a high dose."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: High blood pressure",
+    "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/"
+   ],
+   [
+    "NHS: Amlodipine",
+    "https://www.nhs.uk/medicines/amlodipine/"
+   ]
+  ]
+ },
+ "vitamins": {
+  "intro": "Vitamins and supplements help fill gaps when your diet does not provide enough of a nutrient, or when a blood test shows a deficiency. Common examples in India are vitamin D, vitamin B12, calcium and iron. A balanced diet comes first; supplements are most useful for specific needs such as pregnancy, older age, a restricted diet or a confirmed low level. More is not better, and some vitamins are harmful in large amounts.",
+  "types": [
+   [
+    "Calcium with vitamin D",
+    "Supports bone strength, often advised after menopause, in older age and when vitamin D is low."
+   ],
+   [
+    "Multivitamins and minerals",
+    "Combine several nutrients in one tablet for general top-up."
+   ],
+   [
+    "Specific supplements",
+    "Single nutrients such as magnesium, zinc, coenzyme Q10 or colostrum, used for particular needs."
+   ],
+   [
+    "Prescription syrups",
+    "Some appetite and urinary alkaliser syrups listed here contain medicines and need a prescription."
+   ]
+  ],
+  "doctor": [
+   "Extreme tiredness, breathlessness or pale skin that could mean anaemia",
+   "Numbness or tingling in the hands and feet",
+   "Bone pain or frequent fractures",
+   "Signs of too much calcium or vitamin D: thirst, passing urine often, confusion"
+  ],
+  "tips": [
+   "Get levels tested before starting high-dose vitamin D or iron",
+   "Keep calcium two hours away from iron, thyroid medicine and some antibiotics",
+   "Do not take several products with the same vitamin at once",
+   "Tell your doctor about supplements before surgery or new prescriptions"
+  ],
+  "faq": [
+   [
+    "Do I need a supplement if I eat well?",
+    "Many people get enough from food. Vitamin D and B12 are exceptions that are often low in India, so a test can help decide."
+   ],
+   [
+    "Can I take too many vitamins?",
+    "Yes. Fat-soluble vitamins (A, D, E, K) and minerals like iron build up in the body and can cause harm in high doses."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Vitamins and minerals",
+    "https://www.nhs.uk/conditions/vitamins-and-minerals/"
+   ],
+   [
+    "NHS: Vitamin D",
+    "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+   ]
+  ]
+ },
+ "skin": {
+  "intro": "Skin care medicines treat fungal infections such as ringworm and athlete’s foot, and hair loss on the scalp. Many skin problems look alike, so it helps to know what you are treating before you start. Fungal infections need the full course of cream or powder, usually for a week or two after the skin looks clear, or they tend to come back.",
+  "types": [
+   [
+    "Antifungal creams and powders",
+    "Luliconazole and clotrimazole treat ringworm, jock itch and athlete’s foot. Powders help keep skin folds dry."
+   ],
+   [
+    "Minoxidil solutions",
+    "Applied to the scalp for pattern hair loss. Results take several months and fade if you stop."
+   ]
+  ],
+  "doctor": [
+   "A rash that spreads quickly, blisters, or comes with fever",
+   "Skin that is hot, swollen and painful",
+   "A mole that changes size, shape or colour",
+   "No improvement after two weeks of treatment"
+  ],
+  "tips": [
+   "Wash and dry the area well before applying",
+   "Continue antifungals for the time the pack advises after the skin clears",
+   "Do not use steroid creams on a fungal infection unless prescribed; they can make it worse",
+   "Do not share towels while treating a fungal infection"
+  ],
+  "faq": [
+   [
+    "Why does my ringworm keep coming back?",
+    "Stopping treatment too early, damp skin, shared towels or using steroid creams can all bring it back. Finish the full course and keep the area dry."
+   ],
+   [
+    "How long does minoxidil take to work?",
+    "Usually three to six months of daily use before regrowth shows. Some extra shedding in the first weeks is common."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Ringworm",
+    "https://www.nhs.uk/conditions/ringworm/"
+   ],
+   [
+    "MedlinePlus: Minoxidil topical",
+    "https://medlineplus.gov/druginfo/meds/a689003.html"
+   ]
+  ]
+ },
+ "devices": {
+  "intro": "Health devices let you check important numbers at home: blood pressure, blood sugar and temperature. Home readings help you and your doctor see how well a treatment is working between clinic visits. A device is only as useful as the way it is used, so it is worth learning to take a reading properly and keeping a simple record.",
+  "types": [
+   [
+    "Blood pressure monitors",
+    "Automatic upper-arm monitors are the most reliable for home use."
+   ],
+   [
+    "Glucometers and sensors",
+    "Measure blood sugar from a finger-prick or a sensor worn on the arm."
+   ],
+   [
+    "Thermometers and other aids",
+    "Digital thermometers, syringes and similar everyday supplies."
+   ]
+  ],
+  "doctor": [
+   "A blood pressure reading of 180/120 or higher with headache, chest pain or breathlessness",
+   "Blood sugar readings that are very high or very low and do not respond to the usual steps",
+   "A fever that will not come down"
+  ],
+  "tips": [
+   "Sit quietly for five minutes before checking blood pressure and use the right cuff size",
+   "Wash and dry hands before a finger-prick test",
+   "Check device accuracy against a clinic reading now and then",
+   "Keep a log or use an app to share readings with your doctor"
+  ],
+  "faq": [
+   [
+    "Are wrist BP monitors accurate?",
+    "Upper-arm monitors are generally more reliable. If you use a wrist monitor, keep your wrist at heart level."
+   ],
+   [
+    "How often should I check my blood sugar?",
+    "It depends on your treatment. Your doctor will tell you how often and at what times."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Blood pressure test",
+    "https://www.nhs.uk/tests-and-treatments/blood-pressure-test/"
+   ],
+   [
+    "NHS: Type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/"
+   ]
+  ]
+ },
+ "personal": {
+  "intro": "Personal care covers everyday skin and hygiene products such as cleansers, moisturisers and body butters. These are cosmetic products rather than medicines, chosen for skin type and comfort. People with sensitive skin or eczema may react to fragrance and some ingredients, so a patch test helps before regular use.",
+  "types": [
+   [
+    "Cleansers",
+    "Gentle cleansers remove dirt and oil; choose one matched to dry, normal or oily skin."
+   ],
+   [
+    "Moisturisers and body butters",
+    "Help dry skin hold water and feel softer."
+   ]
+  ],
+  "doctor": [
+   "A rash, burning or swelling after using a product",
+   "Skin problems that do not improve, such as persistent acne or eczema"
+  ],
+  "tips": [
+   "Patch test a new product on a small area for 24 hours",
+   "Stop using anything that stings or causes a rash",
+   "Apply moisturiser to slightly damp skin for best effect"
+  ],
+  "faq": [
+   [
+    "Are personal care products medicines?",
+    "No. They are cosmetics. For skin conditions such as eczema, infections or severe acne, a doctor or pharmacist can suggest treatment."
+   ],
+   [
+    "What is a patch test?",
+    "Apply a little of the product to the inner arm and wait a day. If there is no redness or itching, it is less likely to cause a reaction."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Atopic eczema",
+    "https://www.nhs.uk/conditions/atopic-eczema/"
+   ]
+  ]
+ },
+ "wellness": {
+  "intro": "Sexual wellness and general wellbeing products include multivitamin and herbal supplements aimed at energy and vitality. They are not treatments for medical conditions. Problems such as low libido, erectile difficulty or fertility concerns can have medical causes, including diabetes, heart disease and hormone changes, and are worth discussing with a doctor.",
+  "types": [
+   [
+    "Multivitamin and herbal supplements",
+    "Combine vitamins, minerals and plant extracts for general wellbeing."
+   ]
+  ],
+  "doctor": [
+   "Erectile difficulty that is new or persistent, as it can be an early sign of heart disease or diabetes",
+   "Pain, discharge or sores in the genital area",
+   "Trying for a baby for a year without success"
+  ],
+  "tips": [
+   "Check supplement labels for ingredients that interact with your medicines",
+   "Do not use products that promise dramatic results",
+   "Speak to a doctor in confidence about sexual health concerns"
+  ],
+  "faq": [
+   [
+    "Can supplements treat erectile dysfunction?",
+    "There is little good evidence that they do. A doctor can look for causes and discuss proven treatment."
+   ],
+   [
+    "Who can I talk to about a sexual health concern?",
+    "A doctor or pharmacist can advise in confidence. Many causes are common and treatable, so there is no need to feel embarrassed."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Erectile dysfunction",
+    "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/"
+   ]
+  ]
+ },
+ "ayush": {
+  "intro": "Ayurveda products are based on India’s traditional system of medicine and include herbal tablets, syrups, oils and powders. They are traditionally used to support digestion, immunity, skin and general wellbeing. Scientific evidence for many of them is limited, and herbal does not always mean harmless: some classical preparations contain metals, and herbs can interact with regular medicines.",
+  "types": [
+   [
+    "Herbal tablets and capsules",
+    "Plant-based formulas traditionally used for digestion, liver, skin or nerves."
+   ],
+   [
+    "Syrups and asavas",
+    "Liquid preparations; some contain natural alcohol from fermentation."
+   ],
+   [
+    "Oils and external products",
+    "Applied to the skin, scalp or joints."
+   ]
+  ],
+  "doctor": [
+   "Serious or lasting symptoms, which need a doctor’s diagnosis",
+   "Yellowing of the skin or eyes, which can be a sign of liver strain",
+   "Any reaction after starting a new product"
+  ],
+  "tips": [
+   "Buy only products with a proper label, maker and licence number",
+   "Tell your doctor about herbal products, especially if you take blood thinners, diabetes or BP medicines",
+   "Do not replace prescribed medicines with herbal products",
+   "Take mineral-based (rasa) preparations only under a qualified practitioner"
+  ],
+  "faq": [
+   [
+    "Are Ayurvedic medicines safe with my regular tablets?",
+    "Some herbs can change how medicines work. Tell your doctor and pharmacist what you take."
+   ],
+   [
+    "Is there evidence that they work?",
+    "For many products evidence is limited or mixed. They should not replace treatment for serious conditions."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Herbal medicines and complementary therapies",
+    "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/"
+   ],
+   [
+    "NCCIH: Ayurvedic medicine",
+    "https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth"
+   ]
+  ]
+ },
+ "eye": {
+  "intro": "Eye care covers drops for infections, inflammation, glaucoma and dry eyes. Most of these are prescription medicines, because the right drop depends on what is causing the problem, and using the wrong one, especially a steroid drop, can harm the eye. Good drop technique makes a real difference to how well they work.",
+  "types": [
+   [
+    "Antibiotic and antifungal drops",
+    "Gatifloxacin for bacterial infections and natamycin for fungal infections of the eye."
+   ],
+   [
+    "Anti-inflammatory and steroid drops",
+    "Nepafenac and loteprednol reduce inflammation, often after eye surgery. Steroid drops need a doctor’s supervision."
+   ],
+   [
+    "Glaucoma drops",
+    "Combinations such as brinzolamide with brimonidine lower pressure inside the eye and are used every day."
+   ],
+   [
+    "Lubricating drops",
+    "Artificial tears ease dry, gritty eyes."
+   ]
+  ],
+  "doctor": [
+   "Sudden loss or blurring of vision",
+   "Severe eye pain, especially with headache or vomiting",
+   "An injury or chemical splash in the eye: rinse with water and get help",
+   "Redness that does not improve after two or three days"
+  ],
+  "tips": [
+   "Wash your hands, tilt your head back, pull down the lower lid and place one drop",
+   "Do not let the bottle tip touch the eye",
+   "Leave five minutes between different drops",
+   "Remove contact lenses unless the drop is meant for use with them, and discard bottles after the time on the label"
+  ],
+  "faq": [
+   [
+    "How long does an open bottle of eye drops last?",
+    "Usually about four weeks after opening, but check the label. Single-use vials are thrown away after use."
+   ],
+   [
+    "Can I use leftover eye drops for a new problem?",
+    "No. Different problems need different drops, and old bottles may be contaminated."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Conjunctivitis",
+    "https://www.nhs.uk/conditions/conjunctivitis/"
+   ],
+   [
+    "NHS: Glaucoma",
+    "https://www.nhs.uk/conditions/glaucoma/"
+   ]
+  ]
+ },
+ "elderly": {
+  "intro": "Elderly care brings together products for older family members, from nutrition and mobility aids to traditional preparations. Older adults are more likely to take several medicines, which raises the chance of side effects and interactions, so a regular medicine review with a doctor or pharmacist is especially useful.",
+  "types": [
+   [
+    "Nutrition and wellbeing products",
+    "Supplements and traditional preparations aimed at strength and general wellbeing."
+   ]
+  ],
+  "doctor": [
+   "Falls, new confusion or sudden drowsiness, which can be caused by medicines",
+   "Weight loss, poor appetite or difficulty swallowing tablets"
+  ],
+  "tips": [
+   "Keep an up-to-date list of every medicine and supplement",
+   "Use a pill organiser or reminders",
+   "Ask for a medicine review at least once a year"
+  ],
+  "faq": [
+   [
+    "Why do older people need medicine reviews?",
+    "With age the body handles medicines differently, and taking many medicines together raises the risk of side effects and falls."
+   ],
+   [
+    "Can tablets be crushed if swallowing is hard?",
+    "Not always. Some tablets must be swallowed whole. Ask your pharmacist about liquids or other forms."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Falls",
+    "https://www.nhs.uk/conditions/falls/"
+   ]
+  ]
+ },
+ "respiratory": {
+  "intro": "Respiratory care covers medicines for allergies that affect breathing, allergic rhinitis and asthma-related symptoms, along with some cough and cold combinations. Antihistamines and montelukast help many people with allergy-driven symptoms. Asthma itself needs a proper plan from a doctor, usually with inhalers, and should not be managed with syrups alone.",
+  "types": [
+   [
+    "Antihistamines",
+    "Cetirizine and levocetirizine ease sneezing, a runny nose and itchy eyes."
+   ],
+   [
+    "Montelukast combinations",
+    "Levocetirizine with montelukast is used for allergic rhinitis and sometimes alongside asthma treatment."
+   ],
+   [
+    "Cough and cold combinations",
+    "Syrups that combine a cough suppressant, decongestant and antihistamine for short-term relief."
+   ]
+  ],
+  "doctor": [
+   "Breathlessness, wheezing or chest tightness, especially at night or with activity",
+   "Lips or face turning blue, or being too breathless to speak: call emergency services",
+   "Symptoms that need a reliever inhaler more than usual"
+  ],
+  "tips": [
+   "Take antihistamines in the evening if they make you drowsy",
+   "Montelukast can rarely affect mood or sleep; report any changes",
+   "Avoid known triggers such as dust, smoke and pollen where you can",
+   "Keep any prescribed inhaler with you"
+  ],
+  "faq": [
+   [
+    "Is montelukast a replacement for my inhaler?",
+    "No. It can be an add-on, but asthma usually needs an inhaler plan from your doctor."
+   ],
+   [
+    "Can allergy tablets be taken every day?",
+    "For seasonal or year-round allergies, daily use during symptomatic periods is common. Ask your doctor for long-term use."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Allergic rhinitis",
+    "https://www.nhs.uk/conditions/allergic-rhinitis/"
+   ],
+   [
+    "NHS: Asthma",
+    "https://www.nhs.uk/conditions/asthma/"
+   ],
+   [
+    "MedlinePlus: Montelukast",
+    "https://medlineplus.gov/druginfo/meds/a600014.html"
+   ]
+  ]
+ },
+ "hair": {
+  "intro": "Hair care products include medicated and cosmetic shampoos and conditioners for dandruff, dry scalp and hair condition. Dandruff is common and usually controlled with the right shampoo used regularly. Sudden or patchy hair loss, or a scalp that is red, scaly and itchy despite treatment, is worth showing to a doctor.",
+  "types": [
+   [
+    "Anti-dandruff shampoos",
+    "Antifungal shampoos such as ketoconazole help control flaking and itch."
+   ],
+   [
+    "Conditioners and hair treatments",
+    "Cosmetic products that soften and detangle."
+   ]
+  ],
+  "doctor": [
+   "Patchy or sudden hair loss",
+   "A painful, swollen or weeping scalp",
+   "Dandruff that does not improve after a month of medicated shampoo"
+  ],
+  "tips": [
+   "Leave medicated shampoo on the scalp for the time the label says before rinsing",
+   "Use it as directed, often twice a week",
+   "Avoid getting medicated shampoo in the eyes"
+  ],
+  "faq": [
+   [
+    "How often should I use anti-dandruff shampoo?",
+    "Often twice a week for a few weeks, then less often to keep dandruff away. Follow the label."
+   ],
+   [
+    "Can stress cause hair loss?",
+    "Yes. Shedding can increase a few months after illness, stress or childbirth, and usually recovers."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Dandruff",
+    "https://www.nhs.uk/conditions/dandruff/"
+   ],
+   [
+    "NHS: Hair loss",
+    "https://www.nhs.uk/conditions/hair-loss/"
+   ]
+  ]
+ },
+ "neuro": {
+  "intro": "Brain and nerves covers prescription medicines for epilepsy, nerve pain, mental health conditions such as schizophrenia, bipolar disorder and depression, and related conditions. These medicines work on the brain and nervous system and are started and adjusted by a doctor. Many take weeks to reach their full effect, and most should never be stopped suddenly.",
+  "types": [
+   [
+    "Anti-seizure medicines",
+    "Divalproex, levetiracetam and carbamazepine prevent seizures and some are also used for mood conditions."
+   ],
+   [
+    "Nerve pain medicines",
+    "Gabapentin and nortriptyline ease burning and shooting nerve pain."
+   ],
+   [
+    "Antipsychotics",
+    "Olanzapine, aripiprazole and amisulpride treat schizophrenia and bipolar disorder."
+   ]
+  ],
+  "doctor": [
+   "A seizure lasting more than five minutes, or repeated seizures: call emergency services",
+   "Thoughts of self-harm or suicide: seek help immediately",
+   "A severe rash, fever or yellowing of the skin after starting a medicine",
+   "Muscle stiffness with high fever or confusion"
+  ],
+  "tips": [
+   "Take doses at the same times every day",
+   "Never stop suddenly; your doctor will reduce the dose gradually",
+   "Avoid alcohol and be careful driving until you know how the medicine affects you",
+   "Some of these medicines need blood tests and are not safe in pregnancy; plan with your doctor"
+  ],
+  "faq": [
+   [
+    "Why can’t I stop these medicines when I feel better?",
+    "Stopping suddenly can bring back seizures or symptoms, or cause withdrawal effects. Your doctor will plan any change."
+   ],
+   [
+    "Do these medicines affect pregnancy?",
+    "Some, such as valproate, carry serious risks in pregnancy. Talk to your doctor before trying for a baby; do not stop on your own."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Epilepsy",
+    "https://www.nhs.uk/conditions/epilepsy/"
+   ],
+   [
+    "NHS: Schizophrenia",
+    "https://www.nhs.uk/mental-health/conditions/schizophrenia/"
+   ]
+  ]
+ },
+ "hormones": {
+  "intro": "Hormones and steroids covers prescription corticosteroid tablets such as methylprednisolone. Steroids calm inflammation and an overactive immune system, and are used for conditions such as severe allergies, asthma flare-ups, arthritis and some skin and bowel diseases. They work well but have side effects with longer use, so the dose and duration are set carefully by a doctor.",
+  "types": [
+   [
+    "Corticosteroid tablets",
+    "Methylprednisolone reduces inflammation; doses are often tapered down rather than stopped all at once."
+   ]
+  ],
+  "doctor": [
+   "Signs of infection such as fever, as steroids lower immunity",
+   "Black stools, severe stomach pain or vomiting blood",
+   "Very high blood sugar readings, mood changes or blurred vision"
+  ],
+  "tips": [
+   "Take steroids in the morning with food unless told otherwise",
+   "Do not stop a long course suddenly",
+   "People with diabetes should check sugar more often while on steroids",
+   "Carry a steroid card or tell any doctor that you take them"
+  ],
+  "faq": [
+   [
+    "Why do I need to reduce my steroid dose slowly?",
+    "After a few weeks, the body makes less of its own steroid hormone. Stopping suddenly can cause a dangerous drop."
+   ],
+   [
+    "Do steroids raise blood sugar?",
+    "Yes, they often do. People with diabetes may need closer monitoring and a change in treatment."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Steroids",
+    "https://www.nhs.uk/conditions/steroids/"
+   ],
+   [
+    "MedlinePlus: Methylprednisolone",
+    "https://medlineplus.gov/druginfo/meds/a682795.html"
+   ]
+  ]
+ },
+ "homeopathy": {
+  "intro": "Homeopathy products include dilutions, mother tinctures, biochemic tablets and Bach flower remedies from established Indian and German makers. Homeopathy is based on the idea of ‘like cures like’ and very high dilutions. Many people use it alongside conventional care. Good scientific evidence that homeopathic remedies work beyond a placebo is lacking, so they should not replace medical treatment for serious or lasting illness.",
+  "types": [
+   [
+    "Dilutions",
+    "Remedies in potencies such as 30C, 200C or 1M, usually taken as drops."
+   ],
+   [
+    "Mother tinctures",
+    "Plant extracts that are not highly diluted and do contain the plant’s compounds."
+   ],
+   [
+    "Biochemic and Bach flower remedies",
+    "Tissue salts in lactose tablets, and flower essences preserved in alcohol."
+   ]
+  ],
+  "doctor": [
+   "Any serious, worsening or long-lasting symptom",
+   "High fever, breathing trouble, chest pain or severe pain",
+   "Symptoms in babies, pregnant women or people with long-term conditions"
+  ],
+  "tips": [
+   "Keep taking prescribed medicines; do not swap them for homeopathy",
+   "Remember that many dilutions and tinctures contain alcohol",
+   "Higher potencies are usually chosen by a homeopathic practitioner",
+   "Store away from strong smells and sunlight"
+  ],
+  "faq": [
+   [
+    "Is there evidence that homeopathy works?",
+    "Large scientific reviews have not found good evidence that homeopathy works better than a placebo for any condition."
+   ],
+   [
+    "Can I take homeopathy with my regular medicines?",
+    "Dilutions rarely interact, but mother tinctures contain real plant material. Tell your doctor, and never stop prescribed treatment."
+   ]
+  ],
+  "sources": [
+   [
+    "NCCIH: Homeopathy",
+    "https://www.nccih.nih.gov/health/homeopathy"
+   ],
+   [
+    "NHS: Herbal medicines and complementary therapies",
+    "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/"
+   ]
+  ]
+ },
+ "health": {
+  "intro": "Health and wellness brings together everyday products such as herbal powders, health drinks, supplements, oils and care items. Many are traditional or nutritional products rather than medicines. Read the label for ingredients and directions, and remember that supplements are not a substitute for a varied diet or for treatment of a medical condition.",
+  "types": [
+   [
+    "Herbal powders and traditional products",
+    "Single herbs and blends used in Indian households."
+   ],
+   [
+    "Supplements and tonics",
+    "Products for general nutrition and wellbeing."
+   ],
+   [
+    "Care items",
+    "Oils, creams and other everyday health products."
+   ]
+  ],
+  "doctor": [
+   "Symptoms that are severe, unusual or do not go away",
+   "Any reaction after starting a new product"
+  ],
+  "tips": [
+   "Check the label for the maker, ingredients and licence number",
+   "Tell your doctor about any herbal product you take",
+   "Keep products out of reach of children"
+  ],
+  "faq": [
+   [
+    "Are these products medicines?",
+    "Most are nutritional or traditional products. For a medical problem, speak to a doctor or pharmacist."
+   ],
+   [
+    "Can herbal products interact with medicines?",
+    "Yes, some can. Tell your doctor or pharmacist what you take."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Herbal medicines and complementary therapies",
+    "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/"
+   ]
+  ]
+ },
+ "pet": {
+  "intro": "Pet care includes medicines and supplements made for animals. Doses for pets depend on the species and body weight, and some human medicines, including paracetamol and ibuprofen, are poisonous to dogs and cats. Use pet products only as a vet directs.",
+  "types": [
+   [
+    "Veterinary medicines and supplements",
+    "Products formulated for animals, used on a vet’s advice."
+   ]
+  ],
+  "doctor": [
+   "Your pet is not eating, is vomiting repeatedly or seems weak",
+   "Your pet has swallowed a human medicine"
+  ],
+  "tips": [
+   "Never give human medicines to pets unless a vet says so",
+   "Weigh your pet so the dose can be worked out",
+   "Keep pet and human medicines apart"
+  ],
+  "faq": [
+   [
+    "Can I give my dog paracetamol?",
+    "No. Paracetamol and many other human painkillers are dangerous for dogs and cats. Ask a vet."
+   ],
+   [
+    "Are pet medicines safe for people?",
+    "No. They are made and dosed for animals; do not take them yourself."
+   ]
+  ],
+  "sources": []
+ },
+ "other": {
+  "intro": "More medicines lists specialist prescription medicines that do not fit the other categories, such as hospital cancer medicines, blood thinners and kidney medicines. These are prescribed and monitored by specialists, and some, such as chemotherapy, are given only in hospital.",
+  "types": [
+   [
+    "Specialist prescription medicines",
+    "Each is used for a specific condition under close medical supervision."
+   ]
+  ],
+  "doctor": [
+   "Unusual bleeding or bruising while taking blood thinners",
+   "Fever or signs of infection during cancer treatment",
+   "Any severe or unexpected side effect"
+  ],
+  "tips": [
+   "Follow the specialist’s instructions and keep all blood test appointments",
+   "Do not stop blood thinners without your doctor’s advice",
+   "Tell every doctor and dentist about these medicines"
+  ],
+  "faq": [
+   [
+    "Why are these medicines handled differently?",
+    "They are powerful, need precise dosing and monitoring, and some are given only in hospital."
+   ],
+   [
+    "Can I stop aspirin and clopidogrel before a dental procedure?",
+    "Only if your doctor says so. Stopping them can raise the risk of a heart attack or stroke."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Anticoagulant medicines",
+    "https://www.nhs.uk/conditions/anticoagulants/"
+   ]
+  ]
+ }
+}
