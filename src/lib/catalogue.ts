@@ -3,6 +3,7 @@ import catalogue from "./catalogue.json";
 import compliance from "./compliance.json";
 import detailsJson from "./details.json";
 import rewritesJson from "./rewrites.json";
+import genericsJson from "./generics.json";
 
 export type Pack = { label: string; color: string; kind?: "box" | "bottle" | "device" };
 export type Product = {
@@ -164,4 +165,51 @@ export function summary(p: Product, max = 155) {
     out = (out + " " + s).trim();
   }
   return plain(out);
+}
+
+/* ---------- Generic names (salts) ---------- */
+
+/** Own-words notes for each generic name (Dec 2026), keyed by the normalised ingredient name. */
+export type GenericInfo = { name: string; aka?: string; cls: string; intro: string; uses: string[]; side: string[]; cautions: string[]; faq: [string, string][]; sources: [string, string][] };
+export type Generic = GenericInfo & { key: string; slug: string; products: Product[] };
+/** Categories whose "composition" is not an active drug (homeopathy, devices, personal care and so on). */
+const NON_DRUG_CATS = new Set(["homeopathy", "ayush", "devices", "personal", "health", "wellness", "pet", "hair"]);
+const FORM_RE = /\b(tablets?|capsules?|dry syrup|syrup|oral sup\.?|oral suspension|suspension|dispersible|spray|gel|cream|ip|bp|usp|enteric coated|sustained release|drops?|injection)\b/g;
+const SALT_RE = /\b(sodium|potassium|hydrochloride|dihydrochloride|hydrobromide|maleate|succinate|proxetil|axetil|diethylamine|tartrate|besylate|besilate|mesylate|sulphate|sulfate)\b/g;
+const SYNONYMS: Record<string, string> = { amoxycillin: "amoxicillin", clavulanate: "clavulanic acid", cephalexin: "cefalexin" };
+const words = (s: string) => s.replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim();
+/** "Amoxycillin Trihydrate 500mg" → "amoxicillin": strength, dosage form and salt words removed. */
+function ingredientName(part: string) {
+  const base = part.toLowerCase().replace(/\(.*?\)/g, "")
+    .replace(/\d+(\.\d+)?\s*(mg|mcg|gm|g|ml|iu|%)(\s*\/\s*\d*\s*ml)?(\s*w\/[wv])?/g, "")
+    .replace(/\/\s*\d*\s*ml/g, "")
+    .replace(FORM_RE, "");
+  const n = words(base.replace(SALT_RE, "")) || words(base);
+  return SYNONYMS[n] ?? n;
+}
+/** Active ingredients of a product, from its composition; empty for non-drug items and pack-only listings. */
+export function ingredientsOf(p: Product): string[] {
+  if (!p.comp || NON_DRUG_CATS.has(p.cat)) return [];
+  const parts = p.comp.split(/\s*\+\s*|\s*&\s*|,\s*|\s+and\s+/).filter((x) => x.trim());
+  const out = [...new Set(parts.map(ingredientName))];
+  return out.some((i) => !i || /\b(pack|each|strip|packet|box|combo|bottle|unit|sachet)\b/.test(i)) ? [] : out;
+}
+const GENERIC_INFO = genericsJson as unknown as Record<string, GenericInfo>;
+/** One page per generic name that at least two listed products contain. */
+export const GENERICS: Generic[] = Object.entries(GENERIC_INFO)
+  .map(([key, g]) => ({ ...g, key, slug: slugify(g.name), products: PRODUCTS.filter((p) => ingredientsOf(p).includes(key)) }))
+  .filter((g) => g.products.length >= 2)
+  .sort((a, b) => a.name.localeCompare(b.name));
+export const genericBySlug = (slug: string) => GENERICS.find((g) => g.slug === slug);
+export const genericHref = (g: Generic) => `/generic/${g.slug}`;
+/** Generic-name pages a product appears on (one per active ingredient that has a page). */
+export const genericsFor = (p: Product) => GENERICS.filter((g) => g.products.includes(p));
+/** Units in the pack, for an MRP-per-tablet figure: from the listing's pack ("strip of 10 tablets") or the name ("(6s)"). */
+export function packUnits(p: Product): { n: number; unit: string } | undefined {
+  const pack = details(p.id)?.pack ?? "";
+  const m = pack.match(/^(?:strip|bottle) of (\d+) (tablet|capsule)/i);
+  if (m) return { n: +m[1], unit: m[2].toLowerCase() };
+  const s = p.name.match(/\((\d+)s\)/i);
+  if (s && /tablet|capsule/i.test(p.form)) return { n: +s[1], unit: /capsule/i.test(p.form) ? "capsule" : "tablet" };
+  return undefined;
 }

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/product";
 import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd, Qr } from "@/components/ui";
-import { CATEGORIES, categoryBySlug, productHref } from "@/lib/catalogue";
+import { CATEGORIES, GENERICS, categoryBySlug, genericHref, productHref } from "@/lib/catalogue";
 import { postsForCategory } from "@/lib/blog";
 import guidesJson from "@/lib/category-guides.json";
 
@@ -50,6 +50,7 @@ export default async function CategoryPage({ params }: Props) {
     ["How fast will delivery be?", "MedMate is launching soon. It is designed to deliver from pharmacies near you, and the app will show each pharmacy’s delivery time before you pay."],
   ];
   const others = CATEGORIES.filter((x) => x.id !== c.id).slice(0, 12);
+  const generics = GENERICS.filter((g) => g.products.some((p) => p.cat === c.id));
 
   return (
     <main>
@@ -102,6 +103,15 @@ export default async function CategoryPage({ params }: Props) {
                 {" "}This is general information, not medical advice.
               </p>
             )}
+          </section>
+        )}
+
+        {generics.length > 0 && (
+          <section aria-labelledby="cat-generics" className="flex flex-col gap-4">
+            <h2 id="cat-generics" className="d-h3">Compare brands by generic name</h2>
+            <div className="pill-list flex flex-wrap gap-2">
+              {generics.map((g) => <Link key={g.key} href={genericHref(g)} className="rounded-full border border-line px-4 py-2 font-medium text-ink-2 hover:border-green hover:text-green">{g.name}</Link>)}
+            </div>
           </section>
         )}
 

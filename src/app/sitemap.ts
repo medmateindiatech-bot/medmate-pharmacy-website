@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { CATEGORIES, PRODUCTS, details, isThin, productHref } from "@/lib/catalogue";
+import { CATEGORIES, GENERICS, PRODUCTS, details, genericHref, isThin, productHref } from "@/lib/catalogue";
 import { POSTS } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
@@ -34,6 +34,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/privacy", 0.3, "monthly"),
     page("/terms", 0.3, "monthly"),
     ...CATEGORIES.map((c) => page(`/medicines/${c.slug}`, 0.8)),
+    // Generic-name pages, written 13 Dec 2026.
+    { url: SITE_URL + "/generic", lastModified: new Date("2026-12-13"), changeFrequency: "weekly" as const, priority: 0.8 },
+    ...GENERICS.map((g) => ({ url: SITE_URL + genericHref(g), lastModified: new Date("2026-12-13"), changeFrequency: "weekly" as const, priority: 0.8 })),
     ...POSTS.map((g) => ({ url: `${SITE_URL}/blog/${g.slug}`, lastModified: new Date(g.updated ?? g.date), changeFrequency: "monthly" as const, priority: 0.7 })),
     ...PRODUCTS.filter((p) => !isThin(p)).map((p) => ({
       url: SITE_URL + productHref(p),

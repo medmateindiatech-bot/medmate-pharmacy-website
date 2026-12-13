@@ -1,0 +1,1517 @@
+{
+ "amoxicillin": {
+  "name": "Amoxicillin",
+  "aka": "Amoxycillin",
+  "cls": "Penicillin-type antibiotic",
+  "intro": "Amoxicillin is one of the most widely used antibiotics. It kills many common bacteria by stopping them from building their cell walls. It is often combined with clavulanic acid, which protects amoxicillin from enzymes that some bacteria use to break it down.",
+  "uses": [
+   "Ear, nose, throat and chest infections",
+   "Dental infections",
+   "Urinary tract infections",
+   "Skin infections (the clavulanic acid combination)"
+  ],
+  "side": [
+   "Loose motions or upset stomach",
+   "Nausea",
+   "Skin rash"
+  ],
+  "cautions": [
+   "Do not take it if you have ever had an allergic reaction to penicillin. Tell your doctor about any past drug allergy.",
+   "A rash with swelling, wheezing or trouble breathing needs emergency care.",
+   "It does not work for colds, flu or other viral infections."
+  ],
+  "faq": [
+   [
+    "What is the difference between amoxicillin and amoxicillin with clavulanic acid?",
+    "Clavulanic acid stops some bacteria from destroying amoxicillin, so the combination covers more infections. It can also cause more stomach upset. Your doctor chooses which one you need."
+   ],
+   [
+    "Can I stop the antibiotic once I feel better?",
+    "Finish the course your doctor prescribed unless they tell you to stop. Stopping early can let the infection come back and helps bacteria become resistant."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Amoxicillin",
+    "https://medlineplus.gov/druginfo/meds/a685001.html"
+   ],
+   [
+    "MedlinePlus: Amoxicillin and clavulanic acid",
+    "https://medlineplus.gov/druginfo/meds/a685024.html"
+   ],
+   [
+    "NHS: Amoxicillin",
+    "https://www.nhs.uk/medicines/amoxicillin/"
+   ]
+  ]
+ },
+ "cefixime": {
+  "name": "Cefixime",
+  "cls": "Cephalosporin antibiotic (third generation)",
+  "intro": "Cefixime is a cephalosporin antibiotic taken by mouth. It works much like penicillins, by weakening the bacterial cell wall. In India it comes as tablets, dispersible tablets and dry syrup for children, alone or combined with other antibiotics.",
+  "uses": [
+   "Urinary tract infections",
+   "Throat, ear and chest infections",
+   "Typhoid fever, when a doctor prescribes it"
+  ],
+  "side": [
+   "Loose motions",
+   "Stomach pain or gas",
+   "Nausea",
+   "Headache"
+  ],
+  "cautions": [
+   "Tell your doctor if you are allergic to penicillin or any cephalosporin.",
+   "Severe or bloody diarrhoea during or after the course needs a doctor.",
+   "Dry syrup must be mixed with water as the pack says and used within the time printed on it."
+  ],
+  "faq": [
+   [
+    "Is cefixime dry syrup the same as the tablet?",
+    "It has the same medicine at a lower strength per dose, made for children. The doctor works out the dose by the child’s weight, so do not swap between forms without asking."
+   ],
+   [
+    "Can I stop the antibiotic once I feel better?",
+    "Finish the course your doctor prescribed unless they tell you to stop. Stopping early can let the infection come back and helps bacteria become resistant."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Cefixime",
+    "https://medlineplus.gov/druginfo/meds/a690007.html"
+   ],
+   [
+    "NHS: Antibiotics",
+    "https://www.nhs.uk/conditions/antibiotics/"
+   ]
+  ]
+ },
+ "diclofenac": {
+  "name": "Diclofenac",
+  "cls": "Non-steroidal anti-inflammatory drug (NSAID)",
+  "intro": "Diclofenac is an NSAID that eases pain and swelling by blocking substances in the body called prostaglandins. It is sold as tablets and as gels and sprays for the skin. Many Indian brands combine it with paracetamol, serratiopeptidase or a muscle relaxant.",
+  "uses": [
+   "Joint and muscle pain",
+   "Back pain and sprains",
+   "Pain and swelling after injury or dental work"
+  ],
+  "side": [
+   "Acidity, indigestion or stomach pain",
+   "Nausea",
+   "Skin redness where the gel is applied"
+  ],
+  "cautions": [
+   "Take tablets with or after food. Stomach bleeding is a known risk with NSAIDs.",
+   "Not suitable for some people with heart disease, kidney disease, stomach ulcers or asthma made worse by painkillers.",
+   "Avoid in the last three months of pregnancy unless a doctor advises it.",
+   "Do not take two NSAIDs together, and check combination products for a second one."
+  ],
+  "faq": [
+   [
+    "Is diclofenac gel safer than tablets?",
+    "Much less of the medicine reaches the blood from a gel, so stomach side effects are less likely. It still should not go on broken skin, and the same allergy warnings apply."
+   ],
+   [
+    "Can I take diclofenac with paracetamol?",
+    "Some brands already combine them. If you take them separately, check the total paracetamol you take in a day, and ask your pharmacist if you are unsure."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Diclofenac",
+    "https://www.nhs.uk/medicines/diclofenac/"
+   ],
+   [
+    "MedlinePlus: Diclofenac topical",
+    "https://medlineplus.gov/druginfo/meds/a611002.html"
+   ],
+   [
+    "NHS: NSAIDs",
+    "https://www.nhs.uk/conditions/nsaids/"
+   ]
+  ]
+ },
+ "telmisartan": {
+  "name": "Telmisartan",
+  "cls": "Angiotensin receptor blocker (ARB)",
+  "intro": "Telmisartan lowers blood pressure by relaxing blood vessels. It blocks a hormone called angiotensin II that makes vessels narrow. It is taken once a day and is often combined with amlodipine, a beta blocker or a water tablet.",
+  "uses": [
+   "High blood pressure",
+   "Lowering the risk of heart attack and stroke in some high-risk adults"
+  ],
+  "side": [
+   "Dizziness, especially when standing up",
+   "Back pain",
+   "Sinus or throat irritation"
+  ],
+  "cautions": [
+   "Do not take it in pregnancy. Tell your doctor at once if you become pregnant.",
+   "Your doctor may check kidney function and potassium with blood tests.",
+   "Avoid potassium supplements or salt substitutes unless your doctor agrees.",
+   "Keep taking it even when you feel well; high blood pressure often has no symptoms."
+  ],
+  "faq": [
+   [
+    "Why is telmisartan combined with amlodipine?",
+    "The two lower blood pressure in different ways, so together they can work better than a higher dose of one. Taking one tablet instead of two also makes it easier to stick to."
+   ],
+   [
+    "Can I stop telmisartan when my BP is normal?",
+    "No. Normal readings usually mean the medicine is working. Talk to your doctor before changing or stopping it."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Telmisartan",
+    "https://medlineplus.gov/druginfo/meds/a601249.html"
+   ]
+  ]
+ },
+ "metformin": {
+  "name": "Metformin",
+  "cls": "Biguanide (diabetes medicine)",
+  "intro": "Metformin is usually the first medicine doctors use for type 2 diabetes. It lowers blood sugar mainly by reducing the sugar the liver releases and by helping the body use insulin better. It is often combined with other diabetes medicines in a single tablet.",
+  "uses": [
+   "Type 2 diabetes, along with diet and exercise",
+   "Combined with glimepiride, sitagliptin, vildagliptin, dapagliflozin or voglibose when one medicine is not enough"
+  ],
+  "side": [
+   "Nausea, stomach upset or loose motions, mostly in the first weeks",
+   "Metallic taste",
+   "Low vitamin B12 with long-term use"
+  ],
+  "cautions": [
+   "Take it with or after meals to reduce stomach upset.",
+   "Tell your doctor about kidney problems. Metformin may need to be paused before scans with contrast dye or surgery.",
+   "Rarely it causes lactic acidosis. Seek help for severe tiredness, muscle pain, fast breathing or stomach pain.",
+   "Alone it rarely causes low blood sugar, but combinations with glimepiride can."
+  ],
+  "faq": [
+   [
+    "What does SR, ER or PR mean on metformin tablets?",
+    "These are slow-release tablets that release the medicine over several hours. They can be gentler on the stomach. Swallow them whole and do not swap with ordinary tablets without asking your doctor."
+   ],
+   [
+    "Does metformin cause weight gain?",
+    "Usually not. Some people lose a little weight. Combinations with glimepiride can cause some weight gain."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Metformin",
+    "https://www.nhs.uk/medicines/metformin/"
+   ],
+   [
+    "MedlinePlus: Metformin",
+    "https://medlineplus.gov/druginfo/meds/a696005.html"
+   ],
+   [
+    "NHS: Medicines for type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/"
+   ]
+  ]
+ },
+ "paracetamol": {
+  "name": "Paracetamol",
+  "aka": "Acetaminophen",
+  "cls": "Pain reliever and fever reducer",
+  "intro": "Paracetamol is the most common medicine for fever and mild to moderate pain. It is gentle on the stomach compared with NSAIDs. It is also an ingredient in many cold and pain combination products, which is why checking labels matters.",
+  "uses": [
+   "Fever",
+   "Headache, toothache and body ache",
+   "Period pain",
+   "Pain in cold and flu (often in combination products)"
+  ],
+  "side": [
+   "Side effects are uncommon at the right dose",
+   "Rarely, skin rash or allergic reaction"
+  ],
+  "cautions": [
+   "Never take more than the label or your doctor says. For adults the usual limit is 4 g in 24 hours, counting paracetamol in cold and pain combinations.",
+   "An overdose can seriously damage the liver even if you feel fine. Get medical help straight away.",
+   "Ask your doctor first if you have liver disease or drink alcohol regularly.",
+   "Children’s doses depend on age and weight; use the measuring device in the pack."
+  ],
+  "faq": [
+   [
+    "What is the difference between paracetamol 500 and 650?",
+    "Both are the same medicine; 650 mg tablets contain more per tablet. The right strength and how often to take it depend on your age, weight and your doctor’s advice."
+   ],
+   [
+    "Is it safe to take paracetamol with a cold medicine?",
+    "Only if the cold medicine has no paracetamol in it. Many do, so check the composition to avoid a double dose."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Paracetamol for adults",
+    "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+   ],
+   [
+    "NHS: Paracetamol for children",
+    "https://www.nhs.uk/medicines/paracetamol-for-children/"
+   ],
+   [
+    "MedlinePlus: Acetaminophen",
+    "https://medlineplus.gov/druginfo/meds/a681004.html"
+   ]
+  ]
+ },
+ "cefpodoxime": {
+  "name": "Cefpodoxime",
+  "aka": "Cefpodoxime proxetil",
+  "cls": "Cephalosporin antibiotic (third generation)",
+  "intro": "Cefpodoxime is an oral cephalosporin antibiotic. It is absorbed better when taken with food. Indian brands sell it alone, as dispersible tablets and dry syrup for children, and combined with clavulanic acid or ofloxacin.",
+  "uses": [
+   "Throat, sinus and ear infections",
+   "Chest infections",
+   "Urinary tract and skin infections"
+  ],
+  "side": [
+   "Loose motions",
+   "Nausea or stomach pain",
+   "Headache"
+  ],
+  "cautions": [
+   "Tell your doctor about any penicillin or cephalosporin allergy.",
+   "Antacids taken at the same time can reduce absorption; space them apart.",
+   "Severe or bloody diarrhoea needs medical advice."
+  ],
+  "faq": [
+   [
+    "Why is cefpodoxime combined with clavulanic acid?",
+    "Clavulanic acid protects the antibiotic from enzymes some bacteria make. Whether you need the combination is your doctor’s decision."
+   ],
+   [
+    "Can I stop the antibiotic once I feel better?",
+    "Finish the course your doctor prescribed unless they tell you to stop. Stopping early can let the infection come back and helps bacteria become resistant."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Cefpodoxime",
+    "https://medlineplus.gov/druginfo/meds/a698024.html"
+   ],
+   [
+    "NHS: Antibiotics",
+    "https://www.nhs.uk/conditions/antibiotics/"
+   ]
+  ]
+ },
+ "domperidone": {
+  "name": "Domperidone",
+  "cls": "Anti-sickness medicine (dopamine blocker)",
+  "intro": "Domperidone helps with nausea and vomiting and helps the stomach empty faster. In India it is mostly sold combined with an acid-reducing medicine such as rabeprazole, pantoprazole or omeprazole, often as SR capsules.",
+  "uses": [
+   "Nausea and vomiting",
+   "Bloating and fullness with acidity (in combinations)"
+  ],
+  "side": [
+   "Dry mouth",
+   "Headache",
+   "Stomach cramps"
+  ],
+  "cautions": [
+   "It can affect heart rhythm. Tell your doctor about heart problems or other medicines that affect the heart.",
+   "Use the lowest dose for the shortest time your doctor advises.",
+   "Not for people with serious liver problems."
+  ],
+  "faq": [
+   [
+    "What does DSR mean on these capsules?",
+    "It usually means domperidone in a sustained-release form combined with an acid-reducing medicine. It is taken once a day, typically before a meal; follow your doctor’s advice."
+   ],
+   [
+    "Can I take domperidone every day long term?",
+    "Usually it is meant for short use. Talk to your doctor if you need it for more than a week or so."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Domperidone",
+    "https://www.nhs.uk/medicines/domperidone/"
+   ]
+  ]
+ },
+ "ofloxacin": {
+  "name": "Ofloxacin",
+  "cls": "Fluoroquinolone antibiotic",
+  "intro": "Ofloxacin is a fluoroquinolone antibiotic that stops bacteria from copying their DNA. In India it is often combined with ornidazole for stomach infections, or with a cephalosporin.",
+  "uses": [
+   "Urinary tract infections",
+   "Some stomach and gut infections (with ornidazole)",
+   "Some chest and skin infections"
+  ],
+  "side": [
+   "Nausea or loose motions",
+   "Dizziness or headache",
+   "Trouble sleeping"
+  ],
+  "cautions": [
+   "Stop and see a doctor for tendon pain or swelling, especially in the heel.",
+   "Rarely it causes nerve tingling, mood changes or heart rhythm problems.",
+   "Avoid strong sun and tanning; it can make skin burn easily.",
+   "Space it apart from antacids, iron, zinc and calcium."
+  ],
+  "faq": [
+   [
+    "Why do fluoroquinolones carry extra warnings?",
+    "Regulators have warned about rare but lasting side effects on tendons, nerves and mood. Doctors keep them for infections where other antibiotics are less suitable."
+   ],
+   [
+    "Can I stop the antibiotic once I feel better?",
+    "Finish the course your doctor prescribed unless they tell you to stop. Stopping early can let the infection come back and helps bacteria become resistant."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Ofloxacin",
+    "https://medlineplus.gov/druginfo/meds/a691005.html"
+   ],
+   [
+    "NHS: Antibiotics",
+    "https://www.nhs.uk/conditions/antibiotics/"
+   ]
+  ]
+ },
+ "chlorpheniramine": {
+  "name": "Chlorpheniramine",
+  "aka": "Chlorphenamine",
+  "cls": "Antihistamine (older, drowsy type)",
+  "intro": "Chlorpheniramine is an older antihistamine. It dries a runny nose and eases sneezing and itching, and it often causes drowsiness. In India it is mostly found in cough and cold syrups and tablets with other ingredients.",
+  "uses": [
+   "Runny nose and sneezing in colds and allergies",
+   "Itching and hives",
+   "Night-time cough syrups (in combinations)"
+  ],
+  "side": [
+   "Drowsiness",
+   "Dry mouth",
+   "Blurred vision",
+   "Constipation or difficulty passing urine"
+  ],
+  "cautions": [
+   "Do not drive or use machines if you feel drowsy.",
+   "Avoid alcohol and other sedating medicines.",
+   "Ask a doctor first for young children, older adults, and people with glaucoma or prostate problems."
+  ],
+  "faq": [
+   [
+    "Why does this cold medicine make me sleepy?",
+    "Chlorpheniramine is a drowsy antihistamine. If you need to stay alert, ask your pharmacist about a product without it."
+   ],
+   [
+    "Can I take two cold medicines together?",
+    "Check the composition of both first. Many cold medicines share the same ingredients, so taking two can mean a double dose. Ask your pharmacist if you are unsure."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Chlorpheniramine",
+    "https://medlineplus.gov/druginfo/meds/a682543.html"
+   ]
+  ]
+ },
+ "phenylephrine": {
+  "name": "Phenylephrine",
+  "cls": "Decongestant",
+  "intro": "Phenylephrine narrows blood vessels in the nose to ease a blocked nose. In India it is found mainly in cold tablets and syrups combined with paracetamol, an antihistamine or a cough suppressant.",
+  "uses": [
+   "Blocked nose in colds and flu (in combination products)"
+  ],
+  "side": [
+   "Restlessness or nervousness",
+   "Trouble sleeping",
+   "Headache"
+  ],
+  "cautions": [
+   "Ask a doctor first if you have high blood pressure, heart disease, thyroid problems or diabetes.",
+   "Do not use with certain antidepressants (MAO inhibitors).",
+   "Not for young children unless a doctor advises it."
+  ],
+  "faq": [
+   [
+    "Is phenylephrine safe with high blood pressure?",
+    "It can raise blood pressure, so people with high BP or heart disease should ask their doctor before using cold medicines that contain it."
+   ],
+   [
+    "Can I take two cold medicines together?",
+    "Check the composition of both first. Many cold medicines share the same ingredients, so taking two can mean a double dose. Ask your pharmacist if you are unsure."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Phenylephrine",
+    "https://medlineplus.gov/druginfo/meds/a606008.html"
+   ]
+  ]
+ },
+ "levocetirizine": {
+  "name": "Levocetirizine",
+  "cls": "Antihistamine (newer, less drowsy type)",
+  "intro": "Levocetirizine is a newer antihistamine, closely related to cetirizine, that is taken once a day. It is less likely to cause drowsiness than older antihistamines. It is often combined with montelukast for allergies that also affect breathing.",
+  "uses": [
+   "Allergic rhinitis: sneezing, runny or itchy nose and watery eyes",
+   "Hives and skin itching"
+  ],
+  "side": [
+   "Mild drowsiness or tiredness",
+   "Dry mouth",
+   "Headache"
+  ],
+  "cautions": [
+   "Some people still feel sleepy. Check how it affects you before driving.",
+   "The dose may need to change if you have kidney disease.",
+   "Avoid alcohol while taking it."
+  ],
+  "faq": [
+   [
+    "What is the difference between cetirizine and levocetirizine?",
+    "Levocetirizine is the active half of the cetirizine molecule, so it works at a lower dose. Both are taken once a day; your doctor or pharmacist can say which suits you."
+   ],
+   [
+    "Why is levocetirizine combined with montelukast?",
+    "Montelukast works on a different allergy pathway. Doctors use the pair when allergies cause both nose symptoms and wheeze or cough."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Levocetirizine",
+    "https://medlineplus.gov/druginfo/meds/a607056.html"
+   ],
+   [
+    "NHS: Cetirizine",
+    "https://www.nhs.uk/medicines/cetirizine/"
+   ]
+  ]
+ },
+ "dextromethorphan": {
+  "name": "Dextromethorphan",
+  "cls": "Cough suppressant",
+  "intro": "Dextromethorphan calms the cough reflex in the brain. It is meant for a dry, tickly cough, not a chesty cough with phlegm. In India it is sold in syrups, usually combined with an antihistamine and sometimes a decongestant.",
+  "uses": [
+   "Dry cough from colds or throat irritation"
+  ],
+  "side": [
+   "Drowsiness or dizziness",
+   "Nausea",
+   "Constipation"
+  ],
+  "cautions": [
+   "Do not take it with certain antidepressants (MAO inhibitors or SSRIs) without a doctor’s advice.",
+   "Use only the dose on the label; misuse at high doses is dangerous.",
+   "Ask a doctor for a cough lasting more than three weeks, or with fever, blood or breathlessness."
+  ],
+  "faq": [
+   [
+    "Should I use it for a cough with phlegm?",
+    "Usually not. Coughing helps clear phlegm, and a cough suppressant can work against that. Ask your pharmacist which kind of syrup suits your cough."
+   ],
+   [
+    "Can I take two cold medicines together?",
+    "Check the composition of both first. Many cold medicines share the same ingredients, so taking two can mean a double dose. Ask your pharmacist if you are unsure."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Dextromethorphan",
+    "https://medlineplus.gov/druginfo/meds/a682492.html"
+   ]
+  ]
+ },
+ "amlodipine": {
+  "name": "Amlodipine",
+  "cls": "Calcium channel blocker",
+  "intro": "Amlodipine widens blood vessels so the heart pumps blood more easily. It lowers blood pressure and can prevent some kinds of chest pain. It works over 24 hours, so it is taken once a day, often combined with telmisartan or a beta blocker.",
+  "uses": [
+   "High blood pressure",
+   "Angina (chest pain from narrowed heart arteries)"
+  ],
+  "side": [
+   "Swollen ankles",
+   "Flushing or headache",
+   "Tiredness or dizziness"
+  ],
+  "cautions": [
+   "Avoid large amounts of grapefruit juice, which can raise its level.",
+   "Tell your doctor about liver problems.",
+   "Keep taking it even when you feel well, unless your doctor says otherwise."
+  ],
+  "faq": [
+   [
+    "Why do my ankles swell on amlodipine?",
+    "Swelling is a common side effect of this type of medicine. Tell your doctor; they may change the dose or the medicine."
+   ],
+   [
+    "Can amlodipine be taken with telmisartan?",
+    "Yes, and many brands combine the two in one tablet. Your doctor decides the strengths."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Amlodipine",
+    "https://www.nhs.uk/medicines/amlodipine/"
+   ],
+   [
+    "MedlinePlus: Amlodipine",
+    "https://medlineplus.gov/druginfo/meds/a692044.html"
+   ]
+  ]
+ },
+ "montelukast": {
+  "name": "Montelukast",
+  "cls": "Leukotriene receptor antagonist",
+  "intro": "Montelukast blocks leukotrienes, chemicals that narrow the airways and cause swelling in allergies and asthma. It is taken once a day, usually in the evening. In India it is most often combined with levocetirizine or fexofenadine.",
+  "uses": [
+   "Preventing asthma symptoms (not for a sudden attack)",
+   "Allergic rhinitis, often with an antihistamine"
+  ],
+  "side": [
+   "Headache",
+   "Stomach upset",
+   "Upper respiratory infection"
+  ],
+  "cautions": [
+   "It can rarely cause mood changes, bad dreams, sleep problems or depressed thoughts. Stop and see a doctor if these happen.",
+   "It does not relieve an asthma attack. Keep your reliever inhaler with you.",
+   "Keep taking it for asthma even when you feel well, unless told otherwise."
+  ],
+  "faq": [
+   [
+    "Can montelukast stop an asthma attack?",
+    "No. It is a preventer. Use your reliever inhaler for an attack and seek urgent care if it does not help."
+   ],
+   [
+    "Why should I watch for mood changes?",
+    "Regulators have warned of rare effects on mood and behaviour. Family members should also look out for changes, especially in children."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Montelukast",
+    "https://www.nhs.uk/medicines/montelukast/"
+   ],
+   [
+    "MedlinePlus: Montelukast",
+    "https://medlineplus.gov/druginfo/meds/a600014.html"
+   ]
+  ]
+ },
+ "cefalexin": {
+  "name": "Cefalexin",
+  "aka": "Cephalexin",
+  "cls": "Cephalosporin antibiotic (first generation)",
+  "intro": "Cefalexin is an older cephalosporin antibiotic that is widely used for skin and soft-tissue infections. It comes as capsules, dispersible tablets and dry syrup for children.",
+  "uses": [
+   "Skin and wound infections",
+   "Throat and ear infections",
+   "Urinary tract infections",
+   "Bone infections, when a doctor prescribes it"
+  ],
+  "side": [
+   "Loose motions",
+   "Nausea or indigestion",
+   "Stomach pain"
+  ],
+  "cautions": [
+   "Tell your doctor about penicillin or cephalosporin allergy.",
+   "Severe or bloody diarrhoea needs a doctor.",
+   "Shake and store the syrup as the pack says."
+  ],
+  "faq": [
+   [
+    "Is cefalexin the same as cephalexin?",
+    "Yes. Cefalexin is the international name and cephalexin the older spelling still common in India."
+   ],
+   [
+    "Can I stop the antibiotic once I feel better?",
+    "Finish the course your doctor prescribed unless they tell you to stop. Stopping early can let the infection come back and helps bacteria become resistant."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Cefalexin",
+    "https://www.nhs.uk/medicines/cefalexin/"
+   ],
+   [
+    "MedlinePlus: Cephalexin",
+    "https://medlineplus.gov/druginfo/meds/a682733.html"
+   ]
+  ]
+ },
+ "azithromycin": {
+  "name": "Azithromycin",
+  "cls": "Macrolide antibiotic",
+  "intro": "Azithromycin is a macrolide antibiotic that stops bacteria from making proteins. It stays in the body a long time, so courses are short, often three to five days. It comes as tablets and as suspension for children.",
+  "uses": [
+   "Chest and throat infections",
+   "Ear and sinus infections",
+   "Some skin and sexually transmitted infections"
+  ],
+  "side": [
+   "Loose motions",
+   "Nausea or stomach pain",
+   "Headache"
+  ],
+  "cautions": [
+   "Tell your doctor about heart rhythm problems or medicines that affect the heart.",
+   "Tell your doctor about liver problems.",
+   "Space it apart from antacids containing aluminium or magnesium."
+  ],
+  "faq": [
+   [
+    "Why is the azithromycin course so short?",
+    "It stays in body tissues for days after the last dose, so a three- or five-day course keeps working after you stop. Take it exactly as prescribed."
+   ],
+   [
+    "Can I stop the antibiotic once I feel better?",
+    "Finish the course your doctor prescribed unless they tell you to stop. Stopping early can let the infection come back and helps bacteria become resistant."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Azithromycin",
+    "https://www.nhs.uk/medicines/azithromycin/"
+   ],
+   [
+    "MedlinePlus: Azithromycin",
+    "https://medlineplus.gov/druginfo/meds/a697037.html"
+   ]
+  ]
+ },
+ "rabeprazole": {
+  "name": "Rabeprazole",
+  "cls": "Proton pump inhibitor (PPI)",
+  "intro": "Rabeprazole reduces the acid the stomach makes. It is a proton pump inhibitor (PPI), like pantoprazole and omeprazole. In India it is commonly combined with domperidone in SR capsules.",
+  "uses": [
+   "Acidity and heartburn (acid reflux)",
+   "Stomach and duodenal ulcers",
+   "Part of treatment for H. pylori infection"
+  ],
+  "side": [
+   "Headache",
+   "Loose motions or constipation",
+   "Nausea or wind"
+  ],
+  "cautions": [
+   "Take it before a meal, usually in the morning, as your doctor advises.",
+   "Long-term use can lower magnesium and vitamin B12 and may affect bones. Review the need with your doctor.",
+   "See a doctor for difficulty swallowing, weight loss, vomiting blood or black stools."
+  ],
+  "faq": [
+   [
+    "Can I take rabeprazole for a long time?",
+    "Some people need it long term, but many do not. Ask your doctor to review it, as long use has its own risks."
+   ],
+   [
+    "Is rabeprazole better than pantoprazole?",
+    "They work the same way. The best choice depends on your condition, other medicines and your doctor’s advice."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Rabeprazole",
+    "https://medlineplus.gov/druginfo/meds/a699060.html"
+   ],
+   [
+    "NHS: Omeprazole (same class)",
+    "https://www.nhs.uk/medicines/omeprazole/"
+   ]
+  ]
+ },
+ "glimepiride": {
+  "name": "Glimepiride",
+  "cls": "Sulfonylurea (diabetes medicine)",
+  "intro": "Glimepiride makes the pancreas release more insulin to lower blood sugar. In India it is most often combined with metformin, in tablets labelled GP or M, and taken with breakfast or the first main meal.",
+  "uses": [
+   "Type 2 diabetes, usually with metformin, diet and exercise"
+  ],
+  "side": [
+   "Low blood sugar (hypoglycaemia)",
+   "Weight gain",
+   "Nausea"
+  ],
+  "cautions": [
+   "Learn the signs of low sugar (shaking, sweating, hunger, confusion) and keep glucose or sugar handy.",
+   "Do not skip meals after taking it.",
+   "Older adults and people with kidney problems are at higher risk of low sugar."
+  ],
+  "faq": [
+   [
+    "What should I do if my sugar goes low?",
+    "Take something sugary straight away, such as glucose, juice or sugar in water, then eat a snack. Tell your doctor if it happens; the dose may need changing."
+   ],
+   [
+    "What does GP 1 or M1 mean?",
+    "It usually means 1 mg glimepiride with metformin. The metformin strength, such as 500 or 1000 mg, is printed on the pack; Forte often means the higher metformin dose."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Glimepiride",
+    "https://medlineplus.gov/druginfo/meds/a696016.html"
+   ],
+   [
+    "NHS: Medicines for type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/"
+   ]
+  ]
+ },
+ "aceclofenac": {
+  "name": "Aceclofenac",
+  "cls": "Non-steroidal anti-inflammatory drug (NSAID)",
+  "intro": "Aceclofenac is an NSAID closely related to diclofenac. It is widely used in India for pain and swelling in joints and muscles, often combined with paracetamol or serratiopeptidase.",
+  "uses": [
+   "Osteoarthritis and rheumatoid arthritis pain",
+   "Back pain and sprains",
+   "Dental pain"
+  ],
+  "side": [
+   "Indigestion or stomach pain",
+   "Nausea",
+   "Dizziness"
+  ],
+  "cautions": [
+   "Take it with or after food.",
+   "Like other NSAIDs it can cause stomach bleeding and affect the kidneys and heart.",
+   "Not for people with active stomach ulcers or severe heart, kidney or liver disease.",
+   "Do not combine it with another NSAID."
+  ],
+  "faq": [
+   [
+    "Is aceclofenac the same as diclofenac?",
+    "No, but they are close relatives and carry similar warnings. Do not take both together."
+   ],
+   [
+    "Why is it combined with paracetamol?",
+    "Paracetamol adds pain relief in a different way. Count the paracetamol if you take other medicines that contain it."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: NSAIDs",
+    "https://www.nhs.uk/conditions/nsaids/"
+   ],
+   [
+    "NHS: Paracetamol for adults",
+    "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+   ]
+  ]
+ },
+ "metoprolol": {
+  "name": "Metoprolol",
+  "cls": "Beta blocker",
+  "intro": "Metoprolol is a beta blocker. It slows the heart and lowers blood pressure by blocking the effect of adrenaline on the heart. Extended-release metoprolol succinate is taken once a day and is often combined with telmisartan or amlodipine.",
+  "uses": [
+   "High blood pressure",
+   "Angina",
+   "Some heart rhythm problems",
+   "Heart failure, under specialist care"
+  ],
+  "side": [
+   "Tiredness",
+   "Cold hands and feet",
+   "Dizziness",
+   "Slow heartbeat"
+  ],
+  "cautions": [
+   "Do not stop it suddenly; that can bring on chest pain or a heart attack. Your doctor will reduce it slowly.",
+   "Tell your doctor if you have asthma.",
+   "In diabetes it can hide the warning signs of low blood sugar."
+  ],
+  "faq": [
+   [
+    "What is the difference between metoprolol succinate and tartrate?",
+    "Succinate is the slow-release form, taken once a day; tartrate acts for a shorter time. They are not swapped mg for mg without a doctor’s advice."
+   ],
+   [
+    "Can I stop metoprolol if I feel fine?",
+    "Not on your own. Stopping suddenly can be dangerous. Talk to your doctor."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Metoprolol",
+    "https://www.nhs.uk/medicines/metoprolol/"
+   ],
+   [
+    "MedlinePlus: Metoprolol",
+    "https://medlineplus.gov/druginfo/meds/a682864.html"
+   ]
+  ]
+ },
+ "etoricoxib": {
+  "name": "Etoricoxib",
+  "cls": "NSAID (COX-2 inhibitor)",
+  "intro": "Etoricoxib is a COX-2 selective NSAID that eases pain and swelling. It is taken once a day. It may be gentler on the stomach than older NSAIDs, but it carries heart and blood pressure warnings.",
+  "uses": [
+   "Osteoarthritis and rheumatoid arthritis",
+   "Ankylosing spondylitis",
+   "Short-term pain of acute gout"
+  ],
+  "side": [
+   "Swelling of legs or ankles",
+   "Raised blood pressure",
+   "Indigestion",
+   "Dizziness"
+  ],
+  "cautions": [
+   "Not for people with heart disease, past stroke or uncontrolled high blood pressure.",
+   "Your doctor may check blood pressure after you start it.",
+   "Do not take it with other NSAIDs.",
+   "Avoid in pregnancy and breastfeeding unless a doctor advises."
+  ],
+  "faq": [
+   [
+    "Why are there 60, 90 and 120 mg tablets?",
+    "Doctors use different strengths for different conditions; the higher dose is meant only for short use, such as a gout attack. Use the strength prescribed."
+   ],
+   [
+    "Is etoricoxib safer for the stomach?",
+    "It is less likely to cause ulcers than older NSAIDs but not free of the risk, and heart risks matter more with this type."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: NSAIDs",
+    "https://www.nhs.uk/conditions/nsaids/"
+   ],
+   [
+    "NHS: Gout",
+    "https://www.nhs.uk/conditions/gout/"
+   ]
+  ]
+ },
+ "cefuroxime": {
+  "name": "Cefuroxime",
+  "aka": "Cefuroxime axetil",
+  "cls": "Cephalosporin antibiotic (second generation)",
+  "intro": "Cefuroxime is a cephalosporin antibiotic. Cefuroxime axetil tablets are absorbed best when taken after food. It is also combined with clavulanic acid in some Indian brands.",
+  "uses": [
+   "Throat, sinus and ear infections",
+   "Chest infections",
+   "Urinary tract and skin infections"
+  ],
+  "side": [
+   "Loose motions",
+   "Nausea or vomiting",
+   "Headache"
+  ],
+  "cautions": [
+   "Tell your doctor about penicillin or cephalosporin allergy.",
+   "Take tablets with food.",
+   "Severe or bloody diarrhoea needs a doctor."
+  ],
+  "faq": [
+   [
+    "Should cefuroxime be taken with food?",
+    "Yes. Taking cefuroxime axetil tablets after food helps the body absorb more of the medicine."
+   ],
+   [
+    "Can I stop the antibiotic once I feel better?",
+    "Finish the course your doctor prescribed unless they tell you to stop. Stopping early can let the infection come back and helps bacteria become resistant."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Cefuroxime",
+    "https://medlineplus.gov/druginfo/meds/a601206.html"
+   ],
+   [
+    "NHS: Antibiotics",
+    "https://www.nhs.uk/conditions/antibiotics/"
+   ]
+  ]
+ },
+ "sitagliptin": {
+  "name": "Sitagliptin",
+  "cls": "DPP-4 inhibitor (gliptin)",
+  "intro": "Sitagliptin is a gliptin. It raises the body’s own insulin after meals and lowers sugar released by the liver. It rarely causes low sugar on its own and is often combined with metformin or dapagliflozin.",
+  "uses": [
+   "Type 2 diabetes, with diet and exercise, alone or with other diabetes medicines"
+  ],
+  "side": [
+   "Headache",
+   "Cold-like symptoms",
+   "Stomach upset (mostly from the metformin in combinations)"
+  ],
+  "cautions": [
+   "Stop and see a doctor for severe stomach pain that spreads to the back; it can be pancreatitis.",
+   "The dose may need changing in kidney disease.",
+   "Low sugar is more likely when combined with glimepiride or insulin."
+  ],
+  "faq": [
+   [
+    "Why is sitagliptin combined with metformin?",
+    "They lower sugar in different ways. One combined tablet, such as 50/1000, is easier to take than two separate ones."
+   ],
+   [
+    "Does sitagliptin cause weight gain?",
+    "It is generally weight-neutral."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Sitagliptin",
+    "https://www.nhs.uk/medicines/sitagliptin/"
+   ],
+   [
+    "NHS: Medicines for type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/"
+   ]
+  ]
+ },
+ "divalproex": {
+  "name": "Divalproex",
+  "aka": "Divalproex sodium / valproate",
+  "cls": "Anti-epileptic and mood stabiliser",
+  "intro": "Divalproex releases valproic acid in the body. It calms overactive brain signals and is used for epilepsy, bipolar disorder and migraine prevention. In India it comes as once-daily OD or ER tablets.",
+  "uses": [
+   "Epilepsy (several seizure types)",
+   "Mania in bipolar disorder",
+   "Preventing migraine"
+  ],
+  "side": [
+   "Nausea or indigestion",
+   "Tremor",
+   "Weight gain",
+   "Hair thinning"
+  ],
+  "cautions": [
+   "Valproate can seriously harm an unborn baby. Women and girls who could become pregnant need a specialist’s advice and reliable contraception, and must not stop it without talking to their doctor.",
+   "Your doctor will check liver function and blood counts.",
+   "Do not stop it suddenly; seizures can come back."
+  ],
+  "faq": [
+   [
+    "Is divalproex the same as sodium valproate?",
+    "Both become valproic acid in the body, but tablets are not always swapped mg for mg. Only change brands or forms on your doctor’s advice."
+   ],
+   [
+    "Why do OD and ER tablets matter?",
+    "These slow-release tablets keep levels steady with fewer doses. Swallow them whole."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Valproic acid (includes divalproex)",
+    "https://medlineplus.gov/druginfo/meds/a682412.html"
+   ],
+   [
+    "NHS: Sodium valproate",
+    "https://www.nhs.uk/medicines/sodium-valproate/"
+   ]
+  ]
+ },
+ "minoxidil": {
+  "name": "Minoxidil",
+  "cls": "Hair-growth treatment (topical)",
+  "intro": "Minoxidil solution or foam applied to the scalp helps slow hair loss and regrow some hair in pattern baldness. It widens small blood vessels and prolongs the growth phase of hair. Results take months and fade if you stop.",
+  "uses": [
+   "Male and female pattern hair loss"
+  ],
+  "side": [
+   "Scalp itching, dryness or flaking",
+   "Unwanted facial hair if it runs onto the face",
+   "Extra shedding in the first weeks"
+  ],
+  "cautions": [
+   "Use only on a dry, healthy scalp; not on broken or sunburnt skin.",
+   "Wash hands after use and keep it away from eyes.",
+   "Stop and see a doctor for chest pain, fast heartbeat, dizziness or sudden swelling.",
+   "Not for use in pregnancy or breastfeeding."
+  ],
+  "faq": [
+   [
+    "How long does minoxidil take to work?",
+    "Usually three to six months of regular use. Some shedding early on is common."
+   ],
+   [
+    "What happens if I stop using it?",
+    "New hair usually falls out within a few months of stopping."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Minoxidil topical",
+    "https://medlineplus.gov/druginfo/meds/a689003.html"
+   ]
+  ]
+ },
+ "pantoprazole": {
+  "name": "Pantoprazole",
+  "cls": "Proton pump inhibitor (PPI)",
+  "intro": "Pantoprazole lowers stomach acid by blocking the pumps that make it. It is taken before food, usually in the morning. In India it is often combined with domperidone in DSR capsules.",
+  "uses": [
+   "Acidity and heartburn (acid reflux)",
+   "Stomach and duodenal ulcers",
+   "Protecting the stomach when taking NSAIDs",
+   "Part of H. pylori treatment"
+  ],
+  "side": [
+   "Headache",
+   "Loose motions or constipation",
+   "Wind or stomach pain"
+  ],
+  "cautions": [
+   "Swallow tablets whole, before a meal.",
+   "Long-term use can lower magnesium and B12 and may affect bones.",
+   "See a doctor for difficulty swallowing, weight loss, vomiting blood or black stools."
+  ],
+  "faq": [
+   [
+    "Should pantoprazole be taken before or after food?",
+    "Usually about an hour before breakfast, so it is working when food triggers acid."
+   ],
+   [
+    "Can I take it only when I have acidity?",
+    "Some people use it as needed on a doctor’s advice. For ongoing symptoms, ask your doctor what suits you."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Pantoprazole",
+    "https://www.nhs.uk/medicines/pantoprazole/"
+   ],
+   [
+    "MedlinePlus: Pantoprazole",
+    "https://medlineplus.gov/druginfo/meds/a601246.html"
+   ]
+  ]
+ },
+ "methylprednisolone": {
+  "name": "Methylprednisolone",
+  "cls": "Corticosteroid",
+  "intro": "Methylprednisolone is a corticosteroid that calms inflammation and the immune system. Tablets are used for flare-ups of many conditions, usually for a short course that is reduced step by step.",
+  "uses": [
+   "Severe allergies and asthma flare-ups",
+   "Arthritis and other inflammatory conditions",
+   "Some skin, kidney and blood disorders"
+  ],
+  "side": [
+   "Increased appetite and weight gain",
+   "Raised blood sugar",
+   "Mood changes or trouble sleeping",
+   "Indigestion"
+  ],
+  "cautions": [
+   "Do not stop suddenly after more than a few days; your doctor will taper the dose.",
+   "It can raise blood sugar and blood pressure; people with diabetes should check sugars more often.",
+   "It lowers resistance to infection. Report fever or chickenpox or measles exposure.",
+   "Take it with food, in the morning, unless told otherwise."
+  ],
+  "faq": [
+   [
+    "Why must the dose be reduced slowly?",
+    "After a few weeks your body makes less of its own steroid. Stopping suddenly can cause weakness, low blood pressure and other problems."
+   ],
+   [
+    "Is it the same as prednisolone?",
+    "They are related steroids at different strengths: 4 mg methylprednisolone is roughly equal to 5 mg prednisolone. Do not switch without your doctor."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Methylprednisolone",
+    "https://medlineplus.gov/druginfo/meds/a682795.html"
+   ],
+   [
+    "NHS: Prednisolone (related steroid)",
+    "https://www.nhs.uk/medicines/prednisolone/"
+   ]
+  ]
+ },
+ "nortriptyline": {
+  "name": "Nortriptyline",
+  "cls": "Tricyclic antidepressant",
+  "intro": "Nortriptyline is a tricyclic medicine. At low doses it is widely used for nerve pain and to prevent headaches; at higher doses it treats depression. In India it is often combined with pregabalin or gabapentin.",
+  "uses": [
+   "Nerve pain, such as diabetic neuropathy",
+   "Preventing migraine and tension headaches",
+   "Depression"
+  ],
+  "side": [
+   "Dry mouth",
+   "Drowsiness",
+   "Constipation",
+   "Dizziness on standing"
+  ],
+  "cautions": [
+   "Take it at night if it makes you sleepy, and avoid alcohol.",
+   "Do not stop suddenly.",
+   "Tell your doctor about heart problems, glaucoma, prostate problems or epilepsy.",
+   "Seek help quickly for thoughts of self-harm, especially in young people."
+  ],
+  "faq": [
+   [
+    "Why would I get an antidepressant for pain?",
+    "At low doses nortriptyline calms nerve pain signals. It does not mean the doctor thinks the pain is not real."
+   ],
+   [
+    "How long before it helps nerve pain?",
+    "Often one to two weeks or more. Keep taking it as prescribed and review with your doctor."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Nortriptyline",
+    "https://www.nhs.uk/medicines/nortriptyline/"
+   ],
+   [
+    "MedlinePlus: Nortriptyline",
+    "https://medlineplus.gov/druginfo/meds/a682620.html"
+   ]
+  ]
+ },
+ "bisoprolol": {
+  "name": "Bisoprolol",
+  "cls": "Beta blocker",
+  "intro": "Bisoprolol is a beta blocker that acts mainly on the heart. It slows the heartbeat and lowers blood pressure, and is taken once a day. Indian brands combine it with amlodipine or telmisartan.",
+  "uses": [
+   "High blood pressure",
+   "Angina",
+   "Heart failure",
+   "Atrial fibrillation"
+  ],
+  "side": [
+   "Tiredness",
+   "Cold hands and feet",
+   "Dizziness",
+   "Headache"
+  ],
+  "cautions": [
+   "Do not stop it suddenly.",
+   "Tell your doctor if you have asthma or COPD.",
+   "It can mask low blood sugar warning signs in diabetes."
+  ],
+  "faq": [
+   [
+    "Is bisoprolol the same as metoprolol?",
+    "Both are beta blockers, but they differ in dose and how selective they are for the heart. Do not swap them without your doctor."
+   ],
+   [
+    "Can I stop if my blood pressure is normal?",
+    "No, talk to your doctor first. Stopping suddenly can cause chest pain or a fast heartbeat."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Bisoprolol",
+    "https://www.nhs.uk/medicines/bisoprolol/"
+   ]
+  ]
+ },
+ "dapagliflozin": {
+  "name": "Dapagliflozin",
+  "cls": "SGLT2 inhibitor (gliflozin)",
+  "intro": "Dapagliflozin lowers blood sugar by making the kidneys pass extra sugar out in the urine. It is also used to protect the heart and kidneys in some people. Indian brands combine it with metformin or sitagliptin.",
+  "uses": [
+   "Type 2 diabetes",
+   "Heart failure",
+   "Chronic kidney disease"
+  ],
+  "side": [
+   "Genital yeast infections",
+   "Urine infections",
+   "Passing more urine and thirst"
+  ],
+  "cautions": [
+   "Drink enough fluids. Pause it during vomiting, diarrhoea or if you cannot eat, as your doctor advises.",
+   "Rarely it causes ketoacidosis even with normal sugar. Seek help for nausea, vomiting, stomach pain or fast breathing.",
+   "Keep the genital area clean and dry."
+  ],
+  "faq": [
+   [
+    "Why does dapagliflozin make me pass more urine?",
+    "It works by sending extra sugar out through the urine, which takes water with it."
+   ],
+   [
+    "Is it used only for diabetes?",
+    "No. Doctors also prescribe it for heart failure and kidney disease, even without diabetes."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Dapagliflozin",
+    "https://www.nhs.uk/medicines/dapagliflozin/"
+   ],
+   [
+    "NHS: Medicines for type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/"
+   ]
+  ]
+ },
+ "drotaverine": {
+  "name": "Drotaverine",
+  "cls": "Antispasmodic",
+  "intro": "Drotaverine relaxes smooth muscle in the stomach, gut, bile ducts and urinary tract to ease cramping pain. It is common in India, alone or combined with mefenamic acid for period pain.",
+  "uses": [
+   "Stomach and intestinal cramps",
+   "Period cramps (often with mefenamic acid)",
+   "Spasm pain from kidney or gallstones, with a doctor’s care"
+  ],
+  "side": [
+   "Dizziness",
+   "Nausea",
+   "Headache",
+   "Palpitations"
+  ],
+  "cautions": [
+   "See a doctor for severe or constant stomach pain, fever, vomiting or blood in stools; cramps can hide a serious problem.",
+   "Tell your doctor about severe heart, liver or kidney disease.",
+   "It may cause dizziness, so take care with driving."
+  ],
+  "faq": [
+   [
+    "Is drotaverine a painkiller?",
+    "It eases pain caused by muscle spasm, not general pain. For other pain a different medicine may suit better."
+   ],
+   [
+    "Why is it combined with mefenamic acid?",
+    "Mefenamic acid is an NSAID that reduces period pain. Together they act on both cramps and pain."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Stomach ache",
+    "https://www.nhs.uk/conditions/stomach-ache/"
+   ],
+   [
+    "NHS: Period pain",
+    "https://www.nhs.uk/conditions/period-pain/"
+   ]
+  ]
+ },
+ "levetiracetam": {
+  "name": "Levetiracetam",
+  "cls": "Anti-epileptic",
+  "intro": "Levetiracetam is a widely used anti-seizure medicine. It has few interactions with other medicines. It comes as tablets, oral solution and an injection used in hospital.",
+  "uses": [
+   "Focal and generalised epilepsy",
+   "Myoclonic seizures"
+  ],
+  "side": [
+   "Sleepiness and tiredness",
+   "Dizziness",
+   "Irritability or mood changes"
+  ],
+  "cautions": [
+   "Do not stop suddenly; seizures can return.",
+   "Report low mood, anger or thoughts of self-harm to your doctor.",
+   "The dose may need changing in kidney disease."
+  ],
+  "faq": [
+   [
+    "Can I switch levetiracetam brands?",
+    "Usually yes at the same strength, but talk to your doctor first. Some people with epilepsy prefer to stay on one brand."
+   ],
+   [
+    "What if I miss a dose?",
+    "Take it when you remember unless it is nearly time for the next one. Do not double up."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Levetiracetam",
+    "https://www.nhs.uk/medicines/levetiracetam/"
+   ],
+   [
+    "MedlinePlus: Levetiracetam",
+    "https://medlineplus.gov/druginfo/meds/a699059.html"
+   ]
+  ]
+ },
+ "mefenamic acid": {
+  "name": "Mefenamic acid",
+  "cls": "Non-steroidal anti-inflammatory drug (NSAID)",
+  "intro": "Mefenamic acid is an NSAID used mainly for period pain and heavy periods. It is taken for a few days at a time, with food. In India it is combined with paracetamol or drotaverine.",
+  "uses": [
+   "Period pain",
+   "Heavy menstrual bleeding",
+   "Mild to moderate pain for short periods"
+  ],
+  "side": [
+   "Indigestion or stomach pain",
+   "Nausea",
+   "Loose motions"
+  ],
+  "cautions": [
+   "Take it with food and only for a short time.",
+   "Stop it if you get diarrhoea or a rash.",
+   "Not for people with stomach ulcers, kidney disease or asthma made worse by painkillers.",
+   "Do not combine it with another NSAID."
+  ],
+  "faq": [
+   [
+    "When should I start it for period pain?",
+    "Usually at the start of the period or pain. Ask your doctor how long to take it each month."
+   ],
+   [
+    "Is mefenamic acid safe for teenagers?",
+    "It is used for period pain in teenagers on a doctor’s advice, at the right dose."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Mefenamic acid",
+    "https://medlineplus.gov/druginfo/meds/a681028.html"
+   ],
+   [
+    "NHS: NSAIDs",
+    "https://www.nhs.uk/conditions/nsaids/"
+   ]
+  ]
+ },
+ "ornidazole": {
+  "name": "Ornidazole",
+  "cls": "Nitroimidazole anti-infective",
+  "intro": "Ornidazole works against certain parasites and bacteria that grow without oxygen. It is a close relative of metronidazole. In India it is mostly combined with ofloxacin for stomach and gut infections.",
+  "uses": [
+   "Amoebic dysentery and giardia",
+   "Some gut infections with loose motions (with ofloxacin)",
+   "Some gynaecological infections"
+  ],
+  "side": [
+   "Metallic or bitter taste",
+   "Nausea",
+   "Dizziness or headache"
+  ],
+  "cautions": [
+   "Avoid alcohol during the course and for a few days after.",
+   "Tell your doctor about liver disease, epilepsy or nerve problems.",
+   "Most loose motions do not need antibiotics; take them only when prescribed."
+  ],
+  "faq": [
+   [
+    "Is ornidazole the same as metronidazole?",
+    "They belong to the same family and treat similar infections, but they are different medicines at different doses."
+   ],
+   [
+    "Do I need an antibiotic for loose motions?",
+    "Usually not. Fluids and ORS matter most. A doctor decides if an antibiotic is needed."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Metronidazole (related medicine)",
+    "https://www.nhs.uk/medicines/metronidazole/"
+   ],
+   [
+    "NHS: Dysentery",
+    "https://www.nhs.uk/conditions/dysentery/"
+   ]
+  ]
+ },
+ "vildagliptin": {
+  "name": "Vildagliptin",
+  "cls": "DPP-4 inhibitor (gliptin)",
+  "intro": "Vildagliptin is a gliptin, like sitagliptin. It helps the body release insulin after meals. It is common in India, alone or combined with metformin.",
+  "uses": [
+   "Type 2 diabetes, with diet and exercise"
+  ],
+  "side": [
+   "Dizziness",
+   "Headache",
+   "Tremor"
+  ],
+  "cautions": [
+   "Your doctor may check liver tests, especially in the first year.",
+   "Severe stomach pain spreading to the back needs a doctor (pancreatitis).",
+   "The dose may change in kidney disease."
+  ],
+  "faq": [
+   [
+    "Is vildagliptin the same as sitagliptin?",
+    "They are in the same class and work the same way, but doses differ. Do not swap them without your doctor."
+   ],
+   [
+    "Does vildagliptin cause low sugar?",
+    "Rarely on its own. The risk rises when combined with glimepiride or insulin."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Sitagliptin (related gliptin)",
+    "https://www.nhs.uk/medicines/sitagliptin/"
+   ],
+   [
+    "NHS: Medicines for type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/"
+   ]
+  ]
+ },
+ "voglibose": {
+  "name": "Voglibose",
+  "cls": "Alpha-glucosidase inhibitor",
+  "intro": "Voglibose slows the digestion of carbohydrates in the gut, so blood sugar rises less after meals. It is taken just before meals and is combined with metformin or repaglinide in Indian brands.",
+  "uses": [
+   "Type 2 diabetes, to control sugar after meals"
+  ],
+  "side": [
+   "Gas and bloating",
+   "Loose motions",
+   "Stomach discomfort"
+  ],
+  "cautions": [
+   "Take it just before a meal.",
+   "If sugar goes low with combination products, use glucose; plain sugar works more slowly with voglibose.",
+   "Tell your doctor about bowel conditions."
+  ],
+  "faq": [
+   [
+    "Why does voglibose cause gas?",
+    "Undigested carbohydrate reaches the lower gut, where bacteria ferment it. This often eases with time."
+   ],
+   [
+    "What should I take if my sugar goes low?",
+    "Glucose tablets or glucose powder, because voglibose slows how fast ordinary sugar is absorbed."
+   ]
+  ],
+  "sources": [
+   [
+    "MedlinePlus: Acarbose (same class as voglibose)",
+    "https://medlineplus.gov/druginfo/meds/a696015.html"
+   ],
+   [
+    "NHS: Medicines for type 2 diabetes",
+    "https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/"
+   ]
+  ]
+ },
+ "omeprazole": {
+  "name": "Omeprazole",
+  "cls": "Proton pump inhibitor (PPI)",
+  "intro": "Omeprazole was one of the first proton pump inhibitors. It lowers stomach acid for a whole day from a single dose. In India it is sold alone and with domperidone.",
+  "uses": [
+   "Acidity and heartburn",
+   "Stomach and duodenal ulcers",
+   "Part of H. pylori treatment"
+  ],
+  "side": [
+   "Headache",
+   "Stomach pain or wind",
+   "Loose motions or constipation"
+  ],
+  "cautions": [
+   "Take it before a meal.",
+   "It can interact with some medicines, such as clopidogrel. Tell your doctor what you take.",
+   "Long-term use has risks; review the need with your doctor."
+  ],
+  "faq": [
+   [
+    "How is omeprazole different from pantoprazole?",
+    "They work the same way. Omeprazole has more interactions with some medicines, which is one reason a doctor may choose another."
+   ],
+   [
+    "How quickly does it work?",
+    "It usually starts to work within two to three days, and full effect can take a few weeks."
+   ]
+  ],
+  "sources": [
+   [
+    "NHS: Omeprazole",
+    "https://www.nhs.uk/medicines/omeprazole/"
+   ]
+  ]
+ }
+}

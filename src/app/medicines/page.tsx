@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ProductArt } from "@/components/product";
 import { Breadcrumbs, Container, GetAppLink, Heading, Icon } from "@/components/ui";
-import { CATEGORIES, PRODUCTS, productHref } from "@/lib/catalogue";
+import { CATEGORIES, GENERICS, PRODUCTS, genericHref, productHref } from "@/lib/catalogue";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
@@ -35,6 +35,14 @@ export default function Medicines() {
                 <Icon name="chev-r" size={18} className="text-faint sm:hidden" />
               </Link>
             ))}
+          </div>
+        </section>
+
+        <section aria-labelledby="by-generic" className="flex flex-col gap-4 sm:gap-6">
+          <h2 id="by-generic" className="d-h3">Compare by generic name</h2>
+          <div className="pill-list flex flex-wrap gap-2">
+            {GENERICS.map((g) => <Link key={g.key} href={genericHref(g)} className="rounded-full border border-line px-4 py-2 font-medium text-ink-2 hover:border-green hover:text-green">{g.name}</Link>)}
+            <Link href="/generic" className="rounded-full bg-mint-100 px-4 py-2 font-semibold text-green-700">All generic names</Link>
           </div>
         </section>
 

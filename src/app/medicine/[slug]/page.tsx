@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductArt, ProductCard } from "@/components/product";
 import { Badge, Breadcrumbs, Container, Faq, GetAppLink, Icon, JsonLd, Qr } from "@/components/ui";
-import { PRODUCTS, categoryOf, details, inr, isThin, productBySlug, productHref, productSlug, sameSalt, summary, type Details, type Product } from "@/lib/catalogue";
+import { PRODUCTS, categoryOf, details, genericHref, genericsFor, inr, isThin, productBySlug, productHref, productSlug, sameSalt, summary, type Details, type Product } from "@/lib/catalogue";
 import { POPULAR_AREAS } from "@/lib/areas";
 import { postsForProduct } from "@/lib/blog";
 import { qrSvg } from "@/lib/qr";
@@ -64,6 +64,7 @@ export default async function MedicinePage({ params }: Props) {
   const deep = downloadUrl("product");
   const qr = await qrSvg(deep);
   const subs = sameSalt(p).slice(0, 8);
+  const generics = genericsFor(p);
   // The products listed after this one in its category (wrapping round), so every medicine page is linked from
   // about five others instead of every page showing the same first five.
   const others = cat.products.filter((x) => x.id !== p.id && !subs.includes(x));
@@ -106,6 +107,9 @@ export default async function MedicinePage({ params }: Props) {
                 </div>
                 <h1 className="d-h1">{p.name}</h1>
                 {p.comp && p.comp !== p.name && <p className="d-lead text-ink-2">{p.comp}</p>}
+                {generics.length > 0 && (
+                  <p className="text-[15px] text-ink-2">Compare all brands of {generics.map((g, i) => <span key={g.key}>{i > 0 && (i === generics.length - 1 ? " and " : ", ")}<Link href={genericHref(g)} className="font-semibold text-green-700 underline underline-offset-2">{g.name.toLowerCase()}</Link></span>)}</p>
+                )}
                 {!thin && <p className="text-muted">By <span className="font-semibold text-ink-2">{p.brand}</span>{d?.pack ? <> · {d.pack}</> : null}</p>}
                 {p.use && <p className="flex items-center gap-2 text-ink-2"><Icon name="info" size={18} className="text-green-700" />Used for {p.use.replace(/^Treatment of /i, "").toLowerCase()}</p>}
                 <div className="mt-1 flex flex-wrap items-end gap-x-4 gap-y-2 rounded-2xl bg-mint-50 p-4 ring-1 ring-mint-200">
