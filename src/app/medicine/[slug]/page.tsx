@@ -58,6 +58,7 @@ export default async function MedicinePage({ params }: Props) {
   const p = productBySlug((await params).slug);
   if (!p) notFound();
   const d = details(p.id);
+  const updated = d?.updated ? { iso: d.updated, label: new Date(d.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) } : PAGE_UPDATED;
   const cat = categoryOf(p);
   const url = SITE_URL + productHref(p);
   const deep = downloadUrl("product");
@@ -164,16 +165,25 @@ export default async function MedicinePage({ params }: Props) {
                 </section>
               )}
 
-              <section className="not-prose mt-10 flex items-start gap-3 rounded-2xl bg-surface-2 p-4 text-[14px] leading-5 text-muted">
+              {d?.sources && d.sources.length > 0 && (
+                <section aria-labelledby="page-sources" className="not-prose mt-10 rounded-2xl border border-line p-4 text-[14px] leading-6 text-ink-2">
+                  <h2 id="page-sources" className="d-caption font-semibold text-ink">Sources for this page</h2>
+                  <p className="mt-1 text-muted">Written in plain language by the MedMate team from these public medicine references. Pack, price and maker details come from the product listing.</p>
+                  <ul className="mt-2 flex flex-col gap-1">
+                    {d.sources.map(([label, href]) => <li key={href}><a href={href} rel="noopener" className="text-green-700 underline underline-offset-2 hover:text-forest">{label}</a></li>)}
+                  </ul>
+                </section>
+              )}
+              <section className={`not-prose ${d?.sources?.length ? "mt-4" : "mt-10"} flex items-start gap-3 rounded-2xl bg-surface-2 p-4 text-[14px] leading-5 text-muted`}>
                 <Icon name="info" size={18} className="mt-px shrink-0" />
-                <p>This information is for reference only and does not replace advice from your doctor or pharmacist. Do not start, stop or change a medicine without medical advice. Details come from the product’s listing and may differ from the pack you receive; always read the label. <Link href="/editorial-policy" className="font-semibold text-green-700 underline underline-offset-2">How we check our medicine information</Link>.</p>
+                <p>This information is for reference only and does not replace advice from your doctor or pharmacist. Do not start, stop or change a medicine without medical advice. {d?.sources?.length ? "The pack you receive may differ slightly" : "Details come from the product’s listing and may differ from the pack you receive"}; always read the label. <Link href="/editorial-policy" className="font-semibold text-green-700 underline underline-offset-2">How we check our medicine information</Link>.</p>
               </section>
               <section aria-labelledby="sources" className="not-prose mt-4 text-[14px] leading-6 text-ink-2">
                 <h2 id="sources" className="d-caption font-semibold text-ink">Check with official sources</h2>
                 <ul className="mt-1 flex flex-col gap-1">
                   {OFFICIAL_SOURCES.map(([label, href]) => <li key={href}><a href={href} rel="noopener" className="text-green-700 underline underline-offset-2 hover:text-forest">{label}</a></li>)}
                 </ul>
-                <p className="mt-2 text-muted">Page updated <time dateTime={PAGE_UPDATED.iso}>{PAGE_UPDATED.label}</time> · MRP as listed on {MRP_DATE} · Published by MedMate, Bengaluru</p>
+                <p className="mt-2 text-muted">Page updated <time dateTime={updated.iso}>{updated.label}</time> · MRP as listed on {MRP_DATE} · Published by MedMate, Bengaluru</p>
               </section>
             </article>
           </div>
@@ -263,10 +273,10 @@ export default async function MedicinePage({ params }: Props) {
         url,
         name: p.name,
         inLanguage: "en-IN",
-        dateModified: PAGE_UPDATED.iso,
+        dateModified: updated.iso,
         publisher: { "@id": `${SITE_URL}/#org` },
         isPartOf: { "@id": `${SITE_URL}/#website` },
-        citation: OFFICIAL_SOURCES.map(([name, href]) => ({ "@type": "WebPage", name, url: href })),
+        citation: [...(d?.sources ?? []), ...OFFICIAL_SOURCES].map(([name, href]) => ({ "@type": "WebPage", name, url: href })),
         // Listings with only a name and pack get the page details but no product claims.
         ...(thin ? {} : { mainEntity: schema(p, d, url) }),
       }} />

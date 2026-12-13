@@ -37,9 +37,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...POSTS.map((g) => ({ url: `${SITE_URL}/blog/${g.slug}`, lastModified: new Date(g.updated ?? g.date), changeFrequency: "monthly" as const, priority: 0.7 })),
     ...PRODUCTS.filter((p) => !isThin(p)).map((p) => ({
       url: SITE_URL + productHref(p),
-      lastModified: now,
+      lastModified: details(p.id)?.updated ? new Date(details(p.id)!.updated!) : now,
       changeFrequency: "weekly" as const,
-      priority: details(p.id) ? 0.7 : 0.5,
+      priority: details(p.id)?.updated ? 0.8 : details(p.id) ? 0.7 : 0.5,
       ...(p.img ? { images: [SITE_URL + p.img] } : {}),
     })),
   ];

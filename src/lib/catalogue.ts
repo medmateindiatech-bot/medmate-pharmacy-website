@@ -2,6 +2,7 @@
 import catalogue from "./catalogue.json";
 import compliance from "./compliance.json";
 import detailsJson from "./details.json";
+import rewritesJson from "./rewrites.json";
 
 export type Pack = { label: string; color: string; kind?: "box" | "bottle" | "device" };
 export type Product = {
@@ -45,6 +46,9 @@ export type Details = {
   safetyInfo?: string;
   marketer?: string;
   origin?: string;
+  /** Set on pages rewritten in MedMate's own words: the references used, and the date. */
+  sources?: [string, string][];
+  updated?: string;
 };
 
 /** Same compliance overrides as the app (compliance.json), and sample-only items (no brand or composition) stay off the website. */
@@ -54,7 +58,17 @@ export const PRODUCTS = (catalogue as Product[])
   .filter((p) => !HIDDEN.has(p.id) && !compliance.hiddenCategories.includes(p.cat) && p.brand)
   .map((p) => (RX_ONLY.has(p.id) ? { ...p, rx: true } : p));
 const DETAILS = detailsJson as unknown as Record<string, Details>;
-export const details = (id: string): Details | undefined => DETAILS[id];
+/** Own-words rewrites (Dec 2026). The listing's copied text is dropped; only its factual fields (pack, price, maker, class) are kept. */
+const REWRITES = rewritesJson as unknown as Record<string, Details>;
+const FACTUAL = ["pack", "mrp", "facts", "marketer", "origin", "images"] as const;
+export const isRewritten = (id: string) => id in REWRITES;
+export const details = (id: string): Details | undefined => {
+  const r = REWRITES[id];
+  if (!r) return DETAILS[id];
+  const base = DETAILS[id] ?? {};
+  const keep = Object.fromEntries(FACTUAL.filter((k) => k in base).map((k) => [k, (base as Record<string, unknown>)[k]]));
+  return { ...keep, ...r } as Details;
+};
 
 export const slugify = (s: string) =>
   s.toLowerCase().replace(/&/g, " and ").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80).replace(/-+$/, "");
