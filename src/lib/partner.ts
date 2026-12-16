@@ -47,6 +47,8 @@ export const COMPARE: [string, Cell, Cell, Cell, Cell][] = [
   ["“Our Doctor, Your Medicine” teleconsultations", 0, 0, 0, "soon"],
   ["Your customers stay yours", 1, 1, 0, 1],
   ["Customer CRM, refills and loyalty", 0, 0.5, 0, 1],
+  ["Hospital and ward credit (khata)", 0.5, 0.5, 0, 1],
+  ["Local setup and WhatsApp support", 0, 0.5, 0, 1],
   ["One console for walk-in and online orders", 0, 0.5, 0, 1],
 ];
 

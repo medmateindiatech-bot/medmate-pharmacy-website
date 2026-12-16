@@ -5,6 +5,7 @@ import { POSTS } from "@/lib/blog";
 import { ZONES } from "@/lib/areas";
 import { COMPARE, COMPARE_COLS, DEVICES, ECOSYSTEM, FAQS, HERO_LIVE, HERO_SOON, PILLARS, PLANS, STEPS, TOOLKIT, type Cell } from "@/lib/partner";
 import { CIN, COMPANY, GSTIN, SITE_URL, pageMeta } from "@/lib/site";
+import { PARTNER_PAGES } from "@/lib/partner-pages";
 
 export const metadata = {
   ...pageMeta({
@@ -137,6 +138,25 @@ export default function PharmacyPartner() {
                 <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-surface text-green-700"><Icon name={ic} /></span>
                 <span className="flex flex-col gap-1"><h3 className="text-[17px] font-bold leading-6">{t}</h3><p className="text-[15px] leading-6 text-ink-2">{s}</p></span>
               </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Kinds of pharmacy: sub-pages */}
+        <section aria-labelledby="kinds-h" className="flex flex-col gap-8 lg:gap-10">
+          <div className="flex flex-col gap-3 sm:items-center sm:text-center">
+            <p className="d-eyebrow text-green-700">Built for every kind of pharmacy</p>
+            <h2 id="kinds-h" className="d-h2">See how it works for a shop <span className="text-green">like yours</span></h2>
+            <p className="d-lead max-w-[640px] text-ink-2 sm:mx-auto">A single counter, a hospital pharmacy, a chain of branches or a shop getting ready to sell online: each runs differently, so each has its own guide.</p>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {PARTNER_PAGES.map((k) => (
+              <Link key={k.slug} href={`/pharmacy-partner/${k.slug}`} className="lift group flex flex-col gap-3 rounded-2xl border border-line p-5 sm:p-6">
+                <span className="flex size-12 items-center justify-center rounded-xl bg-mint-100 text-green-700"><Icon name={k.icon} size={22} /></span>
+                <h3 className="d-h3 group-hover:text-green-700">{k.label}</h3>
+                <p className="text-[15px] leading-6 text-ink-2">{k.description}</p>
+                <span className="d-caption mt-auto inline-flex items-center gap-1 font-semibold text-green">Read the guide<Icon name="chev-r" size={14} /></span>
+              </Link>
             ))}
           </div>
         </section>

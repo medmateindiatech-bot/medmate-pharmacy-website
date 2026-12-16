@@ -1,3 +1,4 @@
+import { PARTNER_PAGES } from "@/lib/partner-pages";
 import type { MetadataRoute } from "next";
 import { CATEGORIES, GENERICS, PRODUCTS, details, genericHref, isThin, productHref } from "@/lib/catalogue";
 import { POSTS } from "@/lib/blog";
@@ -25,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/medicine-delivery-app", 0.9, "monthly"),
     page("/pharmacy-near-me", 0.9, "monthly"),
     page("/pharmacy-partner", 0.9),
+    ...PARTNER_PAGES.map((p) => page(`/pharmacy-partner/${p.slug}`, 0.8, "monthly")),
     page("/clinic-software", 0.8, "monthly"),
     page("/blog", 0.8, "weekly"),
     page("/bengaluru", 0.9, "weekly"),
