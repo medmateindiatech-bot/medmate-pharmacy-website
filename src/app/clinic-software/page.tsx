@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd } from "@/components/ui";
-import { FAQS, FEATURES, FLOW, FOR_WHOM, HERO_CHECKS, PLANS, RULES, SCREENS } from "@/lib/clinic";
+import { FAQS, FEATURES, FLOW, FOR_WHOM, HERO_CHECKS, PATIENT_STEPS, PLANS, RULES, SCREENS } from "@/lib/clinic";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
@@ -105,6 +105,30 @@ export default function ClinicSoftware() {
               </figure>
             ))}
           </div>
+        </section>
+
+        {/* Patients' phones */}
+        <section id="patients" className="flex scroll-mt-20 flex-col gap-8 overflow-hidden rounded-3xl bg-forest p-6 text-white sm:p-10 lg:gap-12">
+          <div className="grid items-center gap-8 lg:grid-cols-[1fr_1.15fr] lg:gap-12">
+            <div className="flex flex-col gap-4">
+              <p className="d-eyebrow text-gold">For your patients</p>
+              <h2 className="d-h2">Their visit, on their own <span className="text-gold">phone</span></h2>
+              <p className="d-lead text-mint-200">Patients book, check in and follow their place in the queue from a link. They tell the doctor their symptoms while they wait and get a prescription any pharmacy can check. Nothing to install, in English, ಕನ್ನಡ or हिन्दी.</p>
+            </div>
+            <img src="/clinic-software/phone-trio.webp" alt="Three phones showing MedMate Doctor’s patient pages: booking a time, a live token with four people ahead, and the symptoms form" width={1600} height={1375} loading="lazy" decoding="async" className="mx-auto w-full max-w-[560px]" />
+          </div>
+          <ol className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-4 overflow-x-auto px-6 pb-2 sm:-mx-10 sm:scroll-px-10 sm:px-10 lg:mx-0 lg:grid lg:grid-cols-6 lg:overflow-visible lg:px-0 lg:pb-0">
+            {PATIENT_STEPS.map(([file, t, s, alt], i) => (
+              <li key={file} className="flex w-[46%] shrink-0 snap-start flex-col gap-3 sm:w-[30%] lg:w-auto">
+                <img src={`/clinic-software/phone-${file}.webp`} alt={alt} width={640} height={1310} loading="lazy" decoding="async" sizes="(min-width: 1024px) 180px, 46vw" className="w-full drop-shadow-[0_16px_22px_rgb(0_0_0/0.35)]" />
+                <div className="flex flex-col gap-1">
+                  <p className="flex items-center gap-2 font-bold"><span className="flex size-6 items-center justify-center rounded-md bg-gold text-[13px] text-forest">{i + 1}</span>{t}</p>
+                  <p className="d-caption text-mint-200">{s}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <p className="d-caption -mt-2 text-center text-mint-200 lg:-mt-4">The real patient pages of MedMate Doctor · sample data</p>
         </section>
 
         {/* Features */}
@@ -239,7 +263,7 @@ export default function ClinicSoftware() {
         description: "Clinic software for India, coming soon: check-in and queue, vitals, a Doctor Console with prescription safety checks, signed FHIR e-prescriptions, GST billing, appointments, teleconsultation and reports, ready for ABDM.",
         url: `${SITE_URL}/clinic-software`,
         image: `${SITE_URL}/clinic-software/hero-duo.webp`,
-        screenshot: SCREENS.map(([file, , , alt]) => ({ "@type": "ImageObject", url: `${SITE_URL}/clinic-software/${file}.webp`, caption: alt })),
+        screenshot: [...SCREENS.map(([file, , , alt]) => ({ "@type": "ImageObject", url: `${SITE_URL}/clinic-software/${file}.webp`, caption: alt })), ...PATIENT_STEPS.map(([file, , , alt]) => ({ "@type": "ImageObject", url: `${SITE_URL}/clinic-software/phone-${file}.webp`, caption: alt }))],
         publisher: { "@id": `${SITE_URL}/#org` },
         offers: PLANS.filter((p) => p.price != null).map((p) => ({ "@type": "Offer", name: `${p.name} plan`, price: p.price, priceCurrency: "INR", description: `${p.line} Planned launch price per month, plus GST.` })),
       }} />

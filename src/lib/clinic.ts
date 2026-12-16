@@ -32,6 +32,25 @@ export const SCREENS: [string, string, string, string][] = [
     "MedMate Doctor reports: 30-day consultations, patients and collections, consultations per day, and doctors compared side by side"],
 ];
 
+/**
+ * What the patient sees on their own phone, in order (public/clinic-software/phone-*.webp, 640×1310): [file, title, text, alt text].
+ * Nothing to install: each is a page opened from an SMS link or the kiosk QR.
+ */
+export const PATIENT_STEPS: [string, string, string, string][] = [
+  ["book-doctor", "Book", "Pick a doctor and see the fee and next free time.",
+    "Booking page on a phone: choose a doctor, with fees and the next free time for each"],
+  ["appointment-booked", "Booked", "Date, doctor, room and address, in one link.",
+    "Appointment confirmation on a phone: Thursday 11:00 am with Dr. Ananya Rao, room and clinic address"],
+  ["check-in", "Check in", "Scan the kiosk QR and confirm the mobile number.",
+    "Phone check-in: the patient enters their mobile number after scanning the clinic’s QR code"],
+  ["live-token", "Live token", "Their place in the queue and the wait, updated by itself.",
+    "Live token page on a phone: token A-04, four people ahead, about 45 minutes, in English, Kannada or Hindi"],
+  ["symptoms-form", "Symptoms", "Tell the doctor what is wrong while they wait.",
+    "Symptoms form on a phone with fever, headache and body ache selected"],
+  ["prescription-check", "Prescription", "The signed prescription, checkable by any pharmacy.",
+    "Prescription check on a phone: genuine and unchanged, the doctor’s registration and the medicines"],
+];
+
 /** Everything in the software: [icon, title, text]. */
 export const FEATURES: [string, string, string][] = [
   ["rx-doc", "Prescriptions doctors trust", "Examination, several diagnoses with ICD-10 codes, suggestions from the symptoms, and checks for interactions, duplicates, pregnancy, age and maximum doses."],
