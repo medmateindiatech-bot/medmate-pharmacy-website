@@ -13,44 +13,6 @@ export const FLOW: [string, string, string][] = [
   ["clock", "Follow-up", "The follow-up is booked before they leave, with reminders a day and an hour before."],
 ];
 
-/**
- * Real screens of MedMate Doctor on a desktop, with sample data (public/clinic-software/*.webp, 1400×1001):
- * [file, title, text, alt text]. The images are framed screenshots of the actual software, not drawings.
- */
-export const SCREENS: [string, string, string, string][] = [
-  ["doctor-console", "Doctor Console", "The patient you are seeing, who is next and who is waiting. Urgent patients and allergies stand out before you call them in.",
-    "MedMate Doctor Console: the patient in the room, an urgent patient next with high BP flagged, and the waiting list"],
-  ["consultation", "Consultation", "The patient’s own words, the nurse’s vitals and their history on the left. Notes, examination and the prescription on the right, with safety checks as you write.",
-    "A consultation in MedMate Doctor: patient brief with symptoms, vitals and a penicillin allergy warning beside the examination and prescription"],
-  ["dashboard", "Clinic dashboard", "Every station on one screen, with live counts: who is waiting for vitals, in each doctor’s queue, at the desk or due a bill.",
-    "MedMate Doctor dashboard showing the kiosk, nurse station, doctor console, reception desk, billing, lab and teleconsult stations with live counts"],
-  ["patient-record", "Patient record", "Every visit, reading, lab result and bill in one place, with ABHA, long-term conditions and allergy alerts at the top.",
-    "A patient record in MedMate Doctor: ABHA number, diabetes and BP, a sulfa allergy alert and the visit history"],
-  ["billing", "Billing", "GST-ready bills for consultations and procedures, collected by UPI, cash or card. See what is paid and what is still to collect.",
-    "MedMate Doctor billing: today’s collection by UPI, cash and card, paid and pending bills, and a new bill for patients seen today"],
-  ["reports", "Reports", "Consultations, collections, waiting times and no-shows over any period, with each doctor side by side.",
-    "MedMate Doctor reports: 30-day consultations, patients and collections, consultations per day, and doctors compared side by side"],
-];
-
-/**
- * What the patient sees on their own phone, in order (public/clinic-software/phone-*.webp, 640×1310): [file, title, text, alt text].
- * Nothing to install: each is a page opened from an SMS link or the kiosk QR.
- */
-export const PATIENT_STEPS: [string, string, string, string][] = [
-  ["book-doctor", "Book", "Pick a doctor and see the fee and next free time.",
-    "Booking page on a phone: choose a doctor, with fees and the next free time for each"],
-  ["appointment-booked", "Booked", "Date, doctor, room and address, in one link.",
-    "Appointment confirmation on a phone: Thursday 11:00 am with Dr. Ananya Rao, room and clinic address"],
-  ["check-in", "Check in", "Scan the kiosk QR and confirm the mobile number.",
-    "Phone check-in: the patient enters their mobile number after scanning the clinic’s QR code"],
-  ["live-token", "Live token", "Their place in the queue and the wait, updated by itself.",
-    "Live token page on a phone: token A-04, four people ahead, about 45 minutes, in English, Kannada or Hindi"],
-  ["symptoms-form", "Symptoms", "Tell the doctor what is wrong while they wait.",
-    "Symptoms form on a phone with fever, headache and body ache selected"],
-  ["prescription-check", "Prescription", "The signed prescription, checkable by any pharmacy.",
-    "Prescription check on a phone: genuine and unchanged, the doctor’s registration and the medicines"],
-];
-
 /** Everything in the software: [icon, title, text]. */
 export const FEATURES: [string, string, string][] = [
   ["rx-doc", "Prescriptions doctors trust", "Examination, several diagnoses with ICD-10 codes, suggestions from the symptoms, and checks for interactions, duplicates, pregnancy, age and maximum doses."],

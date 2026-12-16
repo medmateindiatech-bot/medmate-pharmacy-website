@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd } from "@/components/ui";
-import { FAQS, FEATURES, FLOW, FOR_WHOM, HERO_CHECKS, PATIENT_STEPS, PLANS, RULES, SCREENS } from "@/lib/clinic";
+import { FAQS, FEATURES, FLOW, FOR_WHOM, HERO_CHECKS, PLANS, RULES } from "@/lib/clinic";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
@@ -51,7 +51,7 @@ export default function ClinicSoftware() {
               <p className="d-lead max-w-[580px] text-mint-200">Check-in, vitals, consult, e-prescription, bill and follow-up, joined up. Built around how Indian clinics really work, and ready for ABDM. <strong className="font-semibold text-white">Launching soon, starting in Bengaluru.</strong> Join early access and your clinic is set up first.</p>
               <div className="flex flex-wrap gap-3">
                 <a href="#early-access" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Get early access<Icon name="chev-r" size={18} /></a>
-                <a href="#screens" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">See the screens</a>
+                <a href="#features" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">See what’s inside</a>
               </div>
               <ul className="grid max-w-[520px] grid-cols-2 gap-2">
                 {HERO_CHECKS.map((t) => <li key={t} className="d-caption flex items-center gap-2 rounded-full bg-white/5 px-3 py-2 font-semibold text-mint-200 ring-1 ring-white/15"><Icon name="check" size={14} className="text-gold" />{t}</li>)}
@@ -87,48 +87,6 @@ export default function ClinicSoftware() {
               </li>
             ))}
           </ol>
-        </section>
-
-        {/* Screens */}
-        <section id="screens" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="See the screens" title="Built for the busy" accent="OPD" lead="These are the real screens of MedMate Doctor on a clinic desktop, shown with sample patients. Big text, clear colours, and the next step always one click away." />
-          <div className="grid gap-5 md:grid-cols-2 lg:gap-6">
-            {SCREENS.map(([file, t, s, alt], i) => (
-              <figure key={file} className="flex flex-col overflow-hidden rounded-3xl border border-line">
-                <div className={`flex justify-center px-5 pt-6 sm:px-8 sm:pt-8 ${i % 2 ? "bg-mint-50" : "bg-surface-2"}`}>
-                  <img src={`/clinic-software/${file}.webp`} alt={alt} width={1400} height={1001} loading="lazy" decoding="async" sizes="(min-width: 768px) 560px, 92vw" className="w-full drop-shadow-[0_18px_24px_rgb(0_0_0/0.18)]" />
-                </div>
-                <figcaption className="flex flex-col gap-1.5 p-5 sm:p-6">
-                  <h3 className="d-h3">{t}</h3>
-                  <p className="text-ink-2">{s}</p>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
-
-        {/* Patients' phones */}
-        <section id="patients" className="flex scroll-mt-20 flex-col gap-8 overflow-hidden rounded-3xl bg-forest p-6 text-white sm:p-10 lg:gap-12">
-          <div className="grid items-center gap-8 lg:grid-cols-[1fr_1.15fr] lg:gap-12">
-            <div className="flex flex-col gap-4">
-              <p className="d-eyebrow text-gold">For your patients</p>
-              <h2 className="d-h2">Their visit, on their own <span className="text-gold">phone</span></h2>
-              <p className="d-lead text-mint-200">Patients book, check in and follow their place in the queue from a link. They tell the doctor their symptoms while they wait and get a prescription any pharmacy can check. Nothing to install, in English, ಕನ್ನಡ or हिन्दी.</p>
-            </div>
-            <img src="/clinic-software/phone-trio.webp" alt="Three phones showing MedMate Doctor’s patient pages: booking a time, a live token with four people ahead, and the symptoms form" width={1600} height={1375} loading="lazy" decoding="async" className="mx-auto w-full max-w-[560px]" />
-          </div>
-          <ol className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-4 overflow-x-auto px-6 pb-2 sm:-mx-10 sm:scroll-px-10 sm:px-10 lg:mx-0 lg:grid lg:grid-cols-6 lg:overflow-visible lg:px-0 lg:pb-0">
-            {PATIENT_STEPS.map(([file, t, s, alt], i) => (
-              <li key={file} className="flex w-[46%] shrink-0 snap-start flex-col gap-3 sm:w-[30%] lg:w-auto">
-                <img src={`/clinic-software/phone-${file}.webp`} alt={alt} width={640} height={1310} loading="lazy" decoding="async" sizes="(min-width: 1024px) 180px, 46vw" className="w-full drop-shadow-[0_16px_22px_rgb(0_0_0/0.35)]" />
-                <div className="flex flex-col gap-1">
-                  <p className="flex items-center gap-2 font-bold"><span className="flex size-6 items-center justify-center rounded-md bg-gold text-[13px] text-forest">{i + 1}</span>{t}</p>
-                  <p className="d-caption text-mint-200">{s}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-          <p className="d-caption -mt-2 text-center text-mint-200 lg:-mt-4">The real patient pages of MedMate Doctor · sample data</p>
         </section>
 
         {/* Features */}
@@ -263,7 +221,6 @@ export default function ClinicSoftware() {
         description: "Clinic software for India, coming soon: check-in and queue, vitals, a Doctor Console with prescription safety checks, signed FHIR e-prescriptions, GST billing, appointments, teleconsultation and reports, ready for ABDM.",
         url: `${SITE_URL}/clinic-software`,
         image: `${SITE_URL}/clinic-software/hero-duo.webp`,
-        screenshot: [...SCREENS.map(([file, , , alt]) => ({ "@type": "ImageObject", url: `${SITE_URL}/clinic-software/${file}.webp`, caption: alt })), ...PATIENT_STEPS.map(([file, , , alt]) => ({ "@type": "ImageObject", url: `${SITE_URL}/clinic-software/phone-${file}.webp`, caption: alt }))],
         publisher: { "@id": `${SITE_URL}/#org` },
         offers: PLANS.filter((p) => p.price != null).map((p) => ({ "@type": "Offer", name: `${p.name} plan`, price: p.price, priceCurrency: "INR", description: `${p.line} Planned launch price per month, plus GST.` })),
       }} />
