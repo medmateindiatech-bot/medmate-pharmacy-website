@@ -120,10 +120,7 @@ export default function ClinicSoftware() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map(([ic, t, s]) => (
               <div key={t} className="flex flex-col gap-3 rounded-2xl border border-line p-5 sm:p-6">
-                <div className="flex items-center justify-between">
-                  <span className="flex size-12 items-center justify-center rounded-xl bg-mint-100 text-green-700"><Icon name={ic} size={22} /></span>
-                  <Soon />
-                </div>
+                <span className="flex size-12 items-center justify-center rounded-xl bg-mint-100 text-green-700"><Icon name={ic} size={22} /></span>
                 <h3 className="d-h3">{t}</h3>
                 <p className="text-ink-2">{s}</p>
               </div>

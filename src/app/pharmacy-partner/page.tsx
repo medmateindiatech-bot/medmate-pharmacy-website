@@ -43,7 +43,7 @@ export default function PharmacyPartner() {
               <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />MedMate Partner console · Pharmacy billing software</p>
               <h1 className="d-hero">Pharmacy billing software for your counter, <span className="text-gold">with your online store next.</span></h1>
               <p className="d-lead max-w-[580px] text-mint-200">The MedMate Partner console runs a neighbourhood chemist’s whole counter: GST billing, stock and expiry, purchases, prescriptions, customers and credit khata, on the laptop, tablet or phone you already have. Your own online store, local delivery and doctor consultations are coming soon in Bengaluru.</p>
-              <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-white"><span className="text-[28px] font-extrabold leading-none tracking-[-0.02em] text-gold">₹499</span><span className="font-semibold">a month after 3 free months.</span><span className="text-mint-200">No setup fee, no lock-in.</span><a href="#pricing" className="font-semibold text-gold underline underline-offset-4 hover:text-white">See all 4 plans</a></p>
+              <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-white"><span className="text-[28px] font-extrabold leading-none tracking-[-0.02em] text-gold">₹499</span><span className="font-semibold">a month after 3 free months.</span><span className="text-mint-200">No setup charge, and you can stop any time.</span><a href="#pricing" className="font-semibold text-gold underline underline-offset-4 hover:text-white">See all 4 plans</a></p>
               <div className="flex flex-wrap gap-3">
                 <a href="#register" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Book a free demo<Icon name="chev-r" size={18} /></a>
                 <a href="#console" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">See the console</a>
@@ -75,8 +75,8 @@ export default function PharmacyPartner() {
         <Container className="flex flex-col gap-8 sm:items-center sm:text-center lg:gap-10">
           <div className="flex flex-col gap-3 sm:items-center">
             <p className="d-eyebrow text-gold">One console. Every screen.</p>
-            <h2 className="d-h2">Runs on the devices you already have</h2>
-            <p className="d-lead max-w-[640px] text-mint-200">The full ERP on your desktop, a fast counter on the tablet, and the whole shop in your pocket. Same data, everywhere, live.</p>
+            <h2 className="d-h2">Works on the laptop, tablet and phone in your shop</h2>
+            <p className="d-lead max-w-[640px] text-mint-200">The back office on your laptop, quick billing on a tablet at the counter, and the whole shop on your phone. Every screen shows the same numbers, updated as you sell.</p>
           </div>
           <div className="relative w-full max-w-[960px]">
             <img src="/partner/console-tablet.webp" alt="MedMate Partner console on a tablet at the pharmacy counter" width={1100} height={723} loading="lazy" className="mx-auto w-[86%] drop-shadow-[0_30px_40px_rgb(0_0_0/0.45)]" />
@@ -99,7 +99,7 @@ export default function PharmacyPartner() {
             {([
               ["tag", "You set your prices", "Your shop decides its prices, always within MRP, online and at the counter."],
               ["user", "Your brand, your customers", "Your shop name on the app; every customer stays yours."],
-              ["phone", "No new hardware", "Runs on the laptop, tablet or phone you already have."],
+              ["phone", "No new hardware", "Use the laptop, tablet or phone already in your shop."],
               ["check", "Staff learn it in a day", "We migrate your data and train your team on WhatsApp or on-site."],
             ] as const).map(([ic, t, s]) => (
               <li key={t} className="flex flex-col gap-2 rounded-2xl border border-line p-4 sm:gap-3 sm:p-5">
@@ -113,7 +113,7 @@ export default function PharmacyPartner() {
 
         {/* Everything in one place */}
         <section id="features" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="Everything in one place" title="Run the whole pharmacy, not five" accent="apps" lead="Walk-in billing, online orders, prescriptions, inventory and credit: one console instead of a drawer full of registers, and no aggregator taking your customers. Your online store and local delivery are launching soon." />
+          <Heading center eyebrow="Everything in one place" title="One console for the whole" accent="pharmacy" lead="Walk-in billing, online orders, prescriptions, inventory and credit in one place, instead of a drawer full of registers, and no aggregator taking your customers." />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {PILLARS.map(([ic, t, s, status]) => (
               <div key={t} className="flex flex-col gap-3 rounded-2xl border border-line p-5 sm:p-6">
@@ -130,7 +130,7 @@ export default function PharmacyPartner() {
 
         {/* Toolkit */}
         <section className="flex flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="The complete toolkit" title="Every tool your counter" accent="needs" lead="Billing, stock, purchases, reports and compliance, for a retail counter or a hospital pharmacy, all in one console. No add-ons, no extra logins." />
+          <Heading center eyebrow="The complete toolkit" title="Every tool your counter" accent="needs" lead="Whether you run a street-corner shop or a hospital pharmacy, billing, stock, buying, reports and legal records sit in the same console, with one login and nothing extra to buy." />
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {TOOLKIT.map(([ic, t, s]) => (
               <div key={t} className="flex gap-3 rounded-2xl bg-mint-50 p-4 ring-1 ring-mint-200 sm:gap-4 sm:p-5">
@@ -143,7 +143,7 @@ export default function PharmacyPartner() {
 
         {/* How it works */}
         <section id="how" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="How it works" title="Live in about a" accent="week" lead="No big migration project and no upfront cost. We do the heavy lifting, and your staff learns it in a day." />
+          <Heading center eyebrow="How it works" title="Live in about a" accent="week" lead="There is no long migration and nothing to pay upfront. We set everything up, and most staff are comfortable with it after a day." />
           <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {STEPS.map(([ic, t, s], i) => (
               <li key={t} className="flex gap-4 rounded-2xl border border-line p-4 sm:flex-col sm:gap-3 sm:p-6">
@@ -183,7 +183,7 @@ export default function PharmacyPartner() {
               </tbody>
             </table>
           </div>
-          <p className="d-caption text-center text-muted">Your online store and delivery are launching soon in Bengaluru. Set up the console now and go live the day they open. Read the full guide: <Link href="/blog/pharmacy-software-vs-online-pharmacy-vs-delivery-apps" className="font-semibold text-green underline underline-offset-2">local pharmacy, online pharmacy or delivery app?</Link></p>
+          <p className="d-caption text-center text-muted">Set up the console now and your shop is ready for online orders the day they open in Bengaluru. Read the full guide: <Link href="/blog/pharmacy-software-vs-online-pharmacy-vs-delivery-apps" className="font-semibold text-green underline underline-offset-2">local pharmacy, online pharmacy or delivery app?</Link></p>
         </section>
 
         {/* Who is behind MedMate: only facts we can show */}
@@ -200,7 +200,7 @@ export default function PharmacyPartner() {
               ["CIN", CIN],
               ["GSTIN", GSTIN],
               ["Founder", "Roni Paul"],
-              ["Your data", "Encrypted daily backups, and you can export everything any time"],
+              ["Your data", "Backed up and encrypted every day; download your records whenever you want"],
               ["Drug licences", "Your shop keeps its own licence; MedMate never holds stock"],
             ] as [string, string][]).map(([k, v]) => (
               <div key={k} className="flex flex-col gap-1 rounded-2xl bg-surface p-4 ring-1 ring-line"><dt className="d-caption font-semibold uppercase tracking-wide text-muted">{k}</dt><dd className="text-[15px] font-medium text-ink">{k === "Founder" ? <><a href="https://ronipaul.com" className="text-green underline underline-offset-2">Roni Paul</a>, who grew up in a family that runs a pharmacy and a drug-distribution business</> : v}</dd></div>
@@ -210,7 +210,7 @@ export default function PharmacyPartner() {
 
         {/* Pricing */}
         <section id="pricing" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
-          <Heading center eyebrow="Simple pricing" title="Plans that grow with your" accent="pharmacy" lead="First 3 months free on every plan. No setup fee and no lock-in: upgrade or cancel any time, and your data always stays yours. Save up to ₹4,300 a year with yearly billing." />
+          <Heading center eyebrow="Simple pricing" title="Plans that grow with your" accent="pharmacy" lead="Every plan is free for the first 3 months. There is no setup charge and no contract: move up a plan or stop whenever you like, and your records stay yours. Paying yearly saves up to ₹4,300." />
           <div className="grid gap-4 pt-2 md:grid-cols-2 lg:grid-cols-4">
             {PLANS.map((p) => (
               <div key={p.name} className={`relative flex flex-col gap-4 rounded-3xl p-5 sm:p-6 ${p.popular ? "bg-forest text-white shadow-sh3" : "border border-line"}`}>
@@ -232,7 +232,7 @@ export default function PharmacyPartner() {
           <div className="flex flex-col items-start justify-between gap-4 rounded-3xl bg-mint-50 p-5 ring-1 ring-mint-200 sm:p-6 md:flex-row md:items-center">
             <div className="flex flex-col gap-1">
               <h3 className="d-h3">Running two or more branches?</h3>
-              <p className="max-w-[720px] text-ink-2">A custom plan for multi-branch pharmacies and chains: one dashboard across every location, stock transfers between shops, per-branch logins and pricing, consolidated reports and priority onboarding.</p>
+              <p className="max-w-[720px] text-ink-2">We price chains separately. You get one dashboard for every branch, stock transfers between shops, separate logins and prices for each branch, combined reports and faster onboarding.</p>
             </div>
             <a href="#register" data-plan="Multi-branch" className="press d-btn inline-flex h-12 shrink-0 items-center justify-center rounded-xl bg-green px-5 text-white hover:bg-green-700 max-sm:w-full">Get a custom quote</a>
           </div>
@@ -261,7 +261,7 @@ export default function PharmacyPartner() {
             <h2 id="register-h" className="d-h2">Own the future of pharmacy in your <span className="text-green">neighbourhood</span></h2>
             <p className="text-ink-2">Run your whole shop on one console today, and be first live when local delivery opens. Tell us about your shop and we will set up a 20-minute demo on WhatsApp or at your counter.</p>
             <ul className="flex flex-col gap-2 text-ink-2">
-              {["Free to start: first 3 months free", "Live in about 7 days, data migrated for you", "No setup fee, no lock-in"].map((t) => <li key={t} className="flex items-center gap-2"><Icon name="check" size={16} className="text-green" />{t}</li>)}
+              {["Free to start: first 3 months free", "Live in about 7 days, data migrated for you", "No setup charge, stop any time"].map((t) => <li key={t} className="flex items-center gap-2"><Icon name="check" size={16} className="text-green" />{t}</li>)}
             </ul>
           </div>
           {/* Netlify Forms collects submissions on the live site (Netlify → Forms). It does not submit on the local dev server. */}
@@ -291,7 +291,7 @@ export default function PharmacyPartner() {
 
         {/* FAQ */}
         <section className="grid gap-6 lg:grid-cols-[1fr_1.6fr] lg:gap-10">
-          <Heading eyebrow="Questions" title="Everything you might" accent="ask" lead="Anything else? Book a demo and ask us on the call." />
+          <Heading eyebrow="Questions" title="What chemists usually" accent="ask" lead="Anything else? Book a demo and ask us on the call." />
           <Faq items={FAQS} />
         </section>
 

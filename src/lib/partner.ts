@@ -18,22 +18,22 @@ export const PILLARS: [string, string, string, "soon" | "live"][] = [
 ];
 
 export const TOOLKIT: [string, string, string][] = [
-  ["card", "GST billing & POS", "Fast counter billing with correct CGST/SGST splits, printable and shareable invoices, and loose-strip selling."],
-  ["box", "Inventory & stock alerts", "Batch-wise stock with FEFO dispensing. Near-expiry batches and low-stock items are flagged in advance, so nothing lapses or runs out."],
-  ["bag", "Purchases & goods inward", "Enter a distributor bill and stock updates itself; input GST credit is tracked automatically."],
-  ["refill", "Auto reorder & POs", "Low-stock lists grouped by distributor: review and send purchase orders in a couple of clicks."],
-  ["pin", "Rack & bin locations", "Map every medicine to a shelf code, so staff read it on screen and walk straight to the spot."],
-  ["tag", "Barcode & batch billing", "Scan a strip to pick the exact batch: accurate expiry, pricing and stock deduction every time."],
-  ["percent", "Reports & GST filing", "Sales, profit, dead stock and a ready GST P&L, shared straight to your CA or accountant."],
-  ["rx-doc", "Prescription queue", "Receive, verify and dispense e-prescriptions with a compliant Schedule H workflow."],
-  ["heart", "Hospital & ward module", "Wards, admissions, bed maps and bill-to-hospital credit, for pharmacies inside hospitals."],
+  ["card", "GST billing & POS", "Bill a customer in seconds. CGST and SGST are split for you, invoices can be printed or sent on WhatsApp, and you can sell loose tablets from a strip."],
+  ["box", "Inventory & stock alerts", "Stock is tracked batch by batch, and the earliest expiry goes out first. You get a warning well before a batch expires or a fast-moving item runs short."],
+  ["bag", "Purchases & goods inward", "Type in a distributor’s bill once: the stock goes up on its own and the GST you paid is kept aside as input credit."],
+  ["refill", "Auto reorder & POs", "When stock runs low, the console builds a shortlist for each distributor. Check it, then send the purchase order with a couple of taps."],
+  ["pin", "Rack & bin locations", "Give each medicine a shelf code. Staff see the code on screen and pick the item without searching."],
+  ["tag", "Barcode & batch billing", "Scan the strip and the right batch is chosen for you, so the expiry date, price and stock count stay correct."],
+  ["percent", "Reports & GST filing", "See what sold, what you earned and what is sitting unsold, then send the GST figures to your accountant in one tap."],
+  ["rx-doc", "Prescription queue", "E-prescriptions land in one queue where your pharmacist checks and dispenses them, with Schedule H records kept as the law requires."],
+  ["heart", "Hospital & ward module", "For pharmacies inside a hospital: ward-wise indents, admissions, a bed view and credit billing to the hospital account."],
 ];
 
 export const STEPS: [string, string, string][] = [
-  ["phone", "Book a free demo", "A 20-minute WhatsApp or on-site walkthrough. We map your shop, stock and billing needs."],
-  ["box", "We set you up", "Your catalogue, GST details and staff logins go live in about 7 days. We migrate your existing data."],
-  ["card", "Go live on the console", "Billing, inventory, CRM and credit switch on from day one. Your online store and delivery go live the day we launch in Bengaluru, so you are ready first."],
-  ["percent", "Grow with insights", "Reorder smarter, cut expiry losses and win repeat patients with reminders and offers."],
+  ["phone", "Book a free demo", "We spend about 20 minutes with you on a WhatsApp video call or at your counter, and note how your shop bills, stocks and buys today."],
+  ["box", "We set you up", "We load your catalogue, GST details and staff logins, and move your old records across. Most shops are ready in about a week."],
+  ["card", "Go live on the console", "From the first day you bill, track stock, keep customer records and give credit on the console. When online orders open in Bengaluru, your store is switched on the same day."],
+  ["percent", "Grow with insights", "Use the reports to reorder better, write off less expired stock and bring patients back with refill reminders."],
 ];
 
 /** Comparison: 1 = yes, 0 = no, 0.5 = partly, "soon" = coming soon. Columns: paper register, generic software, e-pharmacy / dark store, MedMate. */
@@ -52,27 +52,27 @@ export const COMPARE: [string, Cell, Cell, Cell, Cell][] = [
 
 export type Plan = { name: string; price: number; line: string; plus?: string; features: string[]; popular?: boolean };
 export const PLANS: Plan[] = [
-  { name: "Essential", price: 499, line: "Your shop, online: the essentials, done right.", features: ["Business dashboard", "Billing & GST invoices", "Sales history", "Inventory with expiry and restock alerts", "Purchase entry", "Online store (at launch)", "2 user logins"] },
+  { name: "Essential", price: 499, line: "Billing, stock and an online store to start with.", features: ["Business dashboard", "Billing & GST invoices", "Sales history", "Inventory with expiry and restock alerts", "Purchase entry", "Online store (at launch)", "2 user logins"] },
   { name: "Care", price: 799, line: "Keep every patient close.", plus: "Essential", features: ["Prescriptions & customers", "Credit khata", "WhatsApp reminders & invoices", "Email support", "Up to 2 user logins"] },
-  { name: "Growth", price: 1299, line: "Run and grow like a pro.", plus: "Care", popular: true, features: ["Reports & insights", "CRM & CA sharing", "Reorder & distributors", "Up to 3 user logins"] },
-  { name: "Flagship", price: 1799, line: "The complete pharmacy, front to back.", plus: "Growth", features: ["Hospital billing & ward indents", "Self-order kiosk", "Rack & location", "Priority support", "3 to 4 user logins"] },
+  { name: "Growth", price: 1299, line: "Reports and reordering for a busy counter.", plus: "Care", popular: true, features: ["Reports & insights", "CRM & CA sharing", "Reorder & distributors", "Up to 3 user logins"] },
+  { name: "Flagship", price: 1799, line: "Every module, including hospital billing.", plus: "Growth", features: ["Hospital billing & ward indents", "Self-order kiosk", "Rack & location", "Priority support", "3 to 4 user logins"] },
 ];
 
 export const ECOSYSTEM: [string, string, string, "Live" | "Rolling out" | "Coming soon"][] = [
-  ["box", "Distributor & pharma catalogues", "Live product masters, MRP, pack sizes and HSN codes from distributors and manufacturers, so you never key in a medicine by hand.", "Rolling out"],
-  ["shield", "Insurance & cashless claims", "Claim-ready invoices and cashless billing for government health schemes and private insurers, so patients pay less and you are reimbursed faster.", "Coming soon"],
+  ["box", "Distributor & pharma catalogues", "Medicine names, MRP, pack sizes and HSN codes arrive ready-made from distributors and companies, so your staff do not type them in.", "Rolling out"],
+  ["shield", "Insurance & cashless claims", "Invoices set up for government health schemes and private insurers, so cashless patients pay less at your counter and your claims clear sooner.", "Coming soon"],
   ["upi", "Payments & UPI", "Take UPI, cards and cash at the counter, reconciled automatically into the day’s sales, with online collection ready for your store.", "Live"],
   ["id", "Compliance & data safety", "GST-ready invoicing, a Schedule H workflow, daily encrypted backups and role-based access. Your records are yours to export any time.", "Live"],
 ];
 
 export const FAQS: [string, string][] = [
-  ["How long does setup take?", "Most pharmacies are live in about 7 days. We migrate your existing stock, distributor list and GST details, then train your staff on WhatsApp or on-site."],
-  ["Do I need to buy new hardware?", "No. The console runs on any laptop, tablet or phone you already have: desktop for the full ERP, tablet at the counter, phone on the move. A basic thermal printer is all you need for bills."],
+  ["How long does setup take?", "About a week for most shops. We move your current stock, distributors and GST details into the console, then train your staff over WhatsApp or in person."],
+  ["Will I have to buy new computers or devices?", "No. Use the laptop, tablet or phone you have now: the laptop for the full back office, a tablet at the counter and your phone when you are away from the shop. For printed bills, an ordinary thermal printer is enough."],
   ["How much does the Partner console cost?", "Plans start at ₹499 a month (Essential) and go up to ₹1,799 a month (Flagship). Every plan is free for the first 3 months, with no setup fee and no lock-in. Pharmacies with two or more branches get a custom quote."],
-  ["Is my data safe and GST-compliant?", "Yes. Invoices are GST-ready, data is encrypted and backed up daily, and you can export everything any time. We are working towards ISO 27001 and DPDP Act compliance."],
-  ["Can I keep my current suppliers?", "Yes. The console manages purchases, batches and reorders with your existing distributors, with one-tap reorder when stock runs low."],
+  ["Is my shop’s data safe, and are the invoices GST-compliant?", "Yes. Every invoice follows GST rules, your records are encrypted and backed up each day, and you can download all of it whenever you like. We are working towards ISO 27001 and DPDP Act compliance."],
+  ["Can I keep buying from my current distributors?", "Yes. You keep your distributors. The console simply records what you buy from them, tracks each batch and prepares the next order when stock runs low."],
   ["Can a neighbourhood pharmacy sell medicines online without building its own app?", "Yes. The MedMate Partner console gives your shop an online store under its own name, launching soon in Bengaluru, so you do not need to build or market an app. You keep your drug licence and your customers, your pharmacist checks every prescription before an order is packed, and orders arrive at your counter at your prices."],
   ["How does the online store work?", "Your online store is part of every plan and is launching soon in Bengaluru. Set up the console now and your shop goes live online the day it opens. Orders come straight to your counter at your prices, and every customer stays yours. We walk you through how online orders work in your free demo."],
-  ["How does delivery work?", "Delivery is coming soon. When it launches you can assign your own staff or use the shared MedMate rider network, with live tracking and OTP handover on every order."],
+  ["How does delivery work?", "Delivery starts with our Bengaluru launch. You can send orders with your own staff or with MedMate riders, and each one is tracked live and handed over with an OTP."],
   ["Which areas do you cover?", "We are onboarding chemists across Bengaluru: south, east, north, west, central and greater Bengaluru, and expanding across Karnataka. Book a demo and we will tell you your area’s status."],
 ];

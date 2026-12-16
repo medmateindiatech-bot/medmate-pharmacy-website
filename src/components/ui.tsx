@@ -104,9 +104,9 @@ export function StoreButtons({ dark = false, from }: { dark?: boolean; from: str
             <span className="flex flex-col leading-none"><span className="text-[10px] font-medium opacity-80">{s.top}</span><span className="text-[14px] font-bold sm:text-[15px]">{s.name}</span></span>
           </a>
         ) : (
-          <span key={s.name} className={`${base} opacity-90`} aria-label={`${s.name}: coming soon`}>
+          <span key={s.name} className={`${base} opacity-90`} aria-label={`${s.name} app: launching with our Bengaluru service`}>
             {s.glyph}
-            <span className="flex flex-col leading-none"><span className="text-[10px] font-medium opacity-80">Coming soon on</span><span className="text-[14px] font-bold sm:text-[15px]">{s.name}</span></span>
+            <span className="flex flex-col leading-none"><span className="text-[10px] font-medium opacity-80">Launching on</span><span className="text-[14px] font-bold sm:text-[15px]">{s.name}</span></span>
           </span>
         ),
       )}

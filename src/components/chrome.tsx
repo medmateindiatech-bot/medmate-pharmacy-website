@@ -98,7 +98,7 @@ function Areas() {
     <section aria-labelledby="areas-footer-h" className="border-b border-white/10">
       <Container className="flex flex-col gap-6 py-10 lg:py-12">
         <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 id="areas-footer-h" className="text-[20px] font-bold">Coming soon across <span className="text-gold">Bengaluru</span></h2>
+          <h2 id="areas-footer-h" className="text-[20px] font-bold">Our launch areas across <span className="text-gold">Bengaluru</span></h2>
           <Link href="/bengaluru" className="d-caption inline-flex min-h-11 items-center font-semibold text-mint-200 underline underline-offset-4 hover:text-white sm:min-h-0">All {total} areas and pincodes</Link>
         </div>
         <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:gap-10">
