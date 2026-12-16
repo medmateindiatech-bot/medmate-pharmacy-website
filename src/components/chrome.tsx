@@ -23,6 +23,8 @@ const SUB: Record<string, [string, string, string][]> = {
   "/pharmacy-partner": [
     ["store", "Pharmacy software: features and pricing", "/pharmacy-partner"],
     ...PARTNER_PAGES.map((p) => [p.icon, p.label, `/pharmacy-partner/${p.slug}`] as [string, string, string]),
+    ["play", "Watch the demo video", "/pharmacy-partner#demo"],
+    ["video", "Partner testimonials", "/pharmacy-partner#stories"],
     ["check", "Book a free demo", "/pharmacy-partner#register"],
   ],
 };

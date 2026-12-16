@@ -6,6 +6,7 @@ import { ZONES } from "@/lib/areas";
 import { COMPARE, COMPARE_COLS, DEVICES, ECOSYSTEM, FAQS, HERO_LIVE, HERO_SOON, PILLARS, PLANS, STEPS, TOOLKIT, type Cell } from "@/lib/partner";
 import { CIN, COMPANY, GSTIN, SITE_URL, pageMeta } from "@/lib/site";
 import { PARTNER_PAGES } from "@/lib/partner-pages";
+import { DEMO_VIDEO, OWNER_STORIES, ytEmbed, ytThumb } from "@/lib/videos";
 
 export const metadata = {
   ...pageMeta({
@@ -90,6 +91,48 @@ export default function PharmacyPartner() {
       </section>
 
       <Container className="flex flex-col gap-16 py-14 lg:gap-28 lg:py-24">
+        {/* Demo video */}
+        <section id="demo" aria-labelledby="demo-h" className="grid scroll-mt-20 items-start gap-6 lg:grid-cols-[1.6fr_1fr] lg:gap-10">
+          <div className="overflow-hidden rounded-3xl bg-forest ring-1 ring-line">
+            {DEMO_VIDEO.youtubeId ? (
+              <iframe src={ytEmbed(DEMO_VIDEO.youtubeId)} title={DEMO_VIDEO.title} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen className="aspect-video w-full" />
+            ) : (
+              <div className="relative">
+                <img src={DEMO_VIDEO.poster} alt="MedMate Partner console demo video: billing, GST and expiry" width={1280} height={720} loading="lazy" className="aspect-video w-full object-cover" />
+                <div className="absolute inset-0 flex items-center justify-center bg-forest/35">
+                  <span className="flex items-center gap-3 rounded-full bg-white/95 py-2 pl-2 pr-5 font-semibold text-forest shadow-lg">
+                    <span className="flex size-11 items-center justify-center rounded-full bg-gold text-forest"><Icon name="play" size={20} fill /></span>Demo video coming soon
+                  </span>
+                </div>
+              </div>
+            )}
+          </div>
+          <div className="flex flex-col gap-4">
+            <p className="d-eyebrow text-green-700">Watch the demo · {DEMO_VIDEO.length}</p>
+            <h2 id="demo-h" className="d-h2">See the whole console, <span className="text-green">screen by screen</span></h2>
+            <p className="text-ink-2">A real pharmacy account, from the first bill of the day to the GST report at month-end. Jump to the part you care about:</p>
+            <ol className="flex flex-col divide-y divide-line rounded-2xl border border-line">
+              {DEMO_VIDEO.chapters.map(([t, label]) => (
+                <li key={t}>
+                  {DEMO_VIDEO.youtubeId ? (
+                    <a href={`https://www.youtube.com/watch?v=${DEMO_VIDEO.youtubeId}&t=${t.split(":").reduce((a, b) => a * 60 + Number(b), 0)}s`} target="_blank" rel="noopener" className="flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-mint-50"><span className="w-10 font-mono text-[13px] text-green-700">{t}</span>{label}</a>
+                  ) : (
+                    <span className="flex items-center gap-3 px-4 py-2.5 text-[15px] text-ink-2"><span className="w-10 font-mono text-[13px] text-muted">{t}</span>{label}</span>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </div>
+          {DEMO_VIDEO.youtubeId && DEMO_VIDEO.uploadDate && (
+            <JsonLd data={{
+              "@context": "https://schema.org", "@type": "VideoObject", name: DEMO_VIDEO.title, description: DEMO_VIDEO.description,
+              thumbnailUrl: [ytThumb(DEMO_VIDEO.youtubeId)], uploadDate: DEMO_VIDEO.uploadDate,
+              embedUrl: ytEmbed(DEMO_VIDEO.youtubeId), contentUrl: `https://www.youtube.com/watch?v=${DEMO_VIDEO.youtubeId}`,
+              publisher: { "@id": `${SITE_URL}/#org` },
+            }} />
+          )}
+        </section>
+
         {/* The chemist behind the counter */}
         <section className="grid items-start gap-8 lg:grid-cols-[1fr_1.1fr] lg:gap-12">
           <div className="flex flex-col gap-6">
@@ -204,6 +247,39 @@ export default function PharmacyPartner() {
             </table>
           </div>
           <p className="d-caption text-center text-muted">Set up the console now and your shop is ready for online orders the day they open in Bengaluru. Read the full guide: <Link href="/blog/pharmacy-software-vs-online-pharmacy-vs-delivery-apps" className="font-semibold text-green underline underline-offset-2">local pharmacy, online pharmacy or delivery app?</Link></p>
+        </section>
+
+        {/* Owner stories: real, recorded owners only (src/lib/videos.ts) */}
+        <section id="stories" aria-labelledby="stories-h" className="flex scroll-mt-20 flex-col gap-8">
+          <Heading center eyebrow="Testimonials" title="Testimonial of our" accent="Partners" lead="Pharmacy owners who run their counter on MedMate, in their own words." />
+          <div className="grid gap-4 md:grid-cols-3">
+            {OWNER_STORIES.map((v, i) => v.youtubeId ? (
+              <figure key={v.youtubeId} className="flex flex-col overflow-hidden rounded-2xl border border-line">
+                <iframe src={ytEmbed(v.youtubeId)} title={v.title || `${v.name}, ${v.shop}`} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen className={`w-full ${v.vertical ? "aspect-[9/16]" : "aspect-video"}`} />
+                <figcaption className="flex flex-col gap-2 p-5">
+                  {v.quote && <blockquote className="text-[16px] leading-6 text-ink">“{v.quote}”</blockquote>}
+                  <p className="d-caption font-semibold text-ink-2">{v.name}<span className="font-normal text-muted"> · {v.shop}, {v.area}</span></p>
+                </figcaption>
+              </figure>
+            ) : (
+              <div key={i} className="flex flex-col overflow-hidden rounded-2xl border-[1.5px] border-dashed border-mint-200 bg-mint-50/50">
+                <div className="flex aspect-video items-center justify-center bg-mint-100/60">
+                  <span className="flex size-14 items-center justify-center rounded-full bg-white text-green-700 shadow-sm"><Icon name="video" size={26} /></span>
+                </div>
+                <div className="flex flex-col gap-1 p-5">
+                  <p className="text-[17px] font-bold leading-6">Partner testimonial</p>
+                  <p className="d-caption text-muted">Video coming soon</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="d-caption text-center text-muted">Already using MedMate and happy to share your story? <a href="#register" className="font-semibold text-green underline underline-offset-4">Tell us here</a> and we will come to your shop to record it.</p>
+          {OWNER_STORIES.filter((v) => v.youtubeId && v.uploadDate).map((v) => (
+            <JsonLd key={v.youtubeId} data={{
+              "@context": "https://schema.org", "@type": "VideoObject", name: v.title || `${v.name}, ${v.shop}`, description: v.description || v.quote,
+              thumbnailUrl: [ytThumb(v.youtubeId)], uploadDate: v.uploadDate, embedUrl: ytEmbed(v.youtubeId), contentUrl: `https://www.youtube.com/watch?v=${v.youtubeId}`,
+            }} />
+          ))}
         </section>
 
         {/* Who is behind MedMate: only facts we can show */}
