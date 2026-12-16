@@ -13,6 +13,25 @@ export const FLOW: [string, string, string][] = [
   ["clock", "Follow-up", "The follow-up is booked before they leave, with reminders a day and an hour before."],
 ];
 
+/**
+ * Real screens of MedMate Doctor on a desktop, with sample data (public/clinic-software/*.webp, 1400×1001):
+ * [file, title, text, alt text]. The images are framed screenshots of the actual software, not drawings.
+ */
+export const SCREENS: [string, string, string, string][] = [
+  ["doctor-console", "Doctor Console", "The patient you are seeing, who is next and who is waiting. Urgent patients and allergies stand out before you call them in.",
+    "MedMate Doctor Console: the patient in the room, an urgent patient next with high BP flagged, and the waiting list"],
+  ["consultation", "Consultation", "The patient’s own words, the nurse’s vitals and their history on the left. Notes, examination and the prescription on the right, with safety checks as you write.",
+    "A consultation in MedMate Doctor: patient brief with symptoms, vitals and a penicillin allergy warning beside the examination and prescription"],
+  ["dashboard", "Clinic dashboard", "Every station on one screen, with live counts: who is waiting for vitals, in each doctor’s queue, at the desk or due a bill.",
+    "MedMate Doctor dashboard showing the kiosk, nurse station, doctor console, reception desk, billing, lab and teleconsult stations with live counts"],
+  ["patient-record", "Patient record", "Every visit, reading, lab result and bill in one place, with ABHA, long-term conditions and allergy alerts at the top.",
+    "A patient record in MedMate Doctor: ABHA number, diabetes and BP, a sulfa allergy alert and the visit history"],
+  ["billing", "Billing", "GST-ready bills for consultations and procedures, collected by UPI, cash or card. See what is paid and what is still to collect.",
+    "MedMate Doctor billing: today’s collection by UPI, cash and card, paid and pending bills, and a new bill for patients seen today"],
+  ["reports", "Reports", "Consultations, collections, waiting times and no-shows over any period, with each doctor side by side.",
+    "MedMate Doctor reports: 30-day consultations, patients and collections, consultations per day, and doctors compared side by side"],
+];
+
 /** Everything in the software: [icon, title, text]. */
 export const FEATURES: [string, string, string][] = [
   ["rx-doc", "Prescriptions doctors trust", "Examination, several diagnoses with ICD-10 codes, suggestions from the symptoms, and checks for interactions, duplicates, pregnancy, age and maximum doses."],

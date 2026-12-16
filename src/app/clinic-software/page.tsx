@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd } from "@/components/ui";
-import { FAQS, FEATURES, FLOW, FOR_WHOM, HERO_CHECKS, PLANS, RULES } from "@/lib/clinic";
+import { FAQS, FEATURES, FLOW, FOR_WHOM, HERO_CHECKS, PLANS, RULES, SCREENS } from "@/lib/clinic";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
@@ -19,41 +19,16 @@ function Soon({ dark }: { dark?: boolean }) {
   return <span className={`d-tag rounded-md px-2 py-0.5 ${dark ? "bg-gold text-forest" : "bg-gold-50 text-gold-ink ring-1 ring-gold-100"}`}>Coming soon</span>;
 }
 
-/** A sample of the Doctor Console, drawn in code so it stays sharp and can be read by screen readers. */
-function ConsoleMock() {
+/** The real software on two desktops: the Doctor Console behind an open consultation (sample data). */
+function HeroScreens() {
   return (
-    <div className="relative mx-auto w-full max-w-[560px]">
-      <div className="overflow-hidden rounded-[24px] bg-surface text-ink shadow-[0_30px_60px_-20px_rgb(0_0_0/0.5)] ring-1 ring-white/20">
-        <div className="flex items-center gap-2 bg-forest px-4 py-3 text-white">
-          <span className="flex gap-1.5" aria-hidden><span className="size-2.5 rounded-full bg-white/30" /><span className="size-2.5 rounded-full bg-white/30" /><span className="size-2.5 rounded-full bg-white/30" /></span>
-          <span className="d-caption font-semibold">Doctor Console · Meera N, 29 F · W-04</span>
-        </div>
-        <div className="grid gap-3 p-4 sm:grid-cols-[0.9fr_1.1fr]">
-          <div className="flex flex-col gap-3 rounded-2xl bg-surface-2 p-3">
-            <p className="d-tag text-muted">What the patient told us</p>
-            <p className="text-[14px] leading-5">“Fever 3 days, throat pain, dry cough at night”</p>
-            <p className="d-tag text-muted">Vitals</p>
-            <div className="flex flex-wrap gap-1.5 text-[13px] font-semibold">
-              <span className="rounded-md bg-gold-50 px-2 py-0.5 text-gold-ink">101.2°F</span><span className="rounded-md bg-surface px-2 py-0.5">118/76</span><span className="rounded-md bg-surface px-2 py-0.5">SpO₂ 97%</span>
-            </div>
-            <p className="d-tag text-muted">Allergies</p>
-            <p className="text-[14px]">None known</p>
-          </div>
-          <div className="flex flex-col gap-2">
-            <div className="rounded-xl border border-line px-3 py-2"><p className="d-tag text-muted">Diagnosis</p><p className="text-[14px] font-semibold">J02.9 Acute pharyngitis</p></div>
-            {[["Paracetamol 650 mg", "1 tab · 1-0-0-1 · after food · 3 days"], ["Chlorhexidine 0.2%", "10 ml gargle · twice a day · 7 days"]].map(([m, d]) => (
-              <div key={m} className="rounded-xl border-l-[3px] border-green bg-mint-50 px-3 py-2"><p className="text-[14px] font-bold">{m}</p><p className="d-caption text-muted">{d}</p></div>
-            ))}
-            <div className="flex items-start gap-2 rounded-xl bg-mint-100 px-3 py-2 text-green-700"><Icon name="shield" size={16} className="mt-0.5" /><span className="d-caption font-semibold">Safety checks passed: interactions, duplicates, age, doses</span></div>
-            <span className="d-btn ml-auto inline-flex h-10 items-center gap-2 rounded-xl bg-gold px-4 text-[14px] text-forest">Sign &amp; send<Icon name="share" size={16} /></span>
-          </div>
-        </div>
-      </div>
-      <div className="anim-float absolute -left-6 bottom-12 flex items-center gap-3 rounded-2xl bg-surface p-3 pr-4 text-ink shadow-sh3 max-sm:hidden">
+    <div className="relative mx-auto w-full max-w-[640px]">
+      <img src="/clinic-software/hero-duo.webp" alt="MedMate Doctor on two desktop screens: the Doctor Console with today’s queue, and a consultation with the patient’s symptoms, vitals, allergy warning and prescription" width={1600} height={1099} fetchPriority="high" className="w-full" />
+      <div className="anim-float absolute -right-4 top-[3%] flex items-center gap-3 rounded-2xl bg-surface p-3 pr-4 text-ink shadow-sh3 max-sm:hidden">
         <span className="flex size-10 items-center justify-center rounded-xl bg-forest text-gold"><Icon name="pill" /></span>
         <span className="flex flex-col leading-tight"><span className="text-[15px] font-bold">Sent to the patient’s pharmacy</span><span className="d-caption text-muted">On their MedMate Partner console</span></span>
       </div>
-      <p className="d-caption mt-3 text-center text-mint-200">Preview of MedMate Doctor · sample data</p>
+      <p className="d-caption mt-3 text-center text-mint-200">The real MedMate Doctor software · sample data</p>
     </div>
   );
 }
@@ -76,13 +51,13 @@ export default function ClinicSoftware() {
               <p className="d-lead max-w-[580px] text-mint-200">Check-in, vitals, consult, e-prescription, bill and follow-up, joined up. Built around how Indian clinics really work, and ready for ABDM. <strong className="font-semibold text-white">Launching soon, starting in Bengaluru.</strong> Join early access and your clinic is set up first.</p>
               <div className="flex flex-wrap gap-3">
                 <a href="#early-access" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Get early access<Icon name="chev-r" size={18} /></a>
-                <a href="#features" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">See what’s inside</a>
+                <a href="#screens" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">See the screens</a>
               </div>
               <ul className="grid max-w-[520px] grid-cols-2 gap-2">
                 {HERO_CHECKS.map((t) => <li key={t} className="d-caption flex items-center gap-2 rounded-full bg-white/5 px-3 py-2 font-semibold text-mint-200 ring-1 ring-white/15"><Icon name="check" size={14} className="text-gold" />{t}</li>)}
               </ul>
             </div>
-            <ConsoleMock />
+            <HeroScreens />
           </div>
         </Container>
       </section>
@@ -112,6 +87,24 @@ export default function ClinicSoftware() {
               </li>
             ))}
           </ol>
+        </section>
+
+        {/* Screens */}
+        <section id="screens" className="flex scroll-mt-20 flex-col gap-8 lg:gap-10">
+          <Heading center eyebrow="See the screens" title="Built for the busy" accent="OPD" lead="These are the real screens of MedMate Doctor on a clinic desktop, shown with sample patients. Big text, clear colours, and the next step always one click away." />
+          <div className="grid gap-5 md:grid-cols-2 lg:gap-6">
+            {SCREENS.map(([file, t, s, alt], i) => (
+              <figure key={file} className="flex flex-col overflow-hidden rounded-3xl border border-line">
+                <div className={`flex justify-center px-5 pt-6 sm:px-8 sm:pt-8 ${i % 2 ? "bg-mint-50" : "bg-surface-2"}`}>
+                  <img src={`/clinic-software/${file}.webp`} alt={alt} width={1400} height={1001} loading="lazy" decoding="async" sizes="(min-width: 768px) 560px, 92vw" className="w-full drop-shadow-[0_18px_24px_rgb(0_0_0/0.18)]" />
+                </div>
+                <figcaption className="flex flex-col gap-1.5 p-5 sm:p-6">
+                  <h3 className="d-h3">{t}</h3>
+                  <p className="text-ink-2">{s}</p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </section>
 
         {/* Features */}
@@ -245,6 +238,8 @@ export default function ClinicSoftware() {
         operatingSystem: "Web browser on desktop, tablet and phone",
         description: "Clinic software for India, coming soon: check-in and queue, vitals, a Doctor Console with prescription safety checks, signed FHIR e-prescriptions, GST billing, appointments, teleconsultation and reports, ready for ABDM.",
         url: `${SITE_URL}/clinic-software`,
+        image: `${SITE_URL}/clinic-software/hero-duo.webp`,
+        screenshot: SCREENS.map(([file, , , alt]) => ({ "@type": "ImageObject", url: `${SITE_URL}/clinic-software/${file}.webp`, caption: alt })),
         publisher: { "@id": `${SITE_URL}/#org` },
         offers: PLANS.filter((p) => p.price != null).map((p) => ({ "@type": "Offer", name: `${p.name} plan`, price: p.price, priceCurrency: "INR", description: `${p.line} Planned launch price per month, plus GST.` })),
       }} />
