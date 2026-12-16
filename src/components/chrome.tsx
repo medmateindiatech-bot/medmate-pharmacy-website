@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FOUNDER } from "@/lib/about";
 import { PINCODES, ZONES, areasForPin } from "@/lib/areas";
 import { CATEGORIES } from "@/lib/catalogue";
+import { PARTNER_PAGES } from "@/lib/partner-pages";
 import { CIN, COMPANY, LEGAL_LINKS, REGISTERED_OFFICE, SUPPORT } from "@/lib/site";
 import { MobileNav } from "./mobile-nav";
 import { PincodeFinder } from "./pincode-finder";
@@ -17,13 +18,35 @@ const NAV: [string, string][] = [
   ["About", "/about"],
 ];
 
+/** Drop-down items under a top-level menu entry (desktop: on hover or keyboard focus; phone: listed under it). */
+const SUB: Record<string, [string, string, string][]> = {
+  "/pharmacy-partner": [
+    ["store", "Pharmacy software: features and pricing", "/pharmacy-partner"],
+    ...PARTNER_PAGES.map((p) => [p.icon, p.label, `/pharmacy-partner/${p.slug}`] as [string, string, string]),
+    ["check", "Book a free demo", "/pharmacy-partner#register"],
+  ],
+};
+
 export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface lg:bg-surface/95 lg:backdrop-blur">
       <Container className="flex h-16 items-center gap-3 lg:h-[72px] lg:gap-6">
         <Link href="/" aria-label="MedMate home" className="shrink-0"><Wordmark size={28} tagline /></Link>
         <nav aria-label="Main" className="hidden flex-1 items-center gap-1 lg:flex">
-          {NAV.map(([label, href]) => (
+          {NAV.map(([label, href]) => SUB[href] ? (
+            <div key={href} className="group relative">
+              <Link href={href} aria-haspopup="true" className="flex items-center gap-1 rounded-lg px-3 py-2 text-[15px] font-medium text-ink-2 hover:bg-mint-50 hover:text-green-700 group-hover:bg-mint-50 group-hover:text-green-700">
+                {label}<Icon name="chev-d" size={16} className="transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180" />
+              </Link>
+              <div className="invisible absolute left-0 top-full z-50 pt-2 opacity-0 transition-opacity duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <ul className="flex w-[300px] flex-col rounded-2xl border border-line bg-surface p-2 shadow-lg">
+                  {SUB[href].map(([ic, l, h]) => (
+                    <li key={h}><Link href={h} className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-[15px] font-medium text-ink-2 hover:bg-mint-50 hover:text-green-700"><span className="flex size-8 items-center justify-center rounded-lg bg-mint-100 text-green-700"><Icon name={ic} size={16} /></span>{l}</Link></li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ) : (
             <Link key={href} href={href} className="rounded-lg px-3 py-2 text-[15px] font-medium text-ink-2 hover:bg-mint-50 hover:text-green-700">{label}</Link>
           ))}
         </nav>
@@ -32,7 +55,7 @@ export function Header() {
           <GetAppLink from="header" variant="dark" className="!h-10 !px-3.5 !text-[15px] max-sm:!hidden sm:!h-11 sm:!px-4 sm:!text-[16px]">
             <Icon name="star" size={18} fill className="hidden text-gold sm:block" /><span className="hidden sm:inline">Claim it - Join the Waitlist</span><span className="sm:hidden">Claim it</span>
           </GetAppLink>
-          <MobileNav nav={[...NAV, ["How it works", "/#how-it-works"]]} />
+          <MobileNav nav={[...NAV, ["How it works", "/#how-it-works"]]} sub={SUB} />
         </div>
       </Container>
     </header>

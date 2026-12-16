@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { LangToggle, T } from "./lang";
 import { GetAppLink, Icon } from "./ui";
 
-type Props = { nav: [string, string][] };
+type Props = { nav: [string, string][]; sub?: Record<string, [string, string, string][]> };
 
 const MORE: [string, string, string][] = [
   ["search", "Search medicines", "/search"],
@@ -16,7 +16,7 @@ const MORE: [string, string, string][] = [
 ];
 
 /** Phone menu: a full-width sheet under the header. Closes on navigation, Escape or a tap outside. */
-export function MobileNav({ nav }: Props) {
+export function MobileNav({ nav, sub = {} }: Props) {
   const [open, setOpen] = useState(false);
   const path = usePathname();
 
@@ -50,6 +50,13 @@ export function MobileNav({ nav }: Props) {
                   <Link href={href} className={`flex items-center justify-between rounded-xl px-3 py-3.5 text-[17px] font-semibold ${path === href ? "bg-mint-50 text-green-700" : "text-ink"}`}>
                     {label}<Icon name="chev-r" size={18} className="text-faint" />
                   </Link>
+                  {sub[href] && (
+                    <ul className="mb-1 ml-3 flex flex-col border-l-2 border-mint-200 pl-2">
+                      {sub[href].filter(([, , h]) => h !== href).map(([ic, l, h]) => (
+                        <li key={h}><Link href={h} className={`flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-[15px] font-medium ${path === h ? "bg-mint-50 text-green-700" : "text-ink-2"}`}><Icon name={ic} size={16} className="text-green-700" />{l}</Link></li>
+                      ))}
+                    </ul>
+                  )}
                 </li>
               ))}
             </ul>
