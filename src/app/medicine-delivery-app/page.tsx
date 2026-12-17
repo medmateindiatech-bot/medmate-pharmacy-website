@@ -20,7 +20,7 @@ const FEATURES: [string, string, string, string][] = [
   ["store", "Compare nearby pharmacies", "See every nearby licensed pharmacy’s price for your order before you pay.", "/compare-medicine-prices"],
   ["rx-up", "Upload a prescription", "Snap your prescription; a pharmacist checks it before anything is packed.", "/upload-prescription"],
   ["scooter", "Home delivery, tracked", "A rider brings your order with live tracking and an OTP at the door.", "/medicine-home-delivery"],
-  ["user", "Talk to a doctor", "Book a consultation with a registered doctor who decides independently.", "/doctor-consultation"],
+  ["user", "Talk to a doctor", "Book a consultation with a registered doctor who decides independently.", ""],
   ["refill", "Refill reminders", "Save regular medicines and get dose and refill reminders for the family.", "/blog/never-run-out-of-diabetes-medicines"],
   ["search", "Medicine information", "Composition, uses, side effects and MRP for every medicine, in plain language.", "/medicines"],
 ];
@@ -54,11 +54,19 @@ export default function MedicineDeliveryApp() {
           <ul id="features" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map(([ic, t, s, href]) => (
               <li key={t}>
-                <Link href={href} className="lift group flex h-full flex-col gap-3 rounded-2xl border border-line p-5">
-                  <span className="flex size-11 items-center justify-center rounded-xl bg-forest text-gold"><Icon name={ic} size={20} /></span>
-                  <span className="text-[17px] font-bold leading-6 group-hover:text-green-700">{t}</span>
-                  <span className="text-[15px] leading-6 text-ink-2">{s}</span>
-                </Link>
+                {href ? (
+                  <Link href={href} className="lift group flex h-full flex-col gap-3 rounded-2xl border border-line p-5">
+                    <span className="flex size-11 items-center justify-center rounded-xl bg-forest text-gold"><Icon name={ic} size={20} /></span>
+                    <span className="text-[17px] font-bold leading-6 group-hover:text-green-700">{t}</span>
+                    <span className="text-[15px] leading-6 text-ink-2">{s}</span>
+                  </Link>
+                ) : (
+                  <div className="flex h-full flex-col gap-3 rounded-2xl border border-line p-5">
+                    <span className="flex size-11 items-center justify-center rounded-xl bg-forest text-gold"><Icon name={ic} size={20} /></span>
+                    <span className="text-[17px] font-bold leading-6">{t}</span>
+                    <span className="text-[15px] leading-6 text-ink-2">{s}</span>
+                  </div>
+                )}
               </li>
             ))}
           </ul>

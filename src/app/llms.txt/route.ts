@@ -26,7 +26,6 @@ Full text of every article and FAQ: ${SITE_URL}/llms-full.txt
 - [Home](${SITE_URL}/): what MedMate is and how it works
 - [Join the waitlist](${SITE_URL}/download): waitlist members get MedMate Premium free for 3 months from launch day in their area ([terms](${SITE_URL}/premium))
 - [Contact and grievances](${SITE_URL}/contact) · [Privacy notice](${SITE_URL}/privacy) · [Terms of use](${SITE_URL}/terms)
-- [Doctor consultation (coming soon)](${SITE_URL}/doctor-consultation)
 - [Upload a prescription (coming soon)](${SITE_URL}/upload-prescription)
 - [Medicine home delivery in Bengaluru (coming soon)](${SITE_URL}/medicine-home-delivery)
 - [Compare medicine prices across pharmacies (coming soon)](${SITE_URL}/compare-medicine-prices)

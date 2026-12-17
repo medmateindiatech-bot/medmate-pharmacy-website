@@ -243,7 +243,7 @@ export const MORE_POSTS: Post[] = [
       { h: "What the rules say", p: ["In March 2020, India published the **Telemedicine Practice Guidelines**. They allow registered medical practitioners to consult patients by video, audio or text, and to issue prescriptions digitally. The doctor uses professional judgement about whether a remote consultation is enough, or whether you need to be seen in person."] },
       { h: "What makes an e-prescription valid", ul: ["The doctor’s name, qualification and **medical registration number**.", "Your name, age and the date.", "The medicines with strength, dose and duration, and a signature (digital or scanned)."] },
       { h: "What cannot be prescribed online", p: ["The guidelines group medicines into lists. Common over-the-counter medicines and many routine prescription medicines can be prescribed in a teleconsultation. Medicines on the **prohibited list**, which includes narcotic and psychotropic medicines and Schedule X drugs, cannot."] },
-      { h: "Consulting a doctor on MedMate", p: ["When MedMate launches in Bengaluru, you will be able to book a consultation with a registered doctor. The doctor decides independently whether a prescription is right for you, and the pharmacist checks any prescription before a medicine is dispensed. [Read more about the consultation](/doctor-consultation)."] },
+      { h: "Consulting a doctor on MedMate", p: ["When MedMate launches in Bengaluru, you will be able to book a consultation with a registered doctor. The doctor decides independently whether a prescription is right for you, and the pharmacist checks any prescription before a medicine is dispensed."] },
       { p: [NOT_ADVICE] },
     ],
     faq: [

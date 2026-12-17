@@ -11,7 +11,6 @@ import { Container, GetAppLink, Icon, Qr, StoreButtons, StoreLine, Wordmark } fr
 
 const NAV: [string, string][] = [
   ["Medicines", "/medicines"],
-  ["Doctor consult", "/doctor-consultation"],
   ["For pharmacies", "/pharmacy-partner"],
   ["For clinics", "/clinic-software"],
   ["Blog", "/blog"],
@@ -82,7 +81,7 @@ export function Footer({ qr }: { qr: string }) {
           <SocialLinks className="mt-2" />
         </div>
         <FooterCol title="Medicines" links={[...cats.map((c) => [c.name, `/medicines/${c.slug}`] as [string, string]), ["Medicines by generic name", "/generic"], ["All categories", "/medicines"]]} />
-        <FooterCol title="MedMate" links={[["How it works", "/#how-it-works"], ["Medicine home delivery", "/medicine-home-delivery"], ["Compare medicine prices", "/compare-medicine-prices"], ["Medicine delivery app", "/medicine-delivery-app"], ["Pharmacy near me", "/pharmacy-near-me"], ["Talk to a doctor", "/doctor-consultation"], ["Clinic management software", "/clinic-software"], ["Upload a prescription", "/upload-prescription"], ["Blog", "/blog"], ["Search medicines", "/search"], ["Premium for waitlist members", "/premium"], ["Download the app", "/download"], ["About us", "/about"], ["Our team", "/about#team"]]} />
+        <FooterCol title="MedMate" links={[["How it works", "/#how-it-works"], ["Medicine home delivery", "/medicine-home-delivery"], ["Compare medicine prices", "/compare-medicine-prices"], ["Medicine delivery app", "/medicine-delivery-app"], ["Pharmacy near me", "/pharmacy-near-me"], ["Clinic management software", "/clinic-software"], ["Upload a prescription", "/upload-prescription"], ["Blog", "/blog"], ["Search medicines", "/search"], ["Premium for waitlist members", "/premium"], ["Download the app", "/download"], ["About us", "/about"], ["Our team", "/about#team"]]} />
         <FooterCol title="For pharmacies" links={[["Pharmacy billing software", "/pharmacy-partner"], ["Online store for pharmacies", "/pharmacy-partner/online-store"], ["Hospital pharmacy software", "/pharmacy-partner/hospital-pharmacy"], ["Multi-branch pharmacies", "/pharmacy-partner/multi-branch"], ["Pricing", "/pharmacy-partner#pricing"], ["Book a free demo", "/pharmacy-partner#register"], ["Sell medicines online", "/blog/sell-medicines-online-pharmacy-india"], ["Documents checklist", "/blog/documents-to-list-pharmacy-online"]]} />
         <FooterCol title="Legal" links={[...LEGAL_LINKS] as [string, string][]} />
       </Container>

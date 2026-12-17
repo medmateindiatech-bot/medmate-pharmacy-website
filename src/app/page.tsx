@@ -180,7 +180,6 @@ export default async function Home() {
             </ul>
             <div className="flex flex-wrap gap-3">
               <GetAppLink from="doctor-spotlight" to="/upload-rx">Join the waitlist</GetAppLink>
-              <Link href="/doctor-consultation" className="press d-btn inline-flex h-12 items-center justify-center gap-1.5 rounded-xl px-3 text-green-700 hover:bg-mint-50 max-sm:w-full">How the consultation works<Icon name="chev-r" size={18} /></Link>
             </div>
           </div>
         </Container>
