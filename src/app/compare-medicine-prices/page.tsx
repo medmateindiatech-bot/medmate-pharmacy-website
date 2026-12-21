@@ -4,6 +4,7 @@ import { Heading, Icon } from "@/components/ui";
 import { CATEGORIES } from "@/lib/catalogue";
 import { PRICE_FAQS } from "@/lib/landing";
 import { pageMeta } from "@/lib/site";
+import { SRC } from "@/lib/sources";
 
 // Search and AI landing page for "medicine price comparison" / "compare medicine prices online" and the tracked
 // AI prompt "how to compare medicine prices across pharmacies in Bengaluru" (Veritas, 29 Nov 2026).
@@ -34,6 +35,7 @@ const READS: [string, string][] = [
 export default function CompareMedicinePrices() {
   return (
     <FeatureLanding
+      sources={[SRC.nppa, SRC.dca, SRC.janAushadhi, SRC.gstMedicines]}
       path="/compare-medicine-prices"
       crumb="Compare medicine prices"
       eyebrow="Bengaluru · launching soon"

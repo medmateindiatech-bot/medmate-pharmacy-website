@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PlanSelect } from "@/components/plan-select";
-import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd } from "@/components/ui";
+import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd, PageFacts } from "@/components/ui";
+import { PAGES_UPDATED, SRC } from "@/lib/sources";
 import { POSTS } from "@/lib/blog";
 import { ZONES } from "@/lib/areas";
 import { COMPARE, COMPARE_COLS, DEVICES, ECOSYSTEM, FAQS, HERO_LIVE, HERO_SOON, PILLARS, PLANS, STEPS, TOOLKIT, type Cell } from "@/lib/partner";
@@ -45,7 +46,7 @@ export default function PharmacyPartner() {
               <p className="d-eyebrow flex items-center gap-2 text-gold"><span className="h-px w-6 bg-gold" />MedMate Partner console · Pharmacy billing software</p>
               <h1 className="d-hero">Pharmacy billing software for your counter, <span className="text-gold">with your online store next.</span></h1>
               <p className="d-lead max-w-[580px] text-mint-200">The MedMate Partner console runs a neighbourhood chemist’s whole counter: GST billing, stock and expiry, purchases, prescriptions, customers and credit khata, on the laptop, tablet or phone you already have. Your own online store, local delivery and doctor consultations are coming soon in Bengaluru.</p>
-              <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-white"><span className="text-[28px] font-extrabold leading-none tracking-[-0.02em] text-gold">₹499</span><span className="font-semibold">a month after 3 free months.</span><span className="text-mint-200">No setup charge, and you can stop any time.</span><a href="#pricing" className="font-semibold text-gold underline underline-offset-4 hover:text-white">See all 4 plans</a></p>
+              <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-white"><span className="text-[28px] font-extrabold leading-none tracking-[-0.02em] text-gold">₹499</span><span className="font-semibold">a month after 3 free months.</span><span className="text-mint-200">No setup charge, and you can stop any time.</span><a href="#pricing" className="inline-block py-1 font-semibold text-gold underline underline-offset-4 hover:text-white">See all 4 plans</a></p>
               <div className="flex flex-wrap gap-3">
                 <a href="#register" className="press d-btn inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-5 text-forest hover:bg-gold-200 max-sm:w-full">Book a free demo<Icon name="chev-r" size={18} /></a>
                 <a href="#console" className="press d-btn inline-flex h-12 items-center justify-center rounded-xl px-5 text-white ring-[1.5px] ring-white/40 hover:bg-white/10 max-sm:w-full">See the console</a>
@@ -61,8 +62,8 @@ export default function PharmacyPartner() {
                 <img src="/partner/pharmacist-800.webp" srcSet="/partner/pharmacist-800.webp 800w, /partner/pharmacist-1600.webp 1600w" sizes="(min-width: 1024px) 560px, 90vw" alt="A pharmacist arranging medicines on the shelves of a neighbourhood chemist shop" width={1600} height={1067} fetchPriority="high" className="aspect-[5/4] w-full object-cover object-[22%_center]" />
                 <div className="absolute inset-0 bg-gradient-to-t from-forest/60 via-forest/0 to-forest/0" aria-hidden />
               </div>
-              <img src="/partner/console-desktop.webp" alt="MedMate Partner console dashboard: today’s sales, orders, prescriptions and stock alerts" width={1400} height={1001} className="absolute bottom-[3%] right-[5%] w-[64%] drop-shadow-[0_24px_32px_rgb(0_0_0/0.45)]" />
-              <img src="/partner/console-phone.webp" alt="MedMate Partner app on a phone: today’s sales, online store switch and quick actions" width={420} height={868} className="absolute bottom-0 right-0 w-[18%] drop-shadow-[0_20px_30px_rgb(0_0_0/0.45)]" />
+              <img src="/partner/console-desktop.webp" srcSet="/partner/console-desktop-800.webp 800w, /partner/console-desktop.webp 1400w" sizes="(min-width: 1024px) 410px, 58vw" alt="MedMate Partner console dashboard: today’s sales, orders, prescriptions and stock alerts" width={1400} height={1001} className="absolute bottom-[3%] right-[5%] w-[64%] drop-shadow-[0_24px_32px_rgb(0_0_0/0.45)]" />
+              <img src="/partner/console-phone.webp" srcSet="/partner/console-phone-240.webp 240w, /partner/console-phone.webp 420w" sizes="(min-width: 1024px) 115px, 17vw" alt="MedMate Partner app on a phone: today’s sales, online store switch and quick actions" width={420} height={868} className="absolute bottom-0 right-0 w-[18%] drop-shadow-[0_20px_30px_rgb(0_0_0/0.45)]" />
               <div className="anim-float absolute left-4 top-4 flex items-center gap-3 rounded-2xl bg-surface p-3 pr-4 text-ink shadow-sh3">
                 <span className="flex size-10 items-center justify-center rounded-xl bg-forest text-gold"><Icon name="store" /></span>
                 <span className="flex flex-col leading-tight"><span className="text-[15px] font-bold">Your counter, online</span><span className="d-caption text-muted">Walk-in and online sales in one view</span></span>
@@ -82,7 +83,7 @@ export default function PharmacyPartner() {
           </div>
           <div className="relative w-full max-w-[960px]">
             <img src="/partner/console-tablet.webp" alt="MedMate Partner console on a tablet at the pharmacy counter" width={1100} height={723} loading="lazy" className="mx-auto w-[86%] drop-shadow-[0_30px_40px_rgb(0_0_0/0.45)]" />
-            <img src="/partner/console-phone.webp" alt="MedMate Partner console on a pharmacist’s phone" width={420} height={868} loading="lazy" className="absolute -bottom-4 right-0 w-[22%] drop-shadow-[0_20px_30px_rgb(0_0_0/0.45)]" />
+            <img src="/partner/console-phone.webp" srcSet="/partner/console-phone-240.webp 240w, /partner/console-phone.webp 420w" sizes="(min-width: 1024px) 211px, 20vw" alt="MedMate Partner console on a pharmacist’s phone" width={420} height={868} loading="lazy" className="absolute -bottom-4 right-0 w-[22%] drop-shadow-[0_20px_30px_rgb(0_0_0/0.45)]" />
           </div>
           <ul className="pill-list flex flex-wrap gap-2 sm:justify-center">
             {DEVICES.map(([ic, t]) => <li key={t} className="d-caption flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 font-semibold text-mint-200 ring-1 ring-white/15"><Icon name={ic} size={16} className="text-gold" />{t}</li>)}
@@ -246,7 +247,7 @@ export default function PharmacyPartner() {
               </tbody>
             </table>
           </div>
-          <p className="d-caption text-center text-muted">Set up the console now and your shop is ready for online orders the day they open in Bengaluru. Read the full guide: <Link href="/blog/pharmacy-software-vs-online-pharmacy-vs-delivery-apps" className="font-semibold text-green underline underline-offset-2">local pharmacy, online pharmacy or delivery app?</Link></p>
+          <p className="d-caption text-center text-muted">Set up the console now and your shop is ready for online orders the day they open in Bengaluru. Read the full guide: <Link href="/blog/pharmacy-software-vs-online-pharmacy-vs-delivery-apps" className="inline-block py-1 font-semibold text-green underline underline-offset-2">local pharmacy, online pharmacy or delivery app?</Link></p>
         </section>
 
         {/* Owner stories: real, recorded owners only (src/lib/videos.ts) */}
@@ -288,7 +289,7 @@ export default function PharmacyPartner() {
             <p className="d-eyebrow text-green-700">Who is behind MedMate</p>
             <h2 id="who-h" className="d-h2">A registered Bengaluru company, <span className="text-green">not a reseller</span></h2>
             <p className="text-ink-2">We build and support the console ourselves, from our office in HSR Layout. You deal with the same team before and after you sign up, and you can check every detail below.</p>
-            <div className="flex flex-wrap gap-3 pt-1"><Link href="/about" className="font-semibold text-green underline underline-offset-4">About MedMate</Link><Link href="/contact" className="font-semibold text-green underline underline-offset-4">Contact and grievances</Link></div>
+            <div className="flex flex-wrap gap-3 pt-1"><Link href="/about" className="inline-block py-1 font-semibold text-green underline underline-offset-4">About MedMate</Link><Link href="/contact" className="inline-block py-1 font-semibold text-green underline underline-offset-4">Contact and grievances</Link></div>
           </div>
           <dl className="grid gap-3 sm:grid-cols-2">
             {([
@@ -299,7 +300,7 @@ export default function PharmacyPartner() {
               ["Your data", "Backed up and encrypted every day; download your records whenever you want"],
               ["Drug licences", "Your shop keeps its own licence; MedMate never holds stock"],
             ] as [string, string][]).map(([k, v]) => (
-              <div key={k} className="flex flex-col gap-1 rounded-2xl bg-surface p-4 ring-1 ring-line"><dt className="d-caption font-semibold uppercase tracking-wide text-muted">{k}</dt><dd className="text-[15px] font-medium text-ink">{k === "Founder" ? <><a href="https://ronipaul.com" className="text-green underline underline-offset-2">Roni Paul</a>, who grew up in a family that runs a pharmacy and a drug-distribution business</> : v}</dd></div>
+              <div key={k} className="flex flex-col gap-1 rounded-2xl bg-surface p-4 ring-1 ring-line"><dt className="d-caption font-semibold uppercase tracking-wide text-muted">{k}</dt><dd className="text-[15px] font-medium text-ink">{k === "Founder" ? <><a href="https://ronipaul.com" className="inline-block py-0.5 text-green underline underline-offset-2">Roni Paul</a>, who grew up in a family that runs a pharmacy and a drug-distribution business</> : v}</dd></div>
             ))}
           </dl>
         </section>
@@ -380,7 +381,7 @@ export default function PharmacyPartner() {
                 <option>At my pharmacy</option>
               </select>
             </label>
-            <label className="flex items-start gap-2.5 sm:col-span-2"><input type="checkbox" name="consent" required className="mt-1 size-4 accent-[var(--color-green)]" /><span className="d-caption text-ink-2">I agree that MedMate may contact me on WhatsApp or by phone about a demo. See the <a href="/privacy" className="font-semibold text-green-700 underline">privacy notice</a>.</span></label>
+            <label className="flex items-start gap-2.5 sm:col-span-2"><input type="checkbox" name="consent" required className="mt-1 size-4 accent-[var(--color-green)]" /><span className="d-caption text-ink-2">I agree that MedMate may contact me on WhatsApp or by phone about a demo. See the <a href="/privacy" className="inline-block py-1 font-semibold text-green-700 underline">privacy notice</a>.</span></label>
             <button type="submit" className="press d-btn h-12 rounded-xl bg-green px-5 text-white hover:bg-green-700 sm:col-span-2">Book my free demo</button>
           </form>
         </section>
@@ -398,7 +399,7 @@ export default function PharmacyPartner() {
             {ZONES.map((z) => (
               <div key={z.slug} className="flex flex-col gap-2 rounded-2xl border border-line p-5">
                 <h3 id={z.slug === "south-bengaluru" ? "areas-h" : undefined} className="flex items-center gap-2 text-[17px] font-bold"><Icon name="pin" size={18} className="text-green-700" />{z.zone}</h3>
-                <p className="text-[15px] leading-6 text-ink-2">{z.areas.map((a, i) => <span key={a.slug}>{i > 0 && " · "}<Link href={`/bengaluru/${a.slug}`} className="hover:text-green-700 hover:underline">{a.name}</Link></span>)}</p>
+                <p className="text-[15px] leading-6 text-ink-2">{z.areas.map((a, i) => <span key={a.slug}>{i > 0 && " · "}<Link href={`/bengaluru/${a.slug}`} className="inline-block py-1 hover:text-green-700 hover:underline">{a.name}</Link></span>)}</p>
               </div>
             ))}
           </div>
@@ -416,6 +417,8 @@ export default function PharmacyPartner() {
             ))}
           </div>
         </section>
+
+        <PageFacts updated={PAGES_UPDATED} sources={[SRC.gst, SRC.cbic, SRC.gstMedicines, SRC.dca, SRC.nppa, SRC.pci]} />
       </Container>
 
       <PlanSelect />
@@ -429,11 +432,13 @@ export default function PharmacyPartner() {
         operatingSystem: "Web browser on desktop, tablet and phone",
         description: "One console for pharmacies: GST billing and POS, batch-wise inventory with expiry alerts, purchases, prescriptions, CRM and credit khata, with an online store and delivery launching soon in Bengaluru.",
         url: `${SITE_URL}/pharmacy-partner`,
+        dateModified: PAGES_UPDATED,
         image: `${SITE_URL}/partner/console-desktop.webp`,
         publisher: { "@id": `${SITE_URL}/#org` },
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "INR",
+          price: Math.min(...PLANS.map((p) => p.price)),
           lowPrice: Math.min(...PLANS.map((p) => p.price)),
           highPrice: Math.max(...PLANS.map((p) => p.price)),
           offerCount: PLANS.length,

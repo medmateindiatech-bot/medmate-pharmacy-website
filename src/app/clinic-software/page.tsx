@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd } from "@/components/ui";
+import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd, PageFacts } from "@/components/ui";
+import { PAGES_UPDATED, SRC } from "@/lib/sources";
 import { FAQS, FEATURES, FLOW, FOR_WHOM, HERO_CHECKS, PLANS, RULES } from "@/lib/clinic";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
@@ -209,6 +210,8 @@ export default function ClinicSoftware() {
           <Heading eyebrow="Questions" title="Everything you might" accent="ask" lead="Anything else? Join early access and ask us on the call." />
           <Faq items={FAQS} />
         </section>
+
+        <PageFacts updated={PAGES_UPDATED} sources={[SRC.telemedicine, SRC.nmc, SRC.dpdp, SRC.dca, SRC.abdm, SRC.cbic]} />
       </Container>
 
       <JsonLd data={{
@@ -220,6 +223,7 @@ export default function ClinicSoftware() {
         operatingSystem: "Web browser on desktop, tablet and phone",
         description: "Clinic software for India, coming soon: check-in and queue, vitals, a Doctor Console with prescription safety checks, signed FHIR e-prescriptions, GST billing, appointments, teleconsultation and reports, ready for ABDM.",
         url: `${SITE_URL}/clinic-software`,
+        dateModified: PAGES_UPDATED,
         image: `${SITE_URL}/clinic-software/hero-duo.webp`,
         publisher: { "@id": `${SITE_URL}/#org` },
         offers: PLANS.filter((p) => p.price != null).map((p) => ({ "@type": "Offer", name: `${p.name} plan`, price: p.price, priceCurrency: "INR", description: `${p.line} Planned launch price per month, plus GST.` })),

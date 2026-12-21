@@ -4,6 +4,7 @@ import { Heading, Icon } from "@/components/ui";
 import { AREAS, POPULAR_AREAS } from "@/lib/areas";
 import { HOME_DELIVERY_FAQS } from "@/lib/landing";
 import { pageMeta } from "@/lib/site";
+import { SRC } from "@/lib/sources";
 
 // Search landing page for "medicine home delivery" (about 12,000 searches a month in India, Veritas, 29 Nov 2026)
 // and "medicine delivery Bangalore". It answers the question first, then links to every area page and the guides.
@@ -30,6 +31,7 @@ const READS: [string, string][] = [
 export default function MedicineHomeDelivery() {
   return (
     <FeatureLanding
+      sources={[SRC.dca, SRC.nppa]}
       path="/medicine-home-delivery"
       crumb="Medicine home delivery"
       eyebrow="Bengaluru · launching soon"

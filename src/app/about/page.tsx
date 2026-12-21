@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd } from "@/components/ui";
+import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd, PageFacts } from "@/components/ui";
+import { PAGES_UPDATED, SRC } from "@/lib/sources";
 import { BELIEFS, FACTS, FOUNDER, JOURNEY, REGISTERED_OFFICE, STORY, STORY_QUOTE, TEAM, VALUES } from "@/lib/about";
 import { CIN, COMPANY, GSTIN, SITE_URL, SOCIAL_PROFILES, pageMeta } from "@/lib/site";
 
@@ -186,11 +187,14 @@ export default function About() {
             <GetAppLink from="about-end" className="mt-auto">Join the waitlist<Icon name="chev-r" size={18} /></GetAppLink>
           </div>
         </section>
+
+        <PageFacts updated={PAGES_UPDATED} sources={[["GST portal: search a taxpayer by GSTIN", "https://services.gst.gov.in/services/searchtp"], SRC.dca, SRC.pci]} />
       </Container>
 
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "AboutPage",
+        dateModified: PAGES_UPDATED,
         name: "About MedMate Pharmacy",
         url: `${SITE_URL}/about`,
         mainEntity: {

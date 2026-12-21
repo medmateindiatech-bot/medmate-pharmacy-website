@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PincodeFinder } from "@/components/pincode-finder";
-import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd } from "@/components/ui";
+import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, JsonLd, PageFacts } from "@/components/ui";
+import { PAGES_UPDATED, SRC } from "@/lib/sources";
 import { AREAS, PINCODES, ZONES, areasForPin } from "@/lib/areas";
 import { NEAR_ME_FAQS } from "@/lib/landing";
 import { SITE_URL, pageMeta } from "@/lib/site";
@@ -104,6 +105,8 @@ export default function PharmacyNearMe() {
           <Faq items={NEAR_ME_FAQS} />
         </section>
 
+        <PageFacts updated={PAGES_UPDATED} sources={[SRC.dca, SRC.pci, SRC.nppa, SRC.erss]} />
+
         <section className="tint-zone flex flex-col items-center gap-5 rounded-3xl px-5 py-10 text-center ring-1 ring-mint-200 sm:rounded-[40px] sm:px-6 sm:py-14">
           <h2 className="d-h2 max-w-[640px]">Your nearest pharmacy, <span className="text-green">one tap away</span></h2>
           <GetAppLink from="pharmacy-near-me-end">Join the waitlist<Icon name="chev-r" size={18} /></GetAppLink>
@@ -115,6 +118,7 @@ export default function PharmacyNearMe() {
         "@type": "WebPage",
         name: "Pharmacy near me open now in Bengaluru",
         url: `${SITE_URL}/pharmacy-near-me`,
+        dateModified: PAGES_UPDATED,
         about: { "@type": "Thing", name: "Pharmacies in Bengaluru" },
         publisher: { "@id": `${SITE_URL}/#org` },
         isPartOf: { "@id": `${SITE_URL}/#website` },

@@ -1,8 +1,9 @@
 import { FeatureLanding } from "@/components/feature";
 import { pageMeta } from "@/lib/site";
+import { SRC } from "@/lib/sources";
 
 export const metadata = pageMeta({
-  title: ["Upload a prescription and order medicines", "Upload a prescription, order medicines in Bengaluru"],
+  title: "MedMate: upload a prescription and order medicines online", // brand first: "medmate" is its top search (Veritas, 22 Dec 2026)
   description: "MedMate is launching soon in Bengaluru: upload a photo of your prescription and get the medicines from a licensed pharmacy near you. A pharmacist checks every prescription before packing.",
   path: "/upload-prescription",
 });
@@ -10,6 +11,7 @@ export const metadata = pageMeta({
 export default function UploadPrescription() {
   return (
     <FeatureLanding
+      sources={[SRC.dca, SRC.pci, SRC.nmc]}
       path="/upload-prescription"
       crumb="Upload prescription"
       eyebrow="Prescription orders · coming soon"

@@ -2,7 +2,7 @@ import { LegalPage } from "@/components/legal";
 import { COMPANY, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Terms of use for this website",
+  title: "Terms of use for the medmatepharmacy.com website",
   description: "The terms for using the MedMate website: information only, not medical advice, MRP and product information, intellectual property, and governing law.",
   path: "/terms",
 });

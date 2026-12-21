@@ -145,6 +145,19 @@ export function Phone({ src, alt, width = 280, className = "", priority }: { src
   );
 }
 
+/** Official sources and the last-updated date, shown small at the end of a main page. */
+export function PageFacts({ updated, sources = [] }: { updated: string; sources?: readonly (readonly [string, string])[] }) {
+  const label = new Date(updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  return (
+    <aside aria-label="Sources and last update" className="d-caption flex flex-col gap-2 border-t border-line pt-5 text-muted">
+      {sources.length > 0 && (
+        <p><span className="font-semibold text-ink-2">Official sources: </span>{sources.map(([l, u], i) => <span key={u}>{i > 0 && " · "}<a href={u} target="_blank" rel="noopener" className="inline-block py-1 underline underline-offset-2 hover:text-green-700">{l}</a></span>)}</p>
+      )}
+      <p>Page updated <time dateTime={updated}>{label}</time></p>
+    </aside>
+  );
+}
+
 export function JsonLd({ data }: { data: unknown }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ld(data) }} />;
 }

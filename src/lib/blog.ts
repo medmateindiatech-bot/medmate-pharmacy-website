@@ -1,4 +1,5 @@
 import { MORE_POSTS } from "./posts-more";
+import { SRC } from "./sources";
 
 // Blog posts. Body text supports [label](/path) links and **bold**; see components/rich.tsx.
 // Voice: plain words, numbers first (DESIGN.md §10). Medical posts end with a not-medical-advice line.
@@ -51,6 +52,7 @@ const BASE_POSTS: Post[] = [
     answer: "A neighbourhood pharmacy can sell online without building an app: join a hyperlocal network that shows your stock and prices to people nearby and sends a rider to your counter. You keep selling under your own retail drug licence, your pharmacist still checks every prescription, and you keep your customers.",
     topic: "pharmacies",
     date: "2026-10-04",
+    updated: "2026-12-22",
     minutes: 6,
     keywords: ["sell medicines online", "pharmacy online India", "list pharmacy online", "online medical store", "pharmacy delivery app"],
     body: [
@@ -78,6 +80,7 @@ const BASE_POSTS: Post[] = [
       ["Does MedMate hold its own stock?", "No. Neighbourhood pharmacies supply every order from their own stock, at their own prices."],
       ["What does the Partner console cost?", "Plans start at ₹499 a month (Essential) and go up to ₹1,799 a month (Flagship), each free for the first 3 months, with no setup fee and no lock-in. The online store is included in every plan."],
     ],
+    sources: [SRC.dca, SRC.pci, SRC.gst],
     cta: "partner",
   },
   {
@@ -273,7 +276,8 @@ const BASE_POSTS: Post[] = [
     answer: "You need a valid prescription from a registered doctor. Upload a clear photo of it when you order; a registered pharmacist checks it before the medicine is packed, and the pharmacy dispenses it under its licence. MedMate, launching soon in Bengaluru, will also offer consultations with a registered doctor who decides independently.",
     topic: "customers",
     date: "2026-10-04",
-    minutes: 4,
+    updated: "2026-12-22",
+    minutes: 5,
     keywords: ["order prescription medicines online", "upload prescription Bengaluru", "online pharmacy prescription"],
     body: [
       { p: ["Some medicines can only be sold against a valid prescription. That rule protects you, but it should not mean a trip across town when you are unwell. MedMate is launching soon in Bengaluru; here is how ordering a prescription medicine will work, from search to doorstep."] },
@@ -283,8 +287,12 @@ const BASE_POSTS: Post[] = [
       { h: "4. A pharmacist checks it", p: ["The pharmacy reviews the prescription before packing. Prescription items are only dispensed once it is verified."] },
       { h: "5. Track your rider", p: ["Once your order leaves the counter, follow the rider live on the map. Keep the pharmacy bill that comes with your medicines."] },
       { h: "Tips for a smooth order", ul: ["Check that the prescription is recent and the dose matches what you are ordering.", "Order regular medicines a day or two before you run out, and turn on refill reminders in the app.", "If a brand is out of stock, ask about a [same-salt alternative](/blog/generic-vs-branded-medicines-same-salt): the pharmacist can only substitute with your consent."] },
+      { h: "Can I order a prescription medicine without a prescription?", p: ["No. Medicines in Schedule H and H1 can be sold only against a valid prescription from a registered doctor, and a registered pharmacist must check it before they are packed. Over-the-counter items, such as paracetamol or ORS, do not need one."] },
+      { h: "Is a prescription from an online consultation valid?", p: ["Yes, when a registered doctor issues it under India’s Telemedicine Practice Guidelines, 2020. Like a paper prescription, it must show the doctor’s name, registration number, date and signature. Some medicines, such as those in Schedule X, cannot be prescribed in an online consultation. More in [are online prescriptions valid in India?](/blog/online-doctor-consultation-e-prescription-valid-india)"] },
+      { h: "Can I read these steps in Hindi?", p: ["Yes. [Medicine online order kaise kare](/blog/medicine-online-order-kaise-kare) covers the same steps in Hindi."] },
       { p: [NOT_ADVICE] },
     ],
+    sources: [SRC.dca, SRC.telemedicine, SRC.pci],
     cta: { title: "Order your prescription in minutes", text: "Scan to open MedMate, upload your prescription and choose a pharmacy near you.", to: "/upload-rx" },
   },
   {

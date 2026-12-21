@@ -3,6 +3,7 @@ import { FeatureLanding } from "@/components/feature";
 import { Heading, Icon } from "@/components/ui";
 import { APP_FAQS } from "@/lib/landing";
 import { pageMeta } from "@/lib/site";
+import { SRC } from "@/lib/sources";
 
 // Search and AI landing page for "medicine delivery app" (about 9,900 searches a month in India, rising) and the
 // tracked AI prompt "best medicine delivery app in Bengaluru" (Veritas, 29 Nov 2026).
@@ -28,6 +29,7 @@ const FEATURES: [string, string, string, string][] = [
 export default function MedicineDeliveryApp() {
   return (
     <FeatureLanding
+      sources={[SRC.dca, SRC.telemedicine, SRC.nppa]}
       path="/medicine-delivery-app"
       crumb="Medicine delivery app"
       eyebrow="Android and iPhone · launching soon"

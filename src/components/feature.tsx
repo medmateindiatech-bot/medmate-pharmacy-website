@@ -1,6 +1,7 @@
 import { qrSvg } from "@/lib/qr";
 import { SITE_URL, downloadUrl } from "@/lib/site";
-import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, Phone, Qr, StoreButtons, StoreLine } from "./ui";
+import { Breadcrumbs, Container, Faq, GetAppLink, Heading, Icon, PageFacts, Phone, Qr, StoreButtons, StoreLine } from "./ui";
+import { PAGES_UPDATED, type Source } from "@/lib/sources";
 
 export type FeatureProps = {
   path: string;
@@ -17,6 +18,8 @@ export type FeatureProps = {
   faqs: [string, string][];
   /** Extra sections shown before the questions (for example area links on a city page). */
   extra?: React.ReactNode;
+  /** Official sources behind the page's facts, shown with the last-updated date after the questions. */
+  sources?: Source[];
 };
 
 /** Landing page for one app feature: hero with QR, steps, benefits, FAQ and a closing call to action. */
@@ -88,6 +91,8 @@ export async function FeatureLanding(f: FeatureProps) {
           <Heading title="Common" accent="questions" />
           <Faq items={f.faqs} />
         </section>
+
+        <PageFacts updated={PAGES_UPDATED} sources={f.sources} />
 
         <section className="tint-zone flex flex-col items-center gap-5 rounded-3xl px-5 py-10 text-center ring-1 ring-mint-200 sm:rounded-[40px] sm:px-6 sm:py-14">
           <h2 className="d-h2 max-w-[640px]">Try it on your next <span className="text-green">order</span></h2>

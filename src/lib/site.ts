@@ -42,7 +42,7 @@ export const SOCIAL_PROFILES: string[] = [...SOCIALS.map((s) => s.url), "https:/
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
 
-export const DEFAULT_TITLE = "MedMate Pharmacy: medicine delivery in Bengaluru, coming soon";
+export const DEFAULT_TITLE = "MedMate Pharmacy: Bengaluru medicine delivery, coming soon";
 export const DEFAULT_DESCRIPTION =
   "MedMate Pharmacy, launching soon in Bengaluru: medicines from licensed pharmacies near you, prices compared, prescription upload and live tracking.";
 

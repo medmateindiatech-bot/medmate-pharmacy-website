@@ -155,7 +155,7 @@ export const PARTNER_PAGES: PartnerPage[] = [
     slug: "multi-branch",
     label: "Multi-branch and chains",
     icon: "briefcase",
-    meta: ["Pharmacy software for multi-branch stores and chains", "Multi-branch pharmacy software", "Pharmacy chain software"],
+    meta: ["Pharmacy software for multi-branch chains", "Pharmacy software for multi-branch stores and chains", "Multi-branch pharmacy software", "Pharmacy chain software"],
     description: "Pharmacy software for owners with two or more shops: one dashboard for every branch, stock transfers, branch-wise logins and prices, and combined reports. Custom quote.",
     eyebrow: "For pharmacies · Multi-branch",
     h1: "Every branch you own,",

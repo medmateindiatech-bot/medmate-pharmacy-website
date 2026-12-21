@@ -6,8 +6,8 @@ import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-/** When the site's page text last changed (SEO batches, 29 Nov 2026). */
-const CONTENT_UPDATED = "2026-11-29";
+/** When the site's page text last changed (SEO batches 29 Nov 2026; sources and dates 22 Dec 2026). */
+const CONTENT_UPDATED = "2026-12-22";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real "last changed" dates, not the build time: a date that moves on every deploy tells search engines nothing.

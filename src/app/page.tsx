@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ProductArt, ProductCard } from "@/components/product";
-import { Container, Faq, GetAppLink, Heading, Icon, JsonLd, Phone, Qr, StoreButtons, StoreLine } from "@/components/ui";
+import { Container, Faq, GetAppLink, Heading, Icon, JsonLd, PageFacts, Phone, Qr, StoreButtons, StoreLine } from "@/components/ui";
+import { PAGES_UPDATED, SRC } from "@/lib/sources";
 import { CATEGORIES, POPULAR, PRODUCTS, productHref } from "@/lib/catalogue";
 import { AREAS } from "@/lib/areas";
 import { POSTS, TOPICS } from "@/lib/blog";
@@ -332,6 +333,7 @@ export default async function Home() {
               </div>
             </div>
           </div>
+          <div className="pt-10 lg:pt-14"><PageFacts updated={PAGES_UPDATED} sources={[SRC.dca, SRC.nppa, SRC.pci]} /></div>
         </Container>
       </section>
 
@@ -341,6 +343,7 @@ export default async function Home() {
         "@id": `${SITE_URL}/#webpage`,
         url: SITE_URL,
         name: DEFAULT_TITLE,
+        dateModified: PAGES_UPDATED,
         isPartOf: { "@id": `${SITE_URL}/#website` },
         primaryImageOfPage: { "@type": "ImageObject", url: `${SITE_URL}${HOME_IMAGE.url}`, width: HOME_IMAGE.width, height: HOME_IMAGE.height, caption: HOME_IMAGE.alt },
         image: HOME_IMAGES.map((src) => `${SITE_URL}${src}`),
