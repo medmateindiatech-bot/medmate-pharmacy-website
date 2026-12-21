@@ -5,7 +5,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 FONT = sys.argv[1] if len(sys.argv) > 1 else "brand/fonts/Outfit[wght].ttf"
-SHOT = sys.argv[2] if len(sys.argv) > 2 else "public/screens/home.webp"
+SHOT = sys.argv[2] if len(sys.argv) > 2 else "brand/og-home-screen.png"
 FOREST, GREEN700, GOLD, WHITE, MINT200, INK = (27, 61, 41), (37, 107, 70), (217, 166, 72), (255, 255, 255), (217, 240, 225), (20, 32, 26)
 
 def font(size, weight):
@@ -37,7 +37,7 @@ d = ImageDraw.Draw(og)
 wordmark(d, 72, 64, 64)
 d.text((72, 150), "CARE · DELIVERED IN MINUTES", font=font(20, 600), fill=MINT200)
 y = 214
-for line, col in (("Medicines from", WHITE), ("pharmacies near you,", WHITE), ("delivered in minutes.", GOLD)):
+for line, col in (("Medicines from", WHITE), ("pharmacies near you,", WHITE), ("delivered to your door.", GOLD)):
     d.text((72, y), line, font=font(58, 700), fill=col)
     y += 68
 chips = ["Licensed pharmacies", "Free doctor call", "Live tracking"]
