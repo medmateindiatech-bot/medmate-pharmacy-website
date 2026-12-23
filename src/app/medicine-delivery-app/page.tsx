@@ -9,9 +9,9 @@ import { SRC } from "@/lib/sources";
 // tracked AI prompt "best medicine delivery app in Bengaluru" (Veritas, 29 Nov 2026).
 export const metadata = {
   ...pageMeta({
-    title: ["Medicine delivery app for Bengaluru pharmacies", "Medicine delivery app for Bengaluru"],
+    title: ["Medicine delivery app for Bangalore", "Medicine delivery app for Bengaluru pharmacies"],
     description:
-      "MedMate is a medicine delivery app for Bengaluru: order from licensed pharmacies near you, compare their prices, upload a prescription and track the rider.",
+      "MedMate is a medicine delivery app for Bangalore (Bengaluru): order from licensed pharmacies near you, compare prices, upload an Rx and track the rider.",
     path: "/medicine-delivery-app",
   }),
   keywords: ["medicine delivery app", "medicine delivery app Bangalore", "best medicine delivery app Bengaluru", "online pharmacy app", "pharmacy app India", "MedMate app"],

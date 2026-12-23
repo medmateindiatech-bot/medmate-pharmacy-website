@@ -42,9 +42,10 @@ export const SOCIAL_PROFILES: string[] = [...SOCIALS.map((s) => s.url), "https:/
 export const CITY = "Bengaluru";
 export const TAGLINE = "Care · delivered in minutes";
 
-export const DEFAULT_TITLE = "MedMate Pharmacy: Bengaluru medicine delivery, coming soon";
+// "Bangalore" is how most people type the city in search (Veritas volumes, 23 Dec 2026); the page text says both.
+export const DEFAULT_TITLE = "Online medicine delivery in Bangalore | MedMate Pharmacy";
 export const DEFAULT_DESCRIPTION =
-  "MedMate Pharmacy, launching soon in Bengaluru: medicines from licensed pharmacies near you, prices compared, prescription upload and live tracking.";
+  "MedMate Pharmacy, launching soon in Bangalore (Bengaluru): order medicines online from licensed pharmacies near you, with prices compared and Rx upload.";
 
 /**
  * Every "get the app" action goes through /download, so one page decides where people land

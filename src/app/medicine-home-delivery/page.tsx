@@ -10,9 +10,9 @@ import { SRC } from "@/lib/sources";
 // and "medicine delivery Bangalore". It answers the question first, then links to every area page and the guides.
 export const metadata = {
   ...pageMeta({
-    title: ["Medicine home delivery from local chemists", "Medicine home delivery in Bengaluru"],
+    title: ["Medicine home delivery in Bangalore", "Medicine home delivery from local chemists"],
     description:
-      "Medicine home delivery in Bengaluru from licensed pharmacies near you: compare prices, upload a prescription and track the rider. MedMate is launching soon.",
+      "Medicine home delivery in Bangalore (Bengaluru) from licensed pharmacies near you: compare prices, upload a prescription, track the rider. Launching soon.",
     path: "/medicine-home-delivery",
   }),
   keywords: ["medicine home delivery", "medicine home delivery Bangalore", "medicine delivery Bengaluru", "home delivery of medicines near me", "pharmacy home delivery", "online medicine delivery"],

@@ -6,15 +6,17 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: ["Order medicines online in Bengaluru, by area", "Medicine delivery in Bengaluru: areas and pincodes"],
-    description: `Order medicines online in Bengaluru from licensed pharmacies near you. MedMate is launching across ${AREAS.length} areas, from Koramangala to Whitefield.`,
+    title: ["Order medicines online in Bangalore, by area", "Order medicines online in Bengaluru, by area"],
+    description: `Order medicines online in Bangalore (Bengaluru) from licensed pharmacies near you. MedMate is launching across ${AREAS.length} areas, Koramangala to Whitefield.`,
     path: "/bengaluru",
   }),
   keywords: ["order medicine online Bengaluru", "online medicine order Bangalore", "medicine delivery Bengaluru", "medicine delivery Bangalore", "pharmacy near me Bangalore", "online pharmacy Bengaluru", "Bengaluru pincodes", "Bangalore pincode list"],
 };
 
 const FAQS: [string, string][] = [
-  ["Does MedMate deliver medicines in Bengaluru yet?", "Not yet. MedMate is launching soon, starting with neighbourhoods across Bengaluru. Join the waitlist with your pincode and we will message you when pharmacies near you go live."],
+  ["Does MedMate deliver medicines in Bengaluru (Bangalore) yet?", "Not yet. MedMate is launching soon, starting with neighbourhoods across Bengaluru. Join the waitlist with your pincode and we will message you when pharmacies near you go live."],
+  ["What should I look for in an online pharmacy in Bangalore?", "Four things: the medicines come from a licensed pharmacy, a registered pharmacist checks prescriptions, you get a bill with batch and expiry, and you see the full price before you pay. MedMate is built on all four: orders go to licensed neighbourhood pharmacies, and the app shows each one’s price and delivery charge first."],
+  ["Is instant or 24-hour medicine delivery available in Bangalore?", "Some everyday items can come fast, but prescription medicines need a pharmacist to check the prescription first, and night delivery depends on which pharmacies near you are open. Our guides explain what is realistic for fast delivery and for medicine late at night."],
   ["How do I check my pincode?", "Type your pincode in the box at the top of this page to see its India Post localities and your MedMate area page."],
   ["How fast will medicine delivery be?", "MedMate is designed to deliver from pharmacies a short distance from you. The app will show each pharmacy’s delivery time and charge before you pay."],
   ["Will I be able to order prescription medicines?", "Yes. Prescription medicines will be dispensed only by a licensed pharmacy against a valid prescription, checked by a pharmacist. You can upload yours, or book a consultation with a registered doctor who decides independently."],
@@ -114,11 +116,11 @@ export default function Bengaluru() {
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "Service",
-        name: "Medicine delivery in Bengaluru (launching soon)",
+        name: "Medicine delivery in Bengaluru (Bangalore), launching soon",
         serviceType: "Medicine delivery from neighbourhood pharmacies",
         provider: { "@id": `${SITE_URL}/#org` },
         url: `${SITE_URL}/bengaluru`,
-        areaServed: [{ "@type": "City", name: "Bengaluru" }, ...AREAS.map((a) => ({ "@type": "Place", name: `${a.name}, Bengaluru`, url: `${SITE_URL}/bengaluru/${a.slug}` }))],
+        areaServed: [{ "@type": "City", name: "Bengaluru", alternateName: "Bangalore" }, ...AREAS.map((a) => ({ "@type": "Place", name: `${a.name}, Bengaluru`, url: `${SITE_URL}/bengaluru/${a.slug}` }))],
       }} />
     </main>
   );

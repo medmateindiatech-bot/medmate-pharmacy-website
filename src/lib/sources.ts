@@ -19,4 +19,4 @@ export const SRC = {
 } satisfies Record<string, Source>;
 
 /** Date the main pages' text was last changed (shown as "Page updated" and used as dateModified). */
-export const PAGES_UPDATED = "2026-12-22";
+export const PAGES_UPDATED = "2026-12-23";

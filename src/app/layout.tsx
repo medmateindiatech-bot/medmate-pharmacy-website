@@ -84,7 +84,7 @@ try{var c=JSON.parse(sessionStorage.getItem(K)||'null');if(c&&/\\/thanks\\/?$/.t
             ...(SUPPORT.phone || SUPPORT.email ? { contactPoint: { "@type": "ContactPoint", contactType: "customer support", areaServed: "IN", availableLanguage: ["English", "Hindi", "Kannada"], ...(SUPPORT.phone ? { telephone: SUPPORT.phone } : {}), ...(SUPPORT.email ? { email: SUPPORT.email } : {}) } } : {}),
             identifier: [...(CIN ? [{ "@type": "PropertyValue", propertyID: "CIN", value: CIN }] : []), { "@type": "PropertyValue", propertyID: "GSTIN", value: GSTIN }],
             taxID: GSTIN,
-            areaServed: { "@type": "City", name: "Bengaluru" },
+            areaServed: { "@type": "City", name: "Bengaluru", alternateName: "Bangalore" },
             slogan: "Care, delivered in minutes",
             foundingDate: "2026-07-14",
             founder: { "@type": "Person", "@id": "https://ronipaul.com#person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: FOUNDER.site, image: `${SITE_URL}${FOUNDER.photo}`, sameAs: [FOUNDER.site, FOUNDER.linkedin, FOUNDER.instagram, FOUNDER.facebook] },

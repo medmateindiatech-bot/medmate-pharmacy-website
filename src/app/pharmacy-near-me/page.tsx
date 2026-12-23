@@ -10,9 +10,9 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 // searches a month; Veritas keyword gap, 29 Nov 2026) and the tracked keyword "medical store near me open now".
 export const metadata = {
   ...pageMeta({
-    title: ["Pharmacy near me open now in Bengaluru, by pincode", "Medical store near me open now, Bengaluru", "Pharmacy near me in Bengaluru, by pincode"],
+    title: ["Pharmacy near me open now, 24 hours, Bangalore", "Pharmacy near me open now in Bengaluru, by pincode", "Medical store near me open now, Bengaluru", "Pharmacy near me in Bengaluru, by pincode"],
     description:
-      "Find a pharmacy or medical store near you that is open now in Bengaluru: 24-hour and hospital pharmacies, night tips and chemists by pincode.",
+      "Find a pharmacy or medical store near you open now in Bangalore (Bengaluru): 24 hours medical shops, hospital pharmacies, night tips, chemists by pincode.",
     path: "/pharmacy-near-me",
   }),
   keywords: ["pharmacy near me", "pharmacy near me open now", "medical store near me open now", "24 hours medical shop near me", "night medical store near me", "chemist near me", "medical store near me", "drug store near me", "chemist shop near me Bangalore"],

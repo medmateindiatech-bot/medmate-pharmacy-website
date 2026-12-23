@@ -257,7 +257,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "late-night-medicine-bengaluru",
     title: "Need medicine late at night in Bengaluru? Here’s what you can do",
-    seoTitle: "24-hour pharmacies in Bengaluru: medicine at night",
+    seoTitle: "24 hour pharmacy in Bangalore: medicine at night",
     description: "Practical options when you need medicines at night in Bengaluru: 24-hour pharmacies, hospital pharmacies, delivery apps, and the signs that mean go to emergency, not the chemist.",
     answer: "At night in Bengaluru your options are a 24-hour pharmacy, the pharmacy inside a large hospital (many are open round the clock), or a delivery app that shows which nearby pharmacies are open. If symptoms are severe, such as chest pain, trouble breathing or a high fever in a small baby, go to emergency instead.",
     topic: "care",
@@ -558,7 +558,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "jan-aushadhi-kendra-bengaluru",
     title: "Jan Aushadhi Kendra in Bengaluru: what it sells, how much you save and how to find one",
-    seoTitle: "Jan Aushadhi Kendra in Bengaluru: prices, list",
+    seoTitle: "Generic medicine shops in Bangalore: Jan Aushadhi",
     description: "A plain guide to Jan Aushadhi Kendras in Bengaluru: what the government generic stores sell, how much cheaper they are, how quality is checked, and how to find the nearest one.",
     answer: "Jan Aushadhi Kendras are government-backed pharmacies that sell generic medicines under the Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP). The government says their prices are generally 50 to 80% lower than comparable branded medicines, and every batch is tested at an NABL-accredited lab. There were 20,149 kendras in India, 1,720 of them in Karnataka, as of 30 June 2026. To find one in Bengaluru, use the Jan Aushadhi Sugam app, “Locate Kendra” on janaushadhi.gov.in, or call 1800-180-8080.",
     topic: "customers",
@@ -598,7 +598,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "medicine-delivery-in-10-minutes-bengaluru",
     title: "Medicine delivery in 10 minutes in Bengaluru: what is realistic, and what is not",
-    seoTitle: "Medicine delivery in 10 minutes in Bengaluru",
+    seoTitle: "Instant medicine delivery in Bangalore: the facts",
     description: "Can medicines really reach you in 10 minutes in Bengaluru? An honest guide: what can come that fast, why prescription medicines take longer, and how to get medicines quickly and safely.",
     answer: "Sometimes. An over-the-counter item, such as paracetamol or ORS, that is in stock at a shop a short ride away can reach you in minutes. Prescription medicines usually take longer, because a pharmacist must check a valid prescription before they are packed, and that check is there to protect you. Distance, stock, traffic, rain and the time of day all change the real time. In an emergency, call 112 instead of waiting for a delivery.",
     topic: "customers",
@@ -631,7 +631,7 @@ export const MORE_POSTS: Post[] = [
   {
     slug: "medicine-delivery-apps-compared-bengaluru",
     title: "Medicine apps compared: which type of app suits your order in Bengaluru",
-    seoTitle: "Medicine delivery apps compared for Bengaluru",
+    seoTitle: "Best medicine delivery app in Bangalore? Compared",
     description: "A plain comparison of the main types of medicine apps in India: full-service health apps, large online pharmacies, substitute-saving apps, quick-commerce apps and neighbourhood-pharmacy apps, and how to pick the right one.",
     answer: "There is no single best medicine app. Full-service health apps combine medicines with doctor consultations and lab tests; large online pharmacies carry a wide range; substitute-saving apps suggest cheaper brands with the same salt; quick-commerce apps are fast for everyday health products; and neighbourhood-pharmacy apps deliver from a licensed chemist near you. Pick by what you need today, and always check that a licensed pharmacy fills the order and a pharmacist checks your prescription.",
     topic: "customers",

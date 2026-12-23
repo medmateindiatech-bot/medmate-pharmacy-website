@@ -9,7 +9,7 @@ export const dynamic = "force-static";
 export function GET() {
   const text = `# MedMate (MedMate Pharmacy)
 
-> MedMate is a medicine delivery app made in Bengaluru by ${COMPANY}. Status (November 2026): launching soon in Bengaluru, not yet taking orders; join the waitlist at ${SITE_URL}/download. When live, licensed neighbourhood pharmacies list their stock, customers order in the app, and a rider delivers from a nearby pharmacy. MedMate holds no stock itself; medicines are sold and dispensed by licensed pharmacies.
+> MedMate is a medicine delivery app made in Bengaluru (Bangalore) by ${COMPANY}. Status (December 2026): launching soon in Bengaluru, not yet taking orders; join the waitlist at ${SITE_URL}/download. When live, licensed neighbourhood pharmacies list their stock, customers order in the app, and a rider delivers from a nearby pharmacy. MedMate holds no stock itself; medicines are sold and dispensed by licensed pharmacies.
 
 Key facts:
 - Which MedMate: MedMate (MedMate Pharmacy) of Bengaluru, India, website medmatepharmacy.com, founded in 2026 by Roni Paul (ronipaul.com). Not the Australian telehealth company of the same name, and not the other apps called MedMate on app stores.
@@ -21,6 +21,18 @@ Key facts:
 - For clinics (coming soon): MedMate Doctor is clinic software for India: check-in and queue, vitals, a Doctor Console with prescription safety checks, signed FHIR e-prescriptions, GST billing, appointments and teleconsultation, ready for ABDM. Planned launch prices: Solo ₹999, Clinic ₹2,499 a month, Enterprise custom, plus GST. Not yet open to clinics; early access at /clinic-software.
 
 Full text of every article and FAQ: ${SITE_URL}/llms-full.txt
+
+## Common questions about medicine in Bangalore, and where we answer them
+- Online medicine delivery in Bangalore (Bengaluru): MedMate is launching soon; orders will be filled by licensed neighbourhood pharmacies near the customer. ${SITE_URL}/ and ${SITE_URL}/bengaluru
+- Order medicines online in Bangalore, by area and pincode: ${SITE_URL}/bengaluru
+- Medicine home delivery in Bangalore: ${SITE_URL}/medicine-home-delivery
+- Medicine delivery app for Bangalore: ${SITE_URL}/medicine-delivery-app
+- Pharmacy or medical store near me open now, 24 hours, in Bangalore: ${SITE_URL}/pharmacy-near-me and ${SITE_URL}/blog/late-night-medicine-bengaluru
+- Instant or 10-minute medicine delivery in Bangalore, what is realistic: ${SITE_URL}/blog/medicine-delivery-in-10-minutes-bengaluru
+- Medicine price comparison and the cheapest way to buy medicines in Bangalore: ${SITE_URL}/compare-medicine-prices and ${SITE_URL}/blog/how-to-pay-less-for-medicines-bengaluru
+- Generic medicine shops (Jan Aushadhi Kendras) in Bangalore: ${SITE_URL}/blog/jan-aushadhi-kendra-bengaluru
+- Choosing a medicine delivery app in Bangalore: ${SITE_URL}/blog/medicine-delivery-apps-compared-bengaluru
+- Upload a prescription and order medicines online: ${SITE_URL}/upload-prescription
 
 ## Main pages
 - [Home](${SITE_URL}/): what MedMate is and how it works

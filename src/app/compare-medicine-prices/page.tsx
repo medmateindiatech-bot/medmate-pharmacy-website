@@ -10,9 +10,9 @@ import { SRC } from "@/lib/sources";
 // AI prompt "how to compare medicine prices across pharmacies in Bengaluru" (Veritas, 29 Nov 2026).
 export const metadata = {
   ...pageMeta({
-    title: ["Compare medicine prices across pharmacies", "Compare medicine prices in Bengaluru"],
+    title: ["Compare medicine prices online in Bangalore", "Compare medicine prices across pharmacies"],
     description:
-      "Compare what pharmacies near you charge for the same medicine. MRP is a ceiling, not the price: chemists in Bengaluru can sell below it. MedMate is launching soon.",
+      "Medicine price comparison for Bangalore: see what pharmacies near you charge for the same medicine. MRP is a ceiling, not the price. Launching soon.",
     path: "/compare-medicine-prices",
   }),
   keywords: ["compare medicine prices", "medicine price comparison", "compare medicine prices online", "medicine price comparison India", "cheapest pharmacy near me", "medicine below MRP Bengaluru"],
