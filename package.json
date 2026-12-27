@@ -10,7 +10,7 @@
     "pincodes": "python3 scripts/build-pincodes.py"
   },
   "dependencies": {
-    "next": "16.3.8",
+    "next": "16.4.6",
     "qrcode": "^1.5.4",
     "react": "19.2.8",
     "react-dom": "19.2.8"
