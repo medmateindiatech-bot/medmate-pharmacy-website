@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { PlanSelect } from "@/components/plan-select";
 import { Breadcrumbs, Container, Faq, Heading, Icon, JsonLd, PageFacts } from "@/components/ui";
-import { PAGES_UPDATED, SRC } from "@/lib/sources";
+import { SRC } from "@/lib/sources";
 import { POSTS } from "@/lib/blog";
 import { ZONES } from "@/lib/areas";
 import { COMPARE, COMPARE_COLS, DEVICES, ECOSYSTEM, FAQS, HERO_LIVE, HERO_SOON, PILLARS, PLANS, STEPS, TOOLKIT, type Cell } from "@/lib/partner";
 import { CIN, COMPANY, GSTIN, SITE_URL, pageMeta } from "@/lib/site";
 import { PARTNER_PAGES } from "@/lib/partner-pages";
-import { DEMO_VIDEO, OWNER_STORIES, ytEmbed, ytThumb } from "@/lib/videos";
+import { DEMO_VIDEO, OWNER_STORIES, TRAINING_VIDEO, ytEmbed, ytSeconds, ytThumb, type ConsoleVideo } from "@/lib/videos";
 
 export const metadata = {
   ...pageMeta({
@@ -18,8 +18,39 @@ export const metadata = {
   keywords: ["pharmacy billing software", "pharmacy ERP", "GST billing software for pharmacy", "medical store software Bengaluru", "sell medicines online", "online store for pharmacy", "pharmacy POS", "credit khata app", "MedMate Partner console", "Namma MedMate"],
 };
 
+/** When this page last changed: demo and staff training videos added. Keep the date in sitemap.ts the same. */
+const PAGE_UPDATED = "2026-12-28";
 const inr = (n: number) => "₹" + n.toLocaleString("en-IN");
 const field = "h-12 w-full rounded-xl border-[1.5px] border-line-2 bg-surface px-3.5 text-[16px] outline-none placeholder:text-faint focus:border-green focus:ring-[3px] focus:ring-mint-200";
+
+/** A YouTube player with its chapters beside it; each chapter opens the video on YouTube at that moment. */
+function VideoSection({ id, video, eyebrow, title, accent, lead }: { id: string; video: ConsoleVideo; eyebrow: string; title: string; accent: string; lead: string }) {
+  return (
+    <section id={id} aria-labelledby={`${id}-h`} className="grid scroll-mt-20 items-start gap-6 lg:grid-cols-[1.6fr_1fr] lg:gap-10">
+      <div className="overflow-hidden rounded-3xl bg-forest ring-1 ring-line">
+        <iframe src={ytEmbed(video.youtubeId)} title={video.title} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen className="aspect-video w-full" />
+      </div>
+      <div className="flex flex-col gap-4">
+        <p className="d-eyebrow text-green-700">{eyebrow} · {video.length}</p>
+        <h2 id={`${id}-h`} className="d-h2">{title} <span className="text-green">{accent}</span></h2>
+        <p className="text-ink-2">{lead}</p>
+        <ol className="flex flex-col divide-y divide-line rounded-2xl border border-line">
+          {video.chapters.map(([t, label]) => (
+            <li key={t}>
+              <a href={`https://www.youtube.com/watch?v=${video.youtubeId}&t=${ytSeconds(t)}s`} target="_blank" rel="noopener" className="flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-mint-50"><span className="w-10 font-mono text-[13px] text-green-700">{t}</span>{label}</a>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <JsonLd data={{
+        "@context": "https://schema.org", "@type": "VideoObject", name: video.title, description: video.description,
+        thumbnailUrl: [`https://i.ytimg.com/vi/${video.youtubeId}/maxresdefault.jpg`, ytThumb(video.youtubeId)], uploadDate: video.uploadDate, duration: video.duration,
+        embedUrl: `https://www.youtube.com/embed/${video.youtubeId}`, contentUrl: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+        publisher: { "@id": `${SITE_URL}/#org` },
+      }} />
+    </section>
+  );
+}
 
 function Soon({ dark }: { dark?: boolean }) {
   return <span className={`d-tag rounded-md px-2 py-0.5 ${dark ? "bg-gold text-forest" : "bg-gold-50 text-gold-ink ring-1 ring-gold-100"}`}>Coming soon</span>;
@@ -92,47 +123,9 @@ export default function PharmacyPartner() {
       </section>
 
       <Container className="flex flex-col gap-16 py-14 lg:gap-28 lg:py-24">
-        {/* Demo video */}
-        <section id="demo" aria-labelledby="demo-h" className="grid scroll-mt-20 items-start gap-6 lg:grid-cols-[1.6fr_1fr] lg:gap-10">
-          <div className="overflow-hidden rounded-3xl bg-forest ring-1 ring-line">
-            {DEMO_VIDEO.youtubeId ? (
-              <iframe src={ytEmbed(DEMO_VIDEO.youtubeId)} title={DEMO_VIDEO.title} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen className="aspect-video w-full" />
-            ) : (
-              <div className="relative">
-                <img src={DEMO_VIDEO.poster} alt="MedMate Partner console demo video: billing, GST and expiry" width={1280} height={720} loading="lazy" className="aspect-video w-full object-cover" />
-                <div className="absolute inset-0 flex items-center justify-center bg-forest/35">
-                  <span className="flex items-center gap-3 rounded-full bg-white/95 py-2 pl-2 pr-5 font-semibold text-forest shadow-lg">
-                    <span className="flex size-11 items-center justify-center rounded-full bg-gold text-forest"><Icon name="play" size={20} fill /></span>Demo video coming soon
-                  </span>
-                </div>
-              </div>
-            )}
-          </div>
-          <div className="flex flex-col gap-4">
-            <p className="d-eyebrow text-green-700">Watch the demo · {DEMO_VIDEO.length}</p>
-            <h2 id="demo-h" className="d-h2">See the whole console, <span className="text-green">screen by screen</span></h2>
-            <p className="text-ink-2">A real pharmacy account, from the first bill of the day to the GST report at month-end. Jump to the part you care about:</p>
-            <ol className="flex flex-col divide-y divide-line rounded-2xl border border-line">
-              {DEMO_VIDEO.chapters.map(([t, label]) => (
-                <li key={t}>
-                  {DEMO_VIDEO.youtubeId ? (
-                    <a href={`https://www.youtube.com/watch?v=${DEMO_VIDEO.youtubeId}&t=${t.split(":").reduce((a, b) => a * 60 + Number(b), 0)}s`} target="_blank" rel="noopener" className="flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-mint-50"><span className="w-10 font-mono text-[13px] text-green-700">{t}</span>{label}</a>
-                  ) : (
-                    <span className="flex items-center gap-3 px-4 py-2.5 text-[15px] text-ink-2"><span className="w-10 font-mono text-[13px] text-muted">{t}</span>{label}</span>
-                  )}
-                </li>
-              ))}
-            </ol>
-          </div>
-          {DEMO_VIDEO.youtubeId && DEMO_VIDEO.uploadDate && (
-            <JsonLd data={{
-              "@context": "https://schema.org", "@type": "VideoObject", name: DEMO_VIDEO.title, description: DEMO_VIDEO.description,
-              thumbnailUrl: [ytThumb(DEMO_VIDEO.youtubeId)], uploadDate: DEMO_VIDEO.uploadDate,
-              embedUrl: ytEmbed(DEMO_VIDEO.youtubeId), contentUrl: `https://www.youtube.com/watch?v=${DEMO_VIDEO.youtubeId}`,
-              publisher: { "@id": `${SITE_URL}/#org` },
-            }} />
-          )}
-        </section>
+        {/* Console videos on YouTube (src/lib/videos.ts) */}
+        <VideoSection id="demo" video={DEMO_VIDEO} eyebrow="Watch the demo" title="See the whole console," accent="screen by screen" lead="For pharmacy, hospital and clinic owners: how billing, online orders, stock, khata and GST reports work in one place. Jump to the part you care about:" />
+        <VideoSection id="training" video={TRAINING_VIDEO} eyebrow="Staff training" title="Train your team," accent="step by step" lead="Show it to every new team member before their first shift. Pause at each chapter and try the step on your own console:" />
 
         {/* The chemist behind the counter */}
         <section className="grid items-start gap-8 lg:grid-cols-[1fr_1.1fr] lg:gap-12">
@@ -418,7 +411,7 @@ export default function PharmacyPartner() {
           </div>
         </section>
 
-        <PageFacts updated={PAGES_UPDATED} sources={[SRC.gst, SRC.cbic, SRC.gstMedicines, SRC.dca, SRC.nppa, SRC.pci]} />
+        <PageFacts updated={PAGE_UPDATED} sources={[SRC.gst, SRC.cbic, SRC.gstMedicines, SRC.dca, SRC.nppa, SRC.pci]} />
       </Container>
 
       <PlanSelect />
@@ -432,7 +425,7 @@ export default function PharmacyPartner() {
         operatingSystem: "Web browser on desktop, tablet and phone",
         description: "One console for pharmacies: GST billing and POS, batch-wise inventory with expiry alerts, purchases, prescriptions, CRM and credit khata, with an online store and delivery launching soon in Bengaluru.",
         url: `${SITE_URL}/pharmacy-partner`,
-        dateModified: PAGES_UPDATED,
+        dateModified: PAGE_UPDATED,
         image: `${SITE_URL}/partner/console-desktop.webp`,
         publisher: { "@id": `${SITE_URL}/#org` },
         offers: {

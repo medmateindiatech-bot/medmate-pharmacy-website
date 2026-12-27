@@ -24,7 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/compare-medicine-prices", 0.9, "monthly"),
     page("/medicine-delivery-app", 0.9, "monthly"),
     page("/pharmacy-near-me", 0.9, "monthly"),
-    page("/pharmacy-partner", 0.9),
+    // Demo and staff training videos added 28 Dec 2026.
+    { ...page("/pharmacy-partner", 0.9), lastModified: new Date("2026-12-28") },
     ...PARTNER_PAGES.map((p) => page(`/pharmacy-partner/${p.slug}`, 0.8, "monthly")),
     page("/clinic-software", 0.8, "monthly"),
     page("/blog", 0.8, "weekly"),

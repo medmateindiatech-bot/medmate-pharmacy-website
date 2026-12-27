@@ -1,6 +1,6 @@
 // Videos on /pharmacy-partner (Dec 2026).
 // To publish a video, paste its YouTube id (the part after "watch?v=" or "youtu.be/") into youtubeId and set uploadDate
-// (YYYY-MM-DD, the day it went up on YouTube). An empty youtubeId shows a placeholder card instead of a player.
+// (the date, or date and time, it went up on YouTube). An empty youtubeId shows a placeholder card instead of a player.
 // Owner stories must be real pharmacy owners who agreed to be named; never fill these with invented people or quotes.
 
 export type Video = {
@@ -13,25 +13,48 @@ export type Video = {
   vertical?: boolean;
 };
 
-export const DEMO_VIDEO: Video & { length: string; chapters: [string, string][] } = {
-  youtubeId: "",
-  uploadDate: "",
-  title: "MedMate Partner console: full walkthrough of every module",
-  description: "A step-by-step walkthrough of the MedMate Partner console: counter billing with first-expiry batches, GST invoices, sales and returns, online orders, customer credit, distributors and purchases, inventory with batch and expiry tracking, rack locations, offers, expenses, GST reports, staff and permissions.",
+/** A console video with its running time and the chapters listed next to the player (times match the chapters on YouTube). */
+export type ConsoleVideo = Video & { length: string; duration: string; chapters: [string, string][] };
+
+export const DEMO_VIDEO: ConsoleVideo = {
+  youtubeId: "5aGVlBxpmK8",
+  uploadDate: "2026-12-27T17:58:25+00:00",
+  title: "Get your medical shop online: GST billing, stock, udhaar and orders on one screen",
+  description: "A 3-minute walkthrough of the MedMate Partner Console for pharmacy, hospital and clinic owners: GST billing at the counter, orders from the MedMate app, batch-wise stock with expiry alerts, distributor purchases, rack locations, customer credit (udhaar khata), offers and reports for your CA.",
   poster: "/partner/console-demo.webp",
-  length: "About 6 minutes",
+  length: "3 minutes",
+  duration: "PT2M49S",
   chapters: [
-    ["0:41", "Dashboard"],
-    ["1:13", "Billing at the counter"],
-    ["2:03", "Sales and returns"],
-    ["2:23", "Online orders"],
-    ["2:33", "Customers and credit (khata)"],
-    ["3:03", "Distributors"],
-    ["3:15", "Purchases and purchase returns"],
-    ["3:42", "Inventory, batches and expiry"],
-    ["4:07", "Rack and locations"],
-    ["4:47", "Reports and GST"],
-    ["5:04", "Staff, users and permissions"],
+    ["0:08", "Dashboard: sales, profit, cash and UPI"],
+    ["0:30", "GST billing in seconds"],
+    ["1:01", "Online orders from the MedMate app"],
+    ["1:13", "Stock, batches and expiry alerts"],
+    ["1:30", "Purchases and distributors"],
+    ["1:49", "Rack and locations"],
+    ["1:58", "Customers and udhaar khata"],
+    ["2:08", "Offers and coupons"],
+    ["2:21", "Reports and GST for your CA"],
+  ],
+};
+
+export const TRAINING_VIDEO: ConsoleVideo = {
+  youtubeId: "LyBy2rtwyJg",
+  uploadDate: "2026-12-27T17:42:48+00:00",
+  title: "Medical store and hospital pharmacy training: billing, stock, returns and GST",
+  description: "Medical store and hospital pharmacy training for your staff on the MedMate Partner Console: billing, returns, stock, udhaar khata and GST reports, step by step in 8 minutes.",
+  length: "8 minutes",
+  duration: "PT8M1S",
+  chapters: [
+    ["0:16", "Getting around and the dashboard"],
+    ["1:06", "Counter billing, field by field"],
+    ["2:24", "Sales, reprints and returns"],
+    ["3:24", "Customers and udhaar khata"],
+    ["4:03", "Hospital billing"],
+    ["4:24", "Inventory, expiry and stock adjustments"],
+    ["5:06", "Purchases and distributors"],
+    ["6:43", "Reports, GST and the daybook"],
+    ["7:10", "Staff, logins and invoice settings"],
+    ["7:42", "A normal day at the counter"],
   ],
 };
 
@@ -56,4 +79,6 @@ export const ytEmbed = (id: string, start?: string) => {
   const s = start ? start.split(":").reduce((a, b) => a * 60 + Number(b), 0) : 0;
   return `https://www.youtube-nocookie.com/embed/${id}?rel=0${s ? `&start=${s}` : ""}`;
 };
+/** Seconds from a "m:ss" chapter time. */
+export const ytSeconds = (t: string) => t.split(":").reduce((a, b) => a * 60 + Number(b), 0);
 export const ytThumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
