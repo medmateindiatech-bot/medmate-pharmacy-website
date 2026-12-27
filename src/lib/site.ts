@@ -33,6 +33,7 @@ export const SOCIALS = [
   { name: "Instagram", url: "https://www.instagram.com/medmateonlinepharmacy" },
   { name: "Facebook", url: "https://www.facebook.com/medmateonlinepharmacy" },
   { name: "Threads", url: "https://www.threads.com/@medmateonlinepharmacy" },
+  { name: "YouTube", url: "https://www.youtube.com/@medmateonlinepharmacy" },
 ] as const;
 /**
  * MedMate's own public profiles (Organization sameAs), so search engines tie this site to them and not to other Medmates.
