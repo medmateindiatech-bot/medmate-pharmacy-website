@@ -40,7 +40,7 @@ y = 214
 for line, col in (("Medicines from", WHITE), ("pharmacies near you,", WHITE), ("delivered to your door.", GOLD)):
     d.text((72, y), line, font=font(58, 700), fill=col)
     y += 68
-chips = ["Licensed pharmacies", "Free doctor call", "Live tracking"]
+chips = ["Licensed pharmacies", "Live tracking"]
 layer = Image.new("RGBA", og.size, (0, 0, 0, 0))
 ld = ImageDraw.Draw(layer)
 x, spots = 72, []
