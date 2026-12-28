@@ -6,8 +6,8 @@ import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta({
-    title: ["Clinic management software for Indian doctors", "Clinic management software for doctors", "Clinic software for Indian doctors"],
-    description: "Clinic management software for Indian doctors: OPD queue, vitals, e-prescriptions with safety checks, GST billing and teleconsult. ABDM-ready. Coming soon.",
+    title: ["Clinic management software in Bangalore"],
+    description: "Clinic management software for doctors in Bangalore: OPD queue, vitals, e-prescriptions with safety checks and GST billing. ABDM-ready. Coming soon.",
     path: "/clinic-software",
   }),
   keywords: ["clinic management software India", "clinic software Bengaluru", "doctor prescription software", "e-prescription software", "ABDM clinic software", "polyclinic software", "OPD management software", "MedMate Doctor"],

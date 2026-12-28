@@ -55,6 +55,7 @@ export const PLANS: Plan[] = [
 
 export const FAQS: [string, string][] = [
   ["When can my clinic start using it?", "MedMate Doctor is launching soon, starting in Bengaluru. Join the early-access list and we will contact you to set up your clinic before the public launch."],
+  ["Is this for clinics in Bangalore?", "Yes. MedMate is based in Bengaluru and will start with clinics here. It is coming soon, and you can join the waitlist now."],
   ["What will it cost?", "The planned launch prices are Solo ₹999 a month, Clinic ₹2,499 a month and custom pricing for Enterprise, plus 18% GST, with two months free on yearly billing. Every new clinic gets a 14-day free trial of the full Clinic plan. Prices may change before launch; early-access clinics will be told first."],
   ["Do I need new hardware?", "No. It runs in the browser on the laptop, tablet or phone you already have. A tablet works well as the patient kiosk, and any printer can print prescriptions and bills."],
   ["Is it ready for ABDM?", "Yes. Doctors are verified through HPR, clinics can add their HFR ID, prescriptions are signed FHIR R4 records, and patients can share them to their ABHA with consent."],

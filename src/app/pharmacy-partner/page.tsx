@@ -11,8 +11,8 @@ import { DEMO_VIDEO, OWNER_STORIES, TRAINING_VIDEO, ytEmbed, ytSeconds, ytThumb,
 
 export const metadata = {
   ...pageMeta({
-    title: ["Pharmacy billing and management software", "Pharmacy management software for medical shops", "Pharmacy billing software for chemists"],
-    description: "Pharmacy billing software for medical stores: GST billing, batch and expiry tracking, credit khata and your own online store. ₹499/month, 3 months free.",
+    title: ["Pharmacy billing software in Bangalore"],
+    description: "Pharmacy billing software for medical shops in Bangalore: GST billing, batch and expiry tracking, customer credit and your own online store. ₹499 a month.",
     path: "/pharmacy-partner",
   }),
   keywords: ["pharmacy billing software", "pharmacy ERP", "GST billing software for pharmacy", "medical store software Bengaluru", "sell medicines online", "online store for pharmacy", "pharmacy POS", "credit khata app", "MedMate Partner console", "Namma MedMate"],

@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       videos: [{ title: v.title, thumbnail_loc: ytPoster(v.youtubeId), description: v.description, player_loc: `https://www.youtube.com/embed/${v.youtubeId}`, duration: ytSeconds(v.duration.replace(/^PT(\d+)M(\d+)S$/, "$1:$2")), publication_date: v.uploadDate }],
     })),
     ...PARTNER_PAGES.map((p) => page(`/pharmacy-partner/${p.slug}`, 0.8, "monthly")),
-    page("/clinic-software", 0.8, "monthly"),
+    { ...page("/clinic-software", 0.8, "monthly"), lastModified: new Date("2026-12-28") },
     page("/blog", 0.8, "weekly"),
     page("/bengaluru", 0.9, "weekly"),
     page("/about", 0.6, "monthly"),
