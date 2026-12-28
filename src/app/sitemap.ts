@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { CATEGORIES, GENERICS, PRODUCTS, details, genericHref, isThin, productHref } from "@/lib/catalogue";
 import { POSTS } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
+import { DEMO_VIDEO, TRAINING_VIDEO, ytPoster, ytSeconds } from "@/lib/videos";
 
 export const dynamic = "force-static";
 
@@ -26,6 +27,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/pharmacy-near-me", 0.9, "monthly"),
     // Demo and staff training videos added 28 Dec 2026.
     { ...page("/pharmacy-partner", 0.9), lastModified: new Date("2026-12-28") },
+    // One page per console video, with the video details Google reads from a sitemap.
+    ...[DEMO_VIDEO, TRAINING_VIDEO].map((v) => ({
+      ...page(v.path, 0.8, "monthly"), lastModified: new Date("2026-12-28"),
+      videos: [{ title: v.title, thumbnail_loc: ytPoster(v.youtubeId), description: v.description, player_loc: `https://www.youtube.com/embed/${v.youtubeId}`, duration: ytSeconds(v.duration.replace(/^PT(\d+)M(\d+)S$/, "$1:$2")), publication_date: v.uploadDate }],
+    })),
     ...PARTNER_PAGES.map((p) => page(`/pharmacy-partner/${p.slug}`, 0.8, "monthly")),
     page("/clinic-software", 0.8, "monthly"),
     page("/blog", 0.8, "weekly"),

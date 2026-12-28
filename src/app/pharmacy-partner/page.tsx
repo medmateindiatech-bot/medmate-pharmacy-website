@@ -41,6 +41,7 @@ function VideoSection({ id, video, eyebrow, title, accent, lead }: { id: string;
             </li>
           ))}
         </ol>
+        <Link href={video.path} className="flex w-fit items-center gap-1.5 py-1 text-[15px] font-semibold text-green-700 hover:underline">Full video page with every word written out<Icon name="chev-r" size={16} /></Link>
       </div>
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "VideoObject", name: video.title, description: video.description,

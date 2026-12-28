@@ -1,4 +1,4 @@
-// Videos on /pharmacy-partner (Dec 2026).
+// Videos on /pharmacy-partner, each with its own watch page (/pharmacy-partner/demo-video and /staff-training) (Dec 2026).
 // To publish a video, paste its YouTube id (the part after "watch?v=" or "youtu.be/") into youtubeId and set uploadDate
 // (the date, or date and time, it went up on YouTube). An empty youtubeId shows a placeholder card instead of a player.
 // Owner stories must be real pharmacy owners who agreed to be named; never fill these with invented people or quotes.
@@ -14,7 +14,7 @@ export type Video = {
 };
 
 /** A console video with its running time and the chapters listed next to the player (times match the chapters on YouTube). */
-export type ConsoleVideo = Video & { length: string; duration: string; chapters: [string, string][] };
+export type ConsoleVideo = Video & { length: string; duration: string; chapters: [string, string][]; /** The page where this video is the main content. */ path: string };
 
 export const DEMO_VIDEO: ConsoleVideo = {
   youtubeId: "5aGVlBxpmK8",
@@ -22,6 +22,7 @@ export const DEMO_VIDEO: ConsoleVideo = {
   title: "Get your medical shop online: GST billing, stock, udhaar and orders on one screen",
   description: "A 3-minute walkthrough of the MedMate Partner Console for pharmacy, hospital and clinic owners: GST billing at the counter, orders from the MedMate app, batch-wise stock with expiry alerts, distributor purchases, rack locations, customer credit (udhaar khata), offers and reports for your CA.",
   poster: "/partner/console-demo.webp",
+  path: "/pharmacy-partner/demo-video",
   length: "3 minutes",
   duration: "PT2M49S",
   chapters: [
@@ -42,6 +43,7 @@ export const TRAINING_VIDEO: ConsoleVideo = {
   uploadDate: "2026-12-27T17:42:48+00:00",
   title: "Medical store and hospital pharmacy training: billing, stock, returns and GST",
   description: "Medical store and hospital pharmacy training for your staff on the MedMate Partner Console: billing, returns, stock, udhaar khata and GST reports, step by step in 8 minutes.",
+  path: "/pharmacy-partner/staff-training",
   length: "8 minutes",
   duration: "PT8M1S",
   chapters: [
@@ -82,3 +84,4 @@ export const ytEmbed = (id: string, start?: string) => {
 /** Seconds from a "m:ss" chapter time. */
 export const ytSeconds = (t: string) => t.split(":").reduce((a, b) => a * 60 + Number(b), 0);
 export const ytThumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+export const ytPoster = (id: string) => `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;

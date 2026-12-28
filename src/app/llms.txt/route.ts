@@ -44,6 +44,8 @@ Full text of every article and FAQ: ${SITE_URL}/llms-full.txt
 - [MedMate medicine delivery app for Bengaluru (coming soon)](${SITE_URL}/medicine-delivery-app)
 - [Pharmacy near me in Bengaluru: find a chemist by pincode](${SITE_URL}/pharmacy-near-me)
 - [For pharmacies: Partner console, pricing and free demo](${SITE_URL}/pharmacy-partner)
+- [Partner console demo video, 3 minutes, with transcript](${SITE_URL}/pharmacy-partner/demo-video)
+- [Staff training video for medical stores, 8 minutes, with transcript](${SITE_URL}/pharmacy-partner/staff-training)
 - [For clinics: MedMate Doctor clinic software (coming soon), early access](${SITE_URL}/clinic-software)
 - [About MedMate: founder Roni Paul's story and the team](${SITE_URL}/about)
 - [Order medicines online in Bengaluru (launching soon): areas and pincodes](${SITE_URL}/bengaluru)
